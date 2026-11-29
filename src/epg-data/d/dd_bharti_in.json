@@ -1,14 +1,25 @@
 [
   {
     "start": "05:00",
+    "stop": "05:30",
+    "channel": "DDBHARTI.in",
+    "channelId": "DDBHARTI.in",
+    "channelName": "DD BHARTI",
+    "startTs": 1795928400000,
+    "stopTs": 1795930200000,
+    "title": "In Conversation",
+    "desc": "The host interviews renowned Muslim personalities in order to give an insight into their work, accomplishments and life experiences."
+  },
+  {
+    "start": "05:30",
     "stop": "06:00",
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795842000000,
-    "stopTs": 1795845600000,
-    "title": "Gangoli Shivalaya",
-    "desc": "This is TV Show - Entertainment Category."
+    "startTs": 1795930200000,
+    "stopTs": 1795932000000,
+    "title": "With Sign Language; Mann Ki Baat",
+    "desc": "The prime minister of India addresses the citizens and speaks to them about various development initiatives and solutions undertaken by the Government of India."
   },
   {
     "start": "06:00",
@@ -16,10 +27,10 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795845600000,
-    "stopTs": 1795847400000,
-    "title": "Sasural Jhunki Ka",
-    "desc": "A young girl navigates through numerous challenges and is overburdened with adult responsibilities as she is married off."
+    "startTs": 1795932000000,
+    "stopTs": 1795933800000,
+    "title": "Jeewan Moolyoan Kee Paathshala",
+    "desc": "This is TV Show - Entertainment Category."
   },
   {
     "start": "06:30",
@@ -27,10 +38,10 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795847400000,
-    "stopTs": 1795851000000,
-    "title": "Kavadi Attam Dance",
-    "desc": "This is TV Show - Entertainment Category."
+    "startTs": 1795933800000,
+    "stopTs": 1795937400000,
+    "title": "Dhol Mandar",
+    "desc": "The host sheds light on various art forms and cultural practices that are endemic to the rich heritage of Jharkhand, a state in India."
   },
   {
     "start": "07:30",
@@ -38,10 +49,10 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795851000000,
-    "stopTs": 1795852800000,
-    "title": "Wow Zindagi",
-    "desc": "The host talks to several fashion experts about various trending styles and fashion choices along with getting to know the lifestyle of common people."
+    "startTs": 1795937400000,
+    "stopTs": 1795939200000,
+    "title": "Sanskriti Samvaad",
+    "desc": "The host takes viewers on a journey through India&apos;s rich heritage, exploring its cultural treasures, ancient traditions and historical gems."
   },
   {
     "start": "08:00",
@@ -49,8 +60,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795852800000,
-    "stopTs": 1795854600000,
+    "startTs": 1795939200000,
+    "stopTs": 1795941000000,
     "title": "Dastkari Ki Duniya",
     "desc": "The host showcases India&apos;s traditional handicrafts and craftsmanship, promoting artisans and their arts such as wood carving and block printing."
   },
@@ -60,8 +71,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795854600000,
-    "stopTs": 1795856400000,
+    "startTs": 1795941000000,
+    "stopTs": 1795942800000,
     "title": "National Programme Of Music",
     "desc": "Prominent artists perform different musical pieces, which include renditions of Hindustani classical and Carnatic classical music."
   },
@@ -71,8 +82,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795856400000,
-    "stopTs": 1795858200000,
+    "startTs": 1795942800000,
+    "stopTs": 1795944600000,
     "title": "Carnatic Music",
     "desc": "A comprehensive compilation of melodious Carnatic songs performed by several renowned Indian artists, played back to back."
   },
@@ -82,8 +93,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795858200000,
-    "stopTs": 1795860000000,
+    "startTs": 1795944600000,
+    "stopTs": 1795946400000,
     "title": "Kashi Darshan",
     "desc": "The presenter sheds light on the biggest attractions and spiritual significance of Varanasi, a city on the banks of the Ganges."
   },
@@ -93,8 +104,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795860000000,
-    "stopTs": 1795861800000,
+    "startTs": 1795946400000,
+    "stopTs": 1795948200000,
     "title": "National Programme Of Music",
     "desc": "Prominent artists perform different musical pieces, which include renditions of Hindustani classical and Carnatic classical music."
   },
@@ -104,32 +115,87 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795861800000,
-    "stopTs": 1795863600000,
-    "title": "Sasural Jhunki Ka",
-    "desc": "A young girl navigates through numerous challenges and is overburdened with adult responsibilities as she is married off."
+    "startTs": 1795948200000,
+    "stopTs": 1795950000000,
+    "title": "Sahitya Samvaad",
+    "desc": "The host invites eminent scholars and authors to discuss various aspects of literature, shedding light on creativity, culture and significant writings."
   },
   {
     "start": "11:00",
-    "stop": "11:15",
+    "stop": "11:30",
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795863600000,
-    "stopTs": 1795864500000,
-    "title": "Amazing North East Diaries",
-    "desc": "The host delivers a detailed report on the North-Eastern states of India by shedding light on their culture, traditions and customs."
+    "startTs": 1795950000000,
+    "stopTs": 1795951800000,
+    "title": "Wow Zindagi",
+    "desc": "The host talks to several fashion experts about various trending styles and fashion choices along with getting to know the lifestyle of common people."
   },
   {
-    "start": "11:15",
+    "start": "11:30",
+    "stop": "12:00",
+    "channel": "DDBHARTI.in",
+    "channelId": "DDBHARTI.in",
+    "channelName": "DD BHARTI",
+    "startTs": 1795951800000,
+    "stopTs": 1795953600000,
+    "title": "Dhadkan Dilli Ki",
+    "desc": "The host travels the length and breadth of New Delhi talking to people about various topics and bringing to light various unheard and unseen stories and talents."
+  },
+  {
+    "start": "12:00",
+    "stop": "12:30",
+    "channel": "DDBHARTI.in",
+    "channelId": "DDBHARTI.in",
+    "channelName": "DD BHARTI",
+    "startTs": 1795953600000,
+    "stopTs": 1795955400000,
+    "title": "Awakening India",
+    "desc": "A presenter illuminates pivotal yet often overlooked aspects of India&apos;s independence struggle, highlighting regional contributions and unsung heroes from the nation&apos;s fight for liberty."
+  },
+  {
+    "start": "12:30",
+    "stop": "13:00",
+    "channel": "DDBHARTI.in",
+    "channelId": "DDBHARTI.in",
+    "channelName": "DD BHARTI",
+    "startTs": 1795955400000,
+    "stopTs": 1795957200000,
+    "title": "Dolma",
+    "desc": "This is TV Show - Drama Category."
+  },
+  {
+    "start": "13:00",
+    "stop": "13:30",
+    "channel": "DDBHARTI.in",
+    "channelId": "DDBHARTI.in",
+    "channelName": "DD BHARTI",
+    "startTs": 1795957200000,
+    "stopTs": 1795959000000,
+    "title": "Shabad Keertan",
+    "desc": "A group of talented musicians perform a compilation of several devotional songs, to praise the Almighty and to seek blessings."
+  },
+  {
+    "start": "13:30",
+    "stop": "14:00",
+    "channel": "DDBHARTI.in",
+    "channelId": "DDBHARTI.in",
+    "channelName": "DD BHARTI",
+    "startTs": 1795959000000,
+    "stopTs": 1795960800000,
+    "title": "Kakbhushandi Ramayan",
+    "desc": "The Ramayana, one of the greatest epics in the history of humankind and the basis of Indian core values, ideals and lifestyle, shows Rama&apos;s journey as his virtue triumphs over evil."
+  },
+  {
+    "start": "14:00",
     "stop": "14:30",
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795864500000,
-    "stopTs": 1795876200000,
-    "title": "The Closing Ceremony of 57th International Film Festival of India (IFFI) 2026",
-    "desc": "This is TV Show - Entertainment Category."
+    "startTs": 1795960800000,
+    "stopTs": 1795962600000,
+    "title": "With Sanskrit Transcription; Mann Ki Baat",
+    "desc": "The prime minister of India addresses the citizens and speaks to them about various development initiatives and solutions undertaken by the Government of India."
   },
   {
     "start": "14:30",
@@ -137,10 +203,10 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795876200000,
-    "stopTs": 1795879800000,
-    "title": "Rang Rangilo Bharat",
-    "desc": "Talented artists perform folk dances for various traditional songs that showcase the beauty and uniqueness of their culture."
+    "startTs": 1795962600000,
+    "stopTs": 1795966200000,
+    "title": "Jhankar",
+    "desc": "Bringing the best in television."
   },
   {
     "start": "15:30",
@@ -148,10 +214,10 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795879800000,
-    "stopTs": 1795881600000,
-    "title": "Sasural Jhunki Ka",
-    "desc": "A young girl navigates through numerous challenges and is overburdened with adult responsibilities as she is married off."
+    "startTs": 1795966200000,
+    "stopTs": 1795968000000,
+    "title": "Sahitya Samvaad",
+    "desc": "The host invites eminent scholars and authors to discuss various aspects of literature, shedding light on creativity, culture and significant writings."
   },
   {
     "start": "16:00",
@@ -159,10 +225,10 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795881600000,
-    "stopTs": 1795885200000,
-    "title": "Kavadi Attam Dance",
-    "desc": "This is TV Show - Entertainment Category."
+    "startTs": 1795968000000,
+    "stopTs": 1795971600000,
+    "title": "Dhol Mandar",
+    "desc": "The host sheds light on various art forms and cultural practices that are endemic to the rich heritage of Jharkhand, a state in India."
   },
   {
     "start": "17:00",
@@ -170,10 +236,10 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795885200000,
-    "stopTs": 1795887000000,
-    "title": "Amazing North East Diaries",
-    "desc": "The host delivers a detailed report on the North-Eastern states of India by shedding light on their culture, traditions and customs."
+    "startTs": 1795971600000,
+    "stopTs": 1795973400000,
+    "title": "Sanskriti Samvaad",
+    "desc": "The host takes viewers on a journey through India&apos;s rich heritage, exploring its cultural treasures, ancient traditions and historical gems."
   },
   {
     "start": "17:30",
@@ -181,8 +247,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795887000000,
-    "stopTs": 1795888800000,
+    "startTs": 1795973400000,
+    "stopTs": 1795975200000,
     "title": "Dolma",
     "desc": "This is TV Show - Drama Category."
   },
@@ -192,8 +258,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795888800000,
-    "stopTs": 1795890600000,
+    "startTs": 1795975200000,
+    "stopTs": 1795977000000,
     "title": "Paramparik Lok Geet",
     "desc": "Traditional folk songs from diverse Indian regions come alive through soulful performances, celebrating cultural heritage with rich melodies and authentic instruments."
   },
@@ -203,8 +269,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795890600000,
-    "stopTs": 1795892400000,
+    "startTs": 1795977000000,
+    "stopTs": 1795978800000,
     "title": "National Programme Of Music",
     "desc": "Prominent artists perform different musical pieces, which include renditions of Hindustani classical and Carnatic classical music."
   },
@@ -214,8 +280,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795892400000,
-    "stopTs": 1795894200000,
+    "startTs": 1795978800000,
+    "stopTs": 1795980600000,
     "title": "National Programme Of Music",
     "desc": "Prominent artists perform different musical pieces, which include renditions of Hindustani classical and Carnatic classical music."
   },
@@ -225,8 +291,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795894200000,
-    "stopTs": 1795896000000,
+    "startTs": 1795980600000,
+    "stopTs": 1795982400000,
     "title": "Carnatic Music",
     "desc": "A comprehensive compilation of melodious Carnatic songs performed by several renowned Indian artists, played back to back."
   },
@@ -236,8 +302,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795896000000,
-    "stopTs": 1795897800000,
+    "startTs": 1795982400000,
+    "stopTs": 1795984200000,
     "title": "Images - Aaina",
     "desc": "The host converses with successful women from different walks of life about their journey and experiences along with various other topics."
   },
@@ -247,8 +313,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795897800000,
-    "stopTs": 1795899600000,
+    "startTs": 1795984200000,
+    "stopTs": 1795986000000,
     "title": "Kashi Darshan",
     "desc": "The presenter sheds light on the biggest attractions and spiritual significance of Varanasi, a city on the banks of the Ganges."
   },
@@ -258,10 +324,10 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795899600000,
-    "stopTs": 1795901400000,
-    "title": "Sasural Jhunki Ka",
-    "desc": "A young girl navigates through numerous challenges and is overburdened with adult responsibilities as she is married off."
+    "startTs": 1795986000000,
+    "stopTs": 1795987800000,
+    "title": "Sahitya Samvaad",
+    "desc": "The host invites eminent scholars and authors to discuss various aspects of literature, shedding light on creativity, culture and significant writings."
   },
   {
     "start": "21:30",
@@ -269,10 +335,10 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795901400000,
-    "stopTs": 1795903200000,
-    "title": "Amazing North East Diaries",
-    "desc": "The host delivers a detailed report on the North-Eastern states of India by shedding light on their culture, traditions and customs."
+    "startTs": 1795987800000,
+    "stopTs": 1795989600000,
+    "title": "Wow Zindagi",
+    "desc": "The host talks to several fashion experts about various trending styles and fashion choices along with getting to know the lifestyle of common people."
   },
   {
     "start": "22:00",
@@ -280,10 +346,10 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795903200000,
-    "stopTs": 1795905000000,
-    "title": "Masti Ki Pathshala",
-    "desc": "This is Sport - Talk Show Category."
+    "startTs": 1795989600000,
+    "stopTs": 1795991400000,
+    "title": "Dhadkan Dilli Ki",
+    "desc": "The host travels the length and breadth of New Delhi talking to people about various topics and bringing to light various unheard and unseen stories and talents."
   },
   {
     "start": "22:30",
@@ -291,10 +357,10 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795905000000,
-    "stopTs": 1795908600000,
-    "title": "Kavadi Attam Dance",
-    "desc": "This is TV Show - Entertainment Category."
+    "startTs": 1795991400000,
+    "stopTs": 1795995000000,
+    "title": "Dhol Mandar",
+    "desc": "The host sheds light on various art forms and cultural practices that are endemic to the rich heritage of Jharkhand, a state in India."
   },
   {
     "start": "23:30",
@@ -302,8 +368,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795908600000,
-    "stopTs": 1795910400000,
+    "startTs": 1795995000000,
+    "stopTs": 1795996800000,
     "title": "Dolma",
     "desc": "This is TV Show - Drama Category."
   },
@@ -313,8 +379,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795910400000,
-    "stopTs": 1795912200000,
+    "startTs": 1795996800000,
+    "stopTs": 1795998600000,
     "title": "Paramparik Lok Geet",
     "desc": "Traditional folk songs from diverse Indian regions come alive through soulful performances, celebrating cultural heritage with rich melodies and authentic instruments."
   },
@@ -324,8 +390,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795912200000,
-    "stopTs": 1795914000000,
+    "startTs": 1795998600000,
+    "stopTs": 1796000400000,
     "title": "Kakbhushandi Ramayan",
     "desc": "The Ramayana, one of the greatest epics in the history of humankind and the basis of Indian core values, ideals and lifestyle, shows Rama&apos;s journey as his virtue triumphs over evil."
   },
@@ -335,10 +401,10 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795914000000,
-    "stopTs": 1795915800000,
-    "title": "Shabad Keertan",
-    "desc": "A group of talented musicians perform a compilation of several devotional songs, to praise the Almighty and to seek blessings."
+    "startTs": 1796000400000,
+    "stopTs": 1796002200000,
+    "title": "National Programme Of Music",
+    "desc": "Prominent artists perform different musical pieces, which include renditions of Hindustani classical and Carnatic classical music."
   },
   {
     "start": "01:30",
@@ -346,8 +412,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795915800000,
-    "stopTs": 1795917600000,
+    "startTs": 1796002200000,
+    "stopTs": 1796004000000,
     "title": "National Programme Of Music",
     "desc": "Prominent artists perform different musical pieces, which include renditions of Hindustani classical and Carnatic classical music."
   },
@@ -357,8 +423,8 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795917600000,
-    "stopTs": 1795919400000,
+    "startTs": 1796004000000,
+    "stopTs": 1796005800000,
     "title": "Carnatic Music",
     "desc": "A comprehensive compilation of melodious Carnatic songs performed by several renowned Indian artists, played back to back."
   },
@@ -368,43 +434,32 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795919400000,
-    "stopTs": 1795921200000,
-    "title": "Images - Aaina",
-    "desc": "The host converses with successful women from different walks of life about their journey and experiences along with various other topics."
+    "startTs": 1796005800000,
+    "stopTs": 1796007600000,
+    "title": "Raag Rang Shastra Ke Sang",
+    "desc": "The host teaches various singing techniques practiced and perfected by renowned classical singers in order to help the audience benefit from it."
   },
   {
     "start": "03:00",
-    "stop": "03:30",
+    "stop": "03:35",
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795921200000,
-    "stopTs": 1795923000000,
-    "title": "Kashi Darshan",
-    "desc": "The presenter sheds light on the biggest attractions and spiritual significance of Varanasi, a city on the banks of the Ganges."
+    "startTs": 1796007600000,
+    "stopTs": 1796009700000,
+    "title": "National Programme Of Music",
+    "desc": "Prominent artists perform different musical pieces, which include renditions of Hindustani classical and Carnatic classical music."
   },
   {
-    "start": "03:30",
-    "stop": "04:00",
-    "channel": "DDBHARTI.in",
-    "channelId": "DDBHARTI.in",
-    "channelName": "DD BHARTI",
-    "startTs": 1795923000000,
-    "stopTs": 1795924800000,
-    "title": "Dhadkan Dilli Ki",
-    "desc": "The host travels the length and breadth of New Delhi talking to people about various topics and bringing to light various unheard and unseen stories and talents."
-  },
-  {
-    "start": "04:00",
+    "start": "03:35",
     "stop": "04:30",
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795924800000,
-    "stopTs": 1795926600000,
-    "title": "Dastkari Ki Duniya",
-    "desc": "The host showcases India&apos;s traditional handicrafts and craftsmanship, promoting artisans and their arts such as wood carving and block printing."
+    "startTs": 1796009700000,
+    "stopTs": 1796013000000,
+    "title": "DD Morning Show",
+    "desc": "Experts and industry leaders join an insightful discussion, covering a wide range of topics, including economy, technology, social issues and cultural developments."
   },
   {
     "start": "04:30",
@@ -412,9 +467,9 @@
     "channel": "DDBHARTI.in",
     "channelId": "DDBHARTI.in",
     "channelName": "DD BHARTI",
-    "startTs": 1795926600000,
-    "stopTs": 1795928400000,
-    "title": "Sahitya Samvaad",
-    "desc": "The host invites eminent scholars and authors to discuss various aspects of literature, shedding light on creativity, culture and significant writings."
+    "startTs": 1796013000000,
+    "stopTs": 1796014800000,
+    "title": "Amazing North East Diaries",
+    "desc": "The host delivers a detailed report on the North-Eastern states of India by shedding light on their culture, traditions and customs."
   }
 ]
