@@ -1,731 +1,5 @@
 [
   {
-    "start": "05:55",
-    "stop": "06:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796018100000,
-    "stopTs": 1796019900000,
-    "title": "CMS Commercial",
-    "desc": "CMS Commercial"
-  },
-  {
-    "start": "06:25",
-    "stop": "07:00",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796019900000,
-    "stopTs": 1796022000000,
-    "title": "Up Live + Cutting Chai",
-    "desc": "Up Live + Cutting Chai"
-  },
-  {
-    "start": "07:00",
-    "stop": "07:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796022000000,
-    "stopTs": 1796023500000,
-    "title": "Superfast",
-    "desc": "Superfast"
-  },
-  {
-    "start": "07:25",
-    "stop": "08:00",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796023500000,
-    "stopTs": 1796025600000,
-    "title": "Up Live",
-    "desc": "Up Live"
-  },
-  {
-    "start": "08:00",
-    "stop": "08:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796025600000,
-    "stopTs": 1796027100000,
-    "title": "Dophar War",
-    "desc": "Dophar War"
-  },
-  {
-    "start": "08:25",
-    "stop": "08:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796027100000,
-    "stopTs": 1796028900000,
-    "title": "CMS Commercial",
-    "desc": "CMS Commercial"
-  },
-  {
-    "start": "08:55",
-    "stop": "09:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796028900000,
-    "stopTs": 1796030700000,
-    "title": "Superfast",
-    "desc": "Superfast"
-  },
-  {
-    "start": "09:25",
-    "stop": "10:01",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796030700000,
-    "stopTs": 1796032860000,
-    "title": "3 PM Badi Khabar",
-    "desc": "3 PM Badi Khabar"
-  },
-  {
-    "start": "10:01",
-    "stop": "10:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796032860000,
-    "stopTs": 1796034300000,
-    "title": "Anhoni+3@33+Cutting Chai",
-    "desc": "Anhoni+333+Cutting Chai"
-  },
-  {
-    "start": "10:25",
-    "stop": "10:30",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796034300000,
-    "stopTs": 1796034600000,
-    "title": "Up Top 15",
-    "desc": "Up Top 15"
-  },
-  {
-    "start": "10:30",
-    "stop": "10:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796034600000,
-    "stopTs": 1796036100000,
-    "title": "Up Live",
-    "desc": "Up Live"
-  },
-  {
-    "start": "10:55",
-    "stop": "11:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796036100000,
-    "stopTs": 1796037900000,
-    "title": "Superfast",
-    "desc": "Superfast"
-  },
-  {
-    "start": "11:25",
-    "stop": "12:00",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796037900000,
-    "stopTs": 1796040000000,
-    "title": "5Badi Khabre",
-    "desc": "5Badi Khabre"
-  },
-  {
-    "start": "12:00",
-    "stop": "12:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796040000000,
-    "stopTs": 1796041500000,
-    "title": "Jungle",
-    "desc": "Jungle"
-  },
-  {
-    "start": "12:25",
-    "stop": "13:00",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796041500000,
-    "stopTs": 1796043600000,
-    "title": "Akhada",
-    "desc": "Akhada"
-  },
-  {
-    "start": "13:00",
-    "stop": "13:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796043600000,
-    "stopTs": 1796045100000,
-    "title": "Superfast+Cutting Chai",
-    "desc": "Superfast+Cutting Chai"
-  },
-  {
-    "start": "13:25",
-    "stop": "13:57",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796045100000,
-    "stopTs": 1796047020000,
-    "title": "Maha Bulletin",
-    "desc": "Maha Bulletin"
-  },
-  {
-    "start": "13:57",
-    "stop": "14:13",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796047020000,
-    "stopTs": 1796047980000,
-    "title": "HL+Special+3@33",
-    "desc": "HL+Special+333"
-  },
-  {
-    "start": "14:13",
-    "stop": "14:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796047980000,
-    "stopTs": 1796048700000,
-    "title": "Cutting Chai",
-    "desc": "Cutting Chai"
-  },
-  {
-    "start": "14:25",
-    "stop": "15:30",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796048700000,
-    "stopTs": 1796052600000,
-    "title": "The Debate With Brajesh Mishra",
-    "desc": "The Debate With Brajesh Mishra"
-  },
-  {
-    "start": "15:30",
-    "stop": "15:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796052600000,
-    "stopTs": 1796054100000,
-    "title": "Superfast",
-    "desc": "Superfast"
-  },
-  {
-    "start": "15:55",
-    "stop": "16:31",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796054100000,
-    "stopTs": 1796056260000,
-    "title": "Hukumat 2019",
-    "desc": "Hukumat 2019"
-  },
-  {
-    "start": "16:31",
-    "stop": "17:00",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796056260000,
-    "stopTs": 1796058000000,
-    "title": "3@33+Full & Final Bulletin",
-    "desc": "333+Full and Final Bulletin"
-  },
-  {
-    "start": "17:00",
-    "stop": "17:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796058000000,
-    "stopTs": 1796059500000,
-    "title": "Jungle",
-    "desc": "Jungle"
-  },
-  {
-    "start": "17:25",
-    "stop": "17:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796059500000,
-    "stopTs": 1796061300000,
-    "title": "Anhoni+Crime+SF",
-    "desc": "Anhoni+Crime+SF"
-  },
-  {
-    "start": "17:55",
-    "stop": "18:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796061300000,
-    "stopTs": 1796063100000,
-    "title": "The Debate With Brajesh Mishra",
-    "desc": "The Debate With Brajesh Mishra"
-  },
-  {
-    "start": "18:25",
-    "stop": "18:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796063100000,
-    "stopTs": 1796064900000,
-    "title": "Full & Final Bulletin",
-    "desc": "Full and Final Bulletin"
-  },
-  {
-    "start": "18:55",
-    "stop": "19:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796064900000,
-    "stopTs": 1796066700000,
-    "title": "Anhoni+Crime+SF",
-    "desc": "Anhoni+Crime+SF"
-  },
-  {
-    "start": "19:25",
-    "stop": "19:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796066700000,
-    "stopTs": 1796068500000,
-    "title": "Full & Final Bulletin",
-    "desc": "Full and Final Bulletin"
-  },
-  {
-    "start": "19:55",
-    "stop": "20:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796068500000,
-    "stopTs": 1796070300000,
-    "title": "Jungle",
-    "desc": "Jungle"
-  },
-  {
-    "start": "20:25",
-    "stop": "20:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796070300000,
-    "stopTs": 1796072100000,
-    "title": "Full & Final Bulletin",
-    "desc": "Full and Final Bulletin"
-  },
-  {
-    "start": "20:55",
-    "stop": "21:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796072100000,
-    "stopTs": 1796073900000,
-    "title": "Anhoni+Crime+SF",
-    "desc": "Anhoni+Crime+SF"
-  },
-  {
-    "start": "21:25",
-    "stop": "21:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796073900000,
-    "stopTs": 1796075700000,
-    "title": "Full & Final Bulletin",
-    "desc": "Full and Final Bulletin"
-  },
-  {
-    "start": "21:55",
-    "stop": "22:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796075700000,
-    "stopTs": 1796077500000,
-    "title": "Jungle",
-    "desc": "Jungle"
-  },
-  {
-    "start": "22:25",
-    "stop": "22:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796077500000,
-    "stopTs": 1796079300000,
-    "title": "Full & Final Bulletin",
-    "desc": "Full and Final Bulletin"
-  },
-  {
-    "start": "22:55",
-    "stop": "23:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796079300000,
-    "stopTs": 1796081100000,
-    "title": "Anhoni+Crime+SF",
-    "desc": "Anhoni+Crime+SF"
-  },
-  {
-    "start": "23:25",
-    "stop": "23:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796081100000,
-    "stopTs": 1796082900000,
-    "title": "Full & Final Bulletin",
-    "desc": "Full and Final Bulletin"
-  },
-  {
-    "start": "23:55",
-    "stop": "00:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796082900000,
-    "stopTs": 1796084700000,
-    "title": "Teleshopping",
-    "desc": "The host illustrates a wide selection of products ranging from home decor to kitchenware that can be purchased from the comforts of one&apos;s home."
-  },
-  {
-    "start": "00:25",
-    "stop": "00:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796084700000,
-    "stopTs": 1796086500000,
-    "title": "Teleshopping",
-    "desc": "The host illustrates a wide selection of products ranging from home decor to kitchenware that can be purchased from the comforts of one&apos;s home."
-  },
-  {
-    "start": "00:55",
-    "stop": "01:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796086500000,
-    "stopTs": 1796088300000,
-    "title": "Superfast",
-    "desc": "Superfast"
-  },
-  {
-    "start": "01:25",
-    "stop": "01:45",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796088300000,
-    "stopTs": 1796089500000,
-    "title": "CMS Commercial",
-    "desc": "CMS Commercial"
-  },
-  {
-    "start": "01:45",
-    "stop": "02:00",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796089500000,
-    "stopTs": 1796090400000,
-    "title": "Superfast",
-    "desc": "Superfast"
-  },
-  {
-    "start": "02:00",
-    "stop": "02:30",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796090400000,
-    "stopTs": 1796092200000,
-    "title": "Hl+Bulletin",
-    "desc": "Hl+Bulletin"
-  },
-  {
-    "start": "02:30",
-    "stop": "02:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796092200000,
-    "stopTs": 1796093700000,
-    "title": "Bulletin",
-    "desc": "Bulletin"
-  },
-  {
-    "start": "02:55",
-    "stop": "03:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796093700000,
-    "stopTs": 1796095500000,
-    "title": "Bulletin+Nakshatra",
-    "desc": "Bulletin+Nakshatra"
-  },
-  {
-    "start": "03:25",
-    "stop": "03:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796095500000,
-    "stopTs": 1796097300000,
-    "title": "Anhoni+Superfast",
-    "desc": "Anhoni+Superfast"
-  },
-  {
-    "start": "03:55",
-    "stop": "04:30",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796097300000,
-    "stopTs": 1796099400000,
-    "title": "Power Center+Special",
-    "desc": "Power Center+Special"
-  },
-  {
-    "start": "04:30",
-    "stop": "04:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796099400000,
-    "stopTs": 1796100900000,
-    "title": "3Min 33 Khabre+Up Live",
-    "desc": "3Min 33 Khabre+Up Live"
-  },
-  {
-    "start": "04:55",
-    "stop": "05:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796100900000,
-    "stopTs": 1796102700000,
-    "title": "Superfast+Cutting Chai",
-    "desc": "Superfast+Cutting Chai"
-  },
-  {
-    "start": "05:25",
-    "stop": "05:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796102700000,
-    "stopTs": 1796104500000,
-    "title": "Up Live",
-    "desc": "Up Live"
-  },
-  {
-    "start": "05:55",
-    "stop": "06:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796104500000,
-    "stopTs": 1796106300000,
-    "title": "Jungle",
-    "desc": "Jungle"
-  },
-  {
-    "start": "06:25",
-    "stop": "07:00",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796106300000,
-    "stopTs": 1796108400000,
-    "title": "Up Live",
-    "desc": "Up Live"
-  },
-  {
-    "start": "07:00",
-    "stop": "07:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796108400000,
-    "stopTs": 1796109900000,
-    "title": "Hukumat",
-    "desc": "Hukumat"
-  },
-  {
-    "start": "07:25",
-    "stop": "08:00",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796109900000,
-    "stopTs": 1796112000000,
-    "title": "Up Live",
-    "desc": "Up Live"
-  },
-  {
-    "start": "08:00",
-    "stop": "08:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796112000000,
-    "stopTs": 1796113500000,
-    "title": "Dophar War",
-    "desc": "Dophar War"
-  },
-  {
-    "start": "08:25",
-    "stop": "08:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796113500000,
-    "stopTs": 1796115300000,
-    "title": "CMS Commercial",
-    "desc": "CMS Commercial"
-  },
-  {
-    "start": "08:55",
-    "stop": "09:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796115300000,
-    "stopTs": 1796117100000,
-    "title": "Superfast",
-    "desc": "Superfast"
-  },
-  {
-    "start": "09:25",
-    "stop": "10:01",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796117100000,
-    "stopTs": 1796119260000,
-    "title": "3 PM Badi Khabar",
-    "desc": "3 PM Badi Khabar"
-  },
-  {
-    "start": "10:01",
-    "stop": "10:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796119260000,
-    "stopTs": 1796120700000,
-    "title": "Anhoni+3@33+Cutting Chai",
-    "desc": "Anhoni+333+Cutting Chai"
-  },
-  {
-    "start": "10:25",
-    "stop": "10:30",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796120700000,
-    "stopTs": 1796121000000,
-    "title": "Up Top 15",
-    "desc": "Up Top 15"
-  },
-  {
-    "start": "10:30",
-    "stop": "10:55",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796121000000,
-    "stopTs": 1796122500000,
-    "title": "Up Live",
-    "desc": "Up Live"
-  },
-  {
-    "start": "10:55",
-    "stop": "11:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796122500000,
-    "stopTs": 1796124300000,
-    "title": "Superfast",
-    "desc": "Superfast"
-  },
-  {
-    "start": "11:25",
-    "stop": "12:00",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796124300000,
-    "stopTs": 1796126400000,
-    "title": "5Badi Khabre",
-    "desc": "5Badi Khabre"
-  },
-  {
-    "start": "12:00",
-    "stop": "12:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796126400000,
-    "stopTs": 1796127900000,
-    "title": "Jungle",
-    "desc": "Jungle"
-  },
-  {
-    "start": "12:25",
-    "stop": "13:00",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796127900000,
-    "stopTs": 1796130000000,
-    "title": "Akhada",
-    "desc": "Akhada"
-  },
-  {
-    "start": "13:00",
-    "stop": "13:25",
-    "channel": "BharatSamachar.in",
-    "channelId": "BharatSamachar.in",
-    "channelName": "Bharat Samachar",
-    "startTs": 1796130000000,
-    "stopTs": 1796131500000,
-    "title": "Superfast+Cutting Chai",
-    "desc": "Superfast+Cutting Chai"
-  },
-  {
     "start": "13:25",
     "stop": "13:57",
     "channel": "BharatSamachar.in",
@@ -734,7 +8,7 @@
     "startTs": 1796131500000,
     "stopTs": 1796133420000,
     "title": "Maha Bulletin",
-    "desc": "Maha Bulletin"
+    "desc": "The host offers in-depth coverage and analysis of significant national and global events."
   },
   {
     "start": "13:57",
@@ -744,8 +18,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796133420000,
     "stopTs": 1796134380000,
-    "title": "HL+Special+3@33",
-    "desc": "HL+Special+333"
+    "title": "HL / Special",
+    "desc": "The host presents the latest news stories from all around the region."
   },
   {
     "start": "14:13",
@@ -756,7 +30,7 @@
     "startTs": 1796134380000,
     "stopTs": 1796135100000,
     "title": "Cutting Chai",
-    "desc": "Cutting Chai"
+    "desc": "The presenter asks local residents about their views on various national issues."
   },
   {
     "start": "14:25",
@@ -766,8 +40,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796135100000,
     "stopTs": 1796139000000,
-    "title": "The Debate With Brajesh Mishra",
-    "desc": "The Debate With Brajesh Mishra"
+    "title": "Power Center / Special",
+    "desc": "The host provides a thorough dissection of the latest updates on Indian politics."
   },
   {
     "start": "15:30",
@@ -777,8 +51,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796139000000,
     "stopTs": 1796140500000,
-    "title": "Superfast",
-    "desc": "Superfast"
+    "title": "100 Samachar",
+    "desc": "The host presents the top 100 news stories on different topics in quick succession."
   },
   {
     "start": "15:55",
@@ -788,8 +62,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796140500000,
     "stopTs": 1796142660000,
-    "title": "Hukumat 2019",
-    "desc": "Hukumat 2019"
+    "title": "Power Center / Special",
+    "desc": "The host provides a thorough dissection of the latest updates on Indian politics."
   },
   {
     "start": "16:31",
@@ -799,8 +73,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796142660000,
     "stopTs": 1796144400000,
-    "title": "3@33+Full & Final Bulletin",
-    "desc": "333+Full and Final Bulletin"
+    "title": "Full & Final Bulletin",
+    "desc": "The host presents some of the latest news stories, current affairs and developments."
   },
   {
     "start": "17:00",
@@ -810,19 +84,19 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796144400000,
     "stopTs": 1796145900000,
-    "title": "Jungle",
-    "desc": "Jungle"
+    "title": "100 Samachar + Cutting Chai",
+    "desc": "The host presents the top 100 global news stories, highlighting major civic issues."
   },
   {
     "start": "17:25",
-    "stop": "17:55",
+    "stop": "18:25",
     "channel": "BharatSamachar.in",
     "channelId": "BharatSamachar.in",
     "channelName": "Bharat Samachar",
     "startTs": 1796145900000,
-    "stopTs": 1796147700000,
-    "title": "Anhoni+Crime+SF",
-    "desc": "Anhoni+Crime+SF"
+    "stopTs": 1796149500000,
+    "title": "Anhoni / Crime / SF / Power CE",
+    "desc": "The host presents a report of shocking events; the host presents the latest news."
   },
   {
     "start": "17:55",
@@ -837,14 +111,25 @@
   },
   {
     "start": "18:25",
-    "stop": "18:55",
+    "stop": "18:30",
     "channel": "BharatSamachar.in",
     "channelId": "BharatSamachar.in",
     "channelName": "Bharat Samachar",
     "startTs": 1796149500000,
+    "stopTs": 1796149800000,
+    "title": "Full & Final Bulletin",
+    "desc": "The host presents some of the latest news stories, current affairs and developments."
+  },
+  {
+    "start": "18:30",
+    "stop": "18:55",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796149800000,
     "stopTs": 1796151300000,
     "title": "Full & Final Bulletin",
-    "desc": "Full and Final Bulletin"
+    "desc": "The host presents some of the latest news stories, current affairs and developments."
   },
   {
     "start": "18:55",
@@ -854,8 +139,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796151300000,
     "stopTs": 1796153100000,
-    "title": "Anhoni+Crime+SF",
-    "desc": "Anhoni+Crime+SF"
+    "title": "Anhoni / Crime / SF",
+    "desc": "The host presents report on untoward incidents; the presenter sheds light on to some crime reports."
   },
   {
     "start": "19:25",
@@ -866,7 +151,7 @@
     "startTs": 1796153100000,
     "stopTs": 1796154900000,
     "title": "Full & Final Bulletin",
-    "desc": "Full and Final Bulletin"
+    "desc": "The host presents some of the latest news stories, current affairs and developments."
   },
   {
     "start": "19:55",
@@ -876,8 +161,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796154900000,
     "stopTs": 1796156700000,
-    "title": "Jungle",
-    "desc": "Jungle"
+    "title": "100 Samachar",
+    "desc": "The host presents the top 100 news stories on different topics in quick succession."
   },
   {
     "start": "20:25",
@@ -888,7 +173,7 @@
     "startTs": 1796156700000,
     "stopTs": 1796158500000,
     "title": "Full & Final Bulletin",
-    "desc": "Full and Final Bulletin"
+    "desc": "The host presents some of the latest news stories, current affairs and developments."
   },
   {
     "start": "20:55",
@@ -898,8 +183,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796158500000,
     "stopTs": 1796160300000,
-    "title": "Anhoni+Crime+SF",
-    "desc": "Anhoni+Crime+SF"
+    "title": "Anhoni / Crime / SF",
+    "desc": "The host presents report on untoward incidents; the presenter sheds light on to some crime reports."
   },
   {
     "start": "21:25",
@@ -910,7 +195,7 @@
     "startTs": 1796160300000,
     "stopTs": 1796162100000,
     "title": "Full & Final Bulletin",
-    "desc": "Full and Final Bulletin"
+    "desc": "The host presents some of the latest news stories, current affairs and developments."
   },
   {
     "start": "21:55",
@@ -920,8 +205,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796162100000,
     "stopTs": 1796163900000,
-    "title": "Jungle",
-    "desc": "Jungle"
+    "title": "100 Samachar",
+    "desc": "The host presents the top 100 news stories on different topics in quick succession."
   },
   {
     "start": "22:25",
@@ -932,7 +217,7 @@
     "startTs": 1796163900000,
     "stopTs": 1796165700000,
     "title": "Full & Final Bulletin",
-    "desc": "Full and Final Bulletin"
+    "desc": "The host presents some of the latest news stories, current affairs and developments."
   },
   {
     "start": "22:55",
@@ -942,8 +227,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796165700000,
     "stopTs": 1796167500000,
-    "title": "Anhoni+Crime+SF",
-    "desc": "Anhoni+Crime+SF"
+    "title": "Anhoni / Crime / SF",
+    "desc": "The host presents report on untoward incidents; the presenter sheds light on to some crime reports."
   },
   {
     "start": "23:25",
@@ -954,7 +239,7 @@
     "startTs": 1796167500000,
     "stopTs": 1796169300000,
     "title": "Full & Final Bulletin",
-    "desc": "Full and Final Bulletin"
+    "desc": "The host presents some of the latest news stories, current affairs and developments."
   },
   {
     "start": "23:55",
@@ -964,8 +249,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796169300000,
     "stopTs": 1796171100000,
-    "title": "Teleshopping",
-    "desc": "The host illustrates a wide selection of products ranging from home decor to kitchenware that can be purchased from the comforts of one&apos;s home."
+    "title": "TVC",
+    "desc": "The host presents a wide selection of products across different categories."
   },
   {
     "start": "00:25",
@@ -975,8 +260,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796171100000,
     "stopTs": 1796172900000,
-    "title": "Teleshopping",
-    "desc": "The host illustrates a wide selection of products ranging from home decor to kitchenware that can be purchased from the comforts of one&apos;s home."
+    "title": "TVC",
+    "desc": "The host presents a wide selection of products across different categories."
   },
   {
     "start": "00:55",
@@ -986,8 +271,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796172900000,
     "stopTs": 1796174700000,
-    "title": "Superfast",
-    "desc": "Superfast"
+    "title": "100 Samachar",
+    "desc": "The host presents the top 100 news stories on different topics in quick succession."
   },
   {
     "start": "01:25",
@@ -997,8 +282,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796174700000,
     "stopTs": 1796175900000,
-    "title": "CMS Commercial",
-    "desc": "CMS Commercial"
+    "title": "Commercial",
+    "desc": "The host promotes a range of products that can be bought from the comfort of one&apos;s home."
   },
   {
     "start": "01:45",
@@ -1008,8 +293,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796175900000,
     "stopTs": 1796176800000,
-    "title": "Superfast",
-    "desc": "Superfast"
+    "title": "100 Samachar",
+    "desc": "The host presents the top 100 news stories on different topics in quick succession."
   },
   {
     "start": "02:00",
@@ -1019,8 +304,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796176800000,
     "stopTs": 1796178600000,
-    "title": "Hl+Bulletin",
-    "desc": "Hl+Bulletin"
+    "title": "HL / Bulletin",
+    "desc": "Journalists report the latest news stories and current events in Uttar Pradesh."
   },
   {
     "start": "02:30",
@@ -1030,8 +315,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796178600000,
     "stopTs": 1796180100000,
-    "title": "Bulletin",
-    "desc": "Bulletin"
+    "title": "100 Samachar",
+    "desc": "The host presents the top 100 news stories on different topics in quick succession."
   },
   {
     "start": "02:55",
@@ -1041,8 +326,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796180100000,
     "stopTs": 1796181900000,
-    "title": "Bulletin+Nakshatra",
-    "desc": "Bulletin+Nakshatra"
+    "title": "Bulletin / Nakshatra",
+    "desc": "Bringing the best in television."
   },
   {
     "start": "03:25",
@@ -1052,8 +337,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796181900000,
     "stopTs": 1796183700000,
-    "title": "Anhoni+Superfast",
-    "desc": "Anhoni+Superfast"
+    "title": "100 Samachar",
+    "desc": "The host presents the top 100 news stories on different topics in quick succession."
   },
   {
     "start": "03:55",
@@ -1063,8 +348,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796183700000,
     "stopTs": 1796185800000,
-    "title": "Hukumat",
-    "desc": "Hukumat"
+    "title": "Power Center / Special",
+    "desc": "The host provides a thorough dissection of the latest updates on Indian politics."
   },
   {
     "start": "04:30",
@@ -1074,8 +359,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796185800000,
     "stopTs": 1796187300000,
-    "title": "3Min 33 Khabre+Up Live",
-    "desc": "3Min 33 Khabre+Up Live"
+    "title": "Breaking News",
+    "desc": "The host presents numerous top stories, latest happenings and significant updates."
   },
   {
     "start": "04:55",
@@ -1085,8 +370,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796187300000,
     "stopTs": 1796189100000,
-    "title": "Superfast+Cutting Chai",
-    "desc": "Superfast+Cutting Chai"
+    "title": "100 Samachar + Cutting Chai",
+    "desc": "The host presents the top 100 global news stories, highlighting major civic issues."
   },
   {
     "start": "05:25",
@@ -1096,8 +381,8 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796189100000,
     "stopTs": 1796190900000,
-    "title": "Up Live",
-    "desc": "Up Live"
+    "title": "Breaking News",
+    "desc": "The host presents numerous top stories, latest happenings and significant updates."
   },
   {
     "start": "05:55",
@@ -1107,7 +392,766 @@
     "channelName": "Bharat Samachar",
     "startTs": 1796190900000,
     "stopTs": 1796192700000,
+    "title": "UP Diary",
+    "desc": "The host discusses the contributions of various people to the growth of Uttar Pradesh."
+  },
+  {
+    "start": "06:25",
+    "stop": "07:00",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796192700000,
+    "stopTs": 1796194800000,
+    "title": "Breaking News",
+    "desc": "The host presents numerous top stories, latest happenings and significant updates."
+  },
+  {
+    "start": "07:00",
+    "stop": "07:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796194800000,
+    "stopTs": 1796196300000,
+    "title": "100 Samachar",
+    "desc": "The host presents the top 100 news stories on different topics in quick succession."
+  },
+  {
+    "start": "07:25",
+    "stop": "08:00",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796196300000,
+    "stopTs": 1796198400000,
+    "title": "Breaking News",
+    "desc": "The host presents numerous top stories, latest happenings and significant updates."
+  },
+  {
+    "start": "08:00",
+    "stop": "08:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796198400000,
+    "stopTs": 1796199900000,
+    "title": "100 Samachar",
+    "desc": "The host presents the top 100 news stories on different topics in quick succession."
+  },
+  {
+    "start": "08:25",
+    "stop": "08:55",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796199900000,
+    "stopTs": 1796201700000,
+    "title": "CMS Commercial",
+    "desc": "Bringing the best in television."
+  },
+  {
+    "start": "08:55",
+    "stop": "09:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796201700000,
+    "stopTs": 1796203500000,
+    "title": "100 Samachar",
+    "desc": "The host presents the top 100 news stories on different topics in quick succession."
+  },
+  {
+    "start": "09:25",
+    "stop": "10:01",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796203500000,
+    "stopTs": 1796205660000,
+    "title": "3 Pm Badi Khabar",
+    "desc": "The host presents major news stories that are making headlines on significant matters in India."
+  },
+  {
+    "start": "10:01",
+    "stop": "10:30",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796205660000,
+    "stopTs": 1796207400000,
+    "title": "Anhoni / Crime Cutting",
+    "desc": "The host sheds light on the latest crime stories from different parts of the country."
+  },
+  {
+    "start": "10:25",
+    "stop": "10:30",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796207100000,
+    "stopTs": 1796207400000,
+    "title": "Up Top 15",
+    "desc": "Up Top 15"
+  },
+  {
+    "start": "10:30",
+    "stop": "10:55",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796207400000,
+    "stopTs": 1796208900000,
+    "title": "Breaking News",
+    "desc": "The host presents numerous top stories, latest happenings and significant updates."
+  },
+  {
+    "start": "10:55",
+    "stop": "11:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796208900000,
+    "stopTs": 1796210700000,
+    "title": "100 Samachar",
+    "desc": "The host presents the top 100 news stories on different topics in quick succession."
+  },
+  {
+    "start": "11:25",
+    "stop": "12:00",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796210700000,
+    "stopTs": 1796212800000,
+    "title": "5 Pm Badi Khabar",
+    "desc": "The host presents the top stories of the day from across the country."
+  },
+  {
+    "start": "12:00",
+    "stop": "12:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796212800000,
+    "stopTs": 1796214300000,
+    "title": "UP Diary",
+    "desc": "The host discusses the contributions of various people to the growth of Uttar Pradesh."
+  },
+  {
+    "start": "12:25",
+    "stop": "13:00",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796214300000,
+    "stopTs": 1796216400000,
+    "title": "Dood Ka Dood Live",
+    "desc": "Bringing the best in television."
+  },
+  {
+    "start": "13:00",
+    "stop": "13:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796216400000,
+    "stopTs": 1796217900000,
+    "title": "100 Samachar + Cutting Chai",
+    "desc": "The host presents the top 100 global news stories, highlighting major civic issues."
+  },
+  {
+    "start": "13:25",
+    "stop": "13:57",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796217900000,
+    "stopTs": 1796219820000,
+    "title": "Maha Bulletin",
+    "desc": "The host offers in-depth coverage and analysis of significant national and global events."
+  },
+  {
+    "start": "13:57",
+    "stop": "14:13",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796219820000,
+    "stopTs": 1796220780000,
+    "title": "HL / Special",
+    "desc": "The host presents the latest news stories from all around the region."
+  },
+  {
+    "start": "14:13",
+    "stop": "14:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796220780000,
+    "stopTs": 1796221500000,
+    "title": "Cutting Chai",
+    "desc": "The presenter asks local residents about their views on various national issues."
+  },
+  {
+    "start": "14:25",
+    "stop": "15:30",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796221500000,
+    "stopTs": 1796225400000,
+    "title": "Power Center / Special",
+    "desc": "The host provides a thorough dissection of the latest updates on Indian politics."
+  },
+  {
+    "start": "15:30",
+    "stop": "15:55",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796225400000,
+    "stopTs": 1796226900000,
+    "title": "100 Samachar",
+    "desc": "The host presents the top 100 news stories on different topics in quick succession."
+  },
+  {
+    "start": "15:55",
+    "stop": "16:31",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796226900000,
+    "stopTs": 1796229060000,
+    "title": "Power Center / Special",
+    "desc": "The host provides a thorough dissection of the latest updates on Indian politics."
+  },
+  {
+    "start": "16:31",
+    "stop": "17:00",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796229060000,
+    "stopTs": 1796230800000,
+    "title": "Full & Final Bulletin",
+    "desc": "The host presents some of the latest news stories, current affairs and developments."
+  },
+  {
+    "start": "17:00",
+    "stop": "17:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796230800000,
+    "stopTs": 1796232300000,
+    "title": "100 Samachar + Cutting Chai",
+    "desc": "The host presents the top 100 global news stories, highlighting major civic issues."
+  },
+  {
+    "start": "17:25",
+    "stop": "18:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796232300000,
+    "stopTs": 1796235900000,
+    "title": "Anhoni / Crime / SF / Power CE",
+    "desc": "The host presents a report of shocking events; the host presents the latest news."
+  },
+  {
+    "start": "17:55",
+    "stop": "18:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796234100000,
+    "stopTs": 1796235900000,
+    "title": "The Debate With Brajesh Mishra",
+    "desc": "The Debate With Brajesh Mishra"
+  },
+  {
+    "start": "18:25",
+    "stop": "18:30",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796235900000,
+    "stopTs": 1796236200000,
+    "title": "Full & Final Bulletin",
+    "desc": "The host presents some of the latest news stories, current affairs and developments."
+  },
+  {
+    "start": "18:55",
+    "stop": "19:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796237700000,
+    "stopTs": 1796239500000,
+    "title": "Anhoni+Crime+SF",
+    "desc": "Anhoni+Crime+SF"
+  },
+  {
+    "start": "19:25",
+    "stop": "19:55",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796239500000,
+    "stopTs": 1796241300000,
+    "title": "Full & Final Bulletin",
+    "desc": "Full and Final Bulletin"
+  },
+  {
+    "start": "19:55",
+    "stop": "20:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796241300000,
+    "stopTs": 1796243100000,
     "title": "Jungle",
     "desc": "Jungle"
+  },
+  {
+    "start": "20:25",
+    "stop": "20:55",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796243100000,
+    "stopTs": 1796244900000,
+    "title": "Full & Final Bulletin",
+    "desc": "Full and Final Bulletin"
+  },
+  {
+    "start": "20:55",
+    "stop": "21:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796244900000,
+    "stopTs": 1796246700000,
+    "title": "Anhoni+Crime+SF",
+    "desc": "Anhoni+Crime+SF"
+  },
+  {
+    "start": "21:25",
+    "stop": "21:55",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796246700000,
+    "stopTs": 1796248500000,
+    "title": "Full & Final Bulletin",
+    "desc": "Full and Final Bulletin"
+  },
+  {
+    "start": "21:55",
+    "stop": "22:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796248500000,
+    "stopTs": 1796250300000,
+    "title": "Jungle",
+    "desc": "Jungle"
+  },
+  {
+    "start": "22:25",
+    "stop": "22:55",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796250300000,
+    "stopTs": 1796252100000,
+    "title": "Full & Final Bulletin",
+    "desc": "Full and Final Bulletin"
+  },
+  {
+    "start": "22:55",
+    "stop": "23:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796252100000,
+    "stopTs": 1796253900000,
+    "title": "Anhoni+Crime+SF",
+    "desc": "Anhoni+Crime+SF"
+  },
+  {
+    "start": "23:25",
+    "stop": "23:55",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796253900000,
+    "stopTs": 1796255700000,
+    "title": "Full & Final Bulletin",
+    "desc": "Full and Final Bulletin"
+  },
+  {
+    "start": "23:55",
+    "stop": "00:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796255700000,
+    "stopTs": 1796257500000,
+    "title": "Teleshopping",
+    "desc": "The host illustrates a wide selection of products ranging from home decor to kitchenware that can be purchased from the comforts of one&apos;s home."
+  },
+  {
+    "start": "00:25",
+    "stop": "00:55",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796257500000,
+    "stopTs": 1796259300000,
+    "title": "Teleshopping",
+    "desc": "The host illustrates a wide selection of products ranging from home decor to kitchenware that can be purchased from the comforts of one&apos;s home."
+  },
+  {
+    "start": "00:55",
+    "stop": "01:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796259300000,
+    "stopTs": 1796261100000,
+    "title": "Superfast",
+    "desc": "Superfast"
+  },
+  {
+    "start": "01:25",
+    "stop": "01:45",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796261100000,
+    "stopTs": 1796262300000,
+    "title": "CMS Commercial",
+    "desc": "CMS Commercial"
+  },
+  {
+    "start": "01:45",
+    "stop": "02:00",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796262300000,
+    "stopTs": 1796263200000,
+    "title": "Superfast",
+    "desc": "Superfast"
+  },
+  {
+    "start": "02:00",
+    "stop": "02:30",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796263200000,
+    "stopTs": 1796265000000,
+    "title": "Hl+Bulletin",
+    "desc": "Hl+Bulletin"
+  },
+  {
+    "start": "02:30",
+    "stop": "02:55",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796265000000,
+    "stopTs": 1796266500000,
+    "title": "Bulletin",
+    "desc": "Bulletin"
+  },
+  {
+    "start": "02:55",
+    "stop": "03:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796266500000,
+    "stopTs": 1796268300000,
+    "title": "Bulletin+Nakshatra",
+    "desc": "Bulletin+Nakshatra"
+  },
+  {
+    "start": "03:25",
+    "stop": "03:55",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796268300000,
+    "stopTs": 1796270100000,
+    "title": "Anhoni+Superfast",
+    "desc": "Anhoni+Superfast"
+  },
+  {
+    "start": "03:55",
+    "stop": "04:30",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796270100000,
+    "stopTs": 1796272200000,
+    "title": "Hukumat",
+    "desc": "Hukumat"
+  },
+  {
+    "start": "04:30",
+    "stop": "04:55",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796272200000,
+    "stopTs": 1796273700000,
+    "title": "3Min 33 Khabre+Up Live",
+    "desc": "3Min 33 Khabre+Up Live"
+  },
+  {
+    "start": "04:55",
+    "stop": "05:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796273700000,
+    "stopTs": 1796275500000,
+    "title": "Superfast+Cutting Chai",
+    "desc": "Superfast+Cutting Chai"
+  },
+  {
+    "start": "05:25",
+    "stop": "05:55",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796275500000,
+    "stopTs": 1796277300000,
+    "title": "Up Live",
+    "desc": "Up Live"
+  },
+  {
+    "start": "05:55",
+    "stop": "06:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796277300000,
+    "stopTs": 1796279100000,
+    "title": "Jungle",
+    "desc": "Jungle"
+  },
+  {
+    "start": "06:25",
+    "stop": "07:00",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796279100000,
+    "stopTs": 1796281200000,
+    "title": "Up Live",
+    "desc": "Up Live"
+  },
+  {
+    "start": "07:00",
+    "stop": "07:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796281200000,
+    "stopTs": 1796282700000,
+    "title": "Hukumat",
+    "desc": "Hukumat"
+  },
+  {
+    "start": "07:25",
+    "stop": "08:00",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796282700000,
+    "stopTs": 1796284800000,
+    "title": "Up Live",
+    "desc": "Up Live"
+  },
+  {
+    "start": "08:00",
+    "stop": "08:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796284800000,
+    "stopTs": 1796286300000,
+    "title": "Dophar War",
+    "desc": "Dophar War"
+  },
+  {
+    "start": "08:25",
+    "stop": "08:55",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796286300000,
+    "stopTs": 1796288100000,
+    "title": "CMS Commercial",
+    "desc": "CMS Commercial"
+  },
+  {
+    "start": "08:55",
+    "stop": "09:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796288100000,
+    "stopTs": 1796289900000,
+    "title": "Superfast",
+    "desc": "Superfast"
+  },
+  {
+    "start": "09:25",
+    "stop": "10:01",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796289900000,
+    "stopTs": 1796292060000,
+    "title": "3 PM Badi Khabar",
+    "desc": "3 PM Badi Khabar"
+  },
+  {
+    "start": "10:01",
+    "stop": "10:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796292060000,
+    "stopTs": 1796293500000,
+    "title": "Anhoni+3@33+Cutting Chai",
+    "desc": "Anhoni+333+Cutting Chai"
+  },
+  {
+    "start": "10:25",
+    "stop": "10:30",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796293500000,
+    "stopTs": 1796293800000,
+    "title": "Up Top 15",
+    "desc": "Up Top 15"
+  },
+  {
+    "start": "10:30",
+    "stop": "10:55",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796293800000,
+    "stopTs": 1796295300000,
+    "title": "Up Live",
+    "desc": "Up Live"
+  },
+  {
+    "start": "10:55",
+    "stop": "11:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796295300000,
+    "stopTs": 1796297100000,
+    "title": "Superfast",
+    "desc": "Superfast"
+  },
+  {
+    "start": "11:25",
+    "stop": "12:00",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796297100000,
+    "stopTs": 1796299200000,
+    "title": "5Badi Khabre",
+    "desc": "5Badi Khabre"
+  },
+  {
+    "start": "12:00",
+    "stop": "12:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796299200000,
+    "stopTs": 1796300700000,
+    "title": "Jungle",
+    "desc": "Jungle"
+  },
+  {
+    "start": "12:25",
+    "stop": "13:00",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796300700000,
+    "stopTs": 1796302800000,
+    "title": "Akhada",
+    "desc": "Akhada"
+  },
+  {
+    "start": "13:00",
+    "stop": "13:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796302800000,
+    "stopTs": 1796304300000,
+    "title": "Superfast+Cutting Chai",
+    "desc": "Superfast+Cutting Chai"
+  },
+  {
+    "start": "13:25",
+    "stop": "13:57",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796304300000,
+    "stopTs": 1796306220000,
+    "title": "Maha Bulletin",
+    "desc": "Maha Bulletin"
+  },
+  {
+    "start": "13:57",
+    "stop": "14:13",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796306220000,
+    "stopTs": 1796307180000,
+    "title": "HL+Special+3@33",
+    "desc": "HL+Special+333"
+  },
+  {
+    "start": "14:13",
+    "stop": "14:25",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796307180000,
+    "stopTs": 1796307900000,
+    "title": "Cutting Chai",
+    "desc": "Cutting Chai"
+  },
+  {
+    "start": "14:25",
+    "stop": "15:30",
+    "channel": "BharatSamachar.in",
+    "channelId": "BharatSamachar.in",
+    "channelName": "Bharat Samachar",
+    "startTs": 1796307900000,
+    "stopTs": 1796311800000,
+    "title": "The Debate With Brajesh Mishra",
+    "desc": "The Debate With Brajesh Mishra"
   }
 ]
