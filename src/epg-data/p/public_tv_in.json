@@ -1,49 +1,5 @@
 [
   {
-    "start": "13:30",
-    "stop": "14:00",
-    "channel": "PublicTV.in",
-    "channelId": "PublicTV.in",
-    "channelName": "Public TV",
-    "startTs": 1796131800000,
-    "stopTs": 1796133600000,
-    "title": "7 PM Prime News",
-    "desc": "The host presents the latest updates and developments pertaining to various political and socio-economic issues across the nation."
-  },
-  {
-    "start": "14:00",
-    "stop": "14:30",
-    "channel": "PublicTV.in",
-    "channelId": "PublicTV.in",
-    "channelName": "Public TV",
-    "startTs": 1796133600000,
-    "stopTs": 1796135400000,
-    "title": "Cine Adda",
-    "desc": "The host presents a compilation of movie reviews, live audience responses and the latest updates from the Kannada film industry."
-  },
-  {
-    "start": "14:30",
-    "stop": "15:00",
-    "channel": "PublicTV.in",
-    "channelId": "PublicTV.in",
-    "channelName": "Public TV",
-    "startTs": 1796135400000,
-    "stopTs": 1796137200000,
-    "title": "Public Super Prime",
-    "desc": "The host presents the latest news and developments surrounding various socio-economic and political issues and provides updates on current events, live."
-  },
-  {
-    "start": "15:00",
-    "stop": "15:30",
-    "channel": "PublicTV.in",
-    "channelId": "PublicTV.in",
-    "channelName": "Public TV",
-    "startTs": 1796137200000,
-    "stopTs": 1796139000000,
-    "title": "Public Super Special",
-    "desc": "The host presents the latest news and developments surrounding various socio-economic and political issues and provides updates on current events, live."
-  },
-  {
     "start": "15:30",
     "stop": "16:30",
     "channel": "PublicTV.in",
@@ -52,7 +8,7 @@
     "startTs": 1796139000000,
     "stopTs": 1796142600000,
     "title": "Big Bulletin",
-    "desc": "The host presents numerous top stories, latest events and significant updates from the happenings in and around Karnataka."
+    "desc": "The anchor delivers the latest news stories, key developments and important updates affecting the nation, keeping viewers informed on critical issues that shape the country."
   },
   {
     "start": "16:30",
@@ -107,18 +63,18 @@
     "startTs": 1796149800000,
     "stopTs": 1796151600000,
     "title": "Big Bulletin",
-    "desc": "The anchor delivers the latest news stories, key developments and important updates affecting the nation, keeping viewers informed on critical issues that shape the country."
+    "desc": "The anchor delivers the latest news stories and important updates affecting the nation."
   },
   {
     "start": "19:00",
-    "stop": "19:30",
+    "stop": "00:30",
     "channel": "PublicTV.in",
     "channelId": "PublicTV.in",
     "channelName": "Public TV",
     "startTs": 1796151600000,
-    "stopTs": 1796153400000,
-    "title": "Public Special",
-    "desc": "The host presents the latest news and developments surrounding various socio-economic and political issues and provides updates on current events, live."
+    "stopTs": 1796171400000,
+    "title": "Special Time",
+    "desc": "The host presents a special report of the latest news stories from around the region."
   },
   {
     "start": "19:30",
@@ -216,8 +172,8 @@
     "channelName": "Public TV",
     "startTs": 1796171400000,
     "stopTs": 1796173200000,
-    "title": "Nithya Pooje",
-    "desc": "A lively news show exploring various religious topics and beliefs in an engaging way."
+    "title": "Namaskara Karnataka",
+    "desc": "The host provides comprehensive coverage of impactful events shaping the state."
   },
   {
     "start": "01:00",
@@ -227,8 +183,8 @@
     "channelName": "Public TV",
     "startTs": 1796173200000,
     "stopTs": 1796175000000,
-    "title": "Special Segment",
-    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+    "title": "Good Morning Bengaluru",
+    "desc": "The host delivers the latest breaking news on various issues from Karnataka and other states."
   },
   {
     "start": "01:30",
@@ -238,19 +194,19 @@
     "channelName": "Public TV",
     "startTs": 1796175000000,
     "stopTs": 1796176800000,
-    "title": "First News Live",
-    "desc": "Stay updated with the latest breaking news, in-depth reports, and live coverage from around India and the world, delivering timely insights on politics, business, and more."
+    "title": "Rashi Bhavishya",
+    "desc": "An astrologer makes future predictions for the 12 zodiac signs based on planetary motions."
   },
   {
     "start": "02:00",
-    "stop": "02:30",
+    "stop": "03:00",
     "channel": "PublicTV.in",
     "channelId": "PublicTV.in",
     "channelName": "Public TV",
     "startTs": 1796176800000,
-    "stopTs": 1796178600000,
-    "title": "Rashi Bhavishya Live",
-    "desc": "An astrology expert predicts the future of the 12 zodiac signs on the basis of the positions of the planets and the stars. He also narrates and interprets the stories from ancient Hindu texts."
+    "stopTs": 1796180400000,
+    "title": "News Cafe",
+    "desc": "The host delivers the latest big headlines and key updates on various issues."
   },
   {
     "start": "02:30",
@@ -271,19 +227,19 @@
     "channelName": "Public TV",
     "startTs": 1796180400000,
     "stopTs": 1796182200000,
-    "title": "Cine Adda",
-    "desc": "The host presents a compilation of movie reviews, live audience responses and the latest updates from the Kannada film industry."
+    "title": "Cini Adda",
+    "desc": "The host presents the latest updates from the Kannada entertainment industry."
   },
   {
     "start": "03:30",
-    "stop": "04:00",
+    "stop": "05:00",
     "channel": "PublicTV.in",
     "channelId": "PublicTV.in",
     "channelName": "Public TV",
     "startTs": 1796182200000,
-    "stopTs": 1796184000000,
+    "stopTs": 1796187600000,
     "title": "Public News Live",
-    "desc": "Get real-time updates on major social, political, and economic events with expert analysis and diverse perspectives to keep you informed as the news unfolds."
+    "desc": "The host presents the latest news, updates and developments of the day, live."
   },
   {
     "start": "04:00",
@@ -315,8 +271,8 @@
     "channelName": "Public TV",
     "startTs": 1796187600000,
     "stopTs": 1796189400000,
-    "title": "Public Special",
-    "desc": "The host presents the latest news and developments surrounding various socio-economic and political issues and provides updates on current events, live."
+    "title": "Special Segment",
+    "desc": "The host presents the latest updates and developments from around the world."
   },
   {
     "start": "05:30",
@@ -327,7 +283,7 @@
     "startTs": 1796189400000,
     "stopTs": 1796191200000,
     "title": "Public News Live",
-    "desc": "Get real-time updates on major social, political, and economic events with expert analysis and diverse perspectives to keep you informed as the news unfolds."
+    "desc": "The host presents the latest news, updates and developments of the day, live."
   },
   {
     "start": "06:00",
@@ -337,8 +293,8 @@
     "channelName": "Public TV",
     "startTs": 1796191200000,
     "stopTs": 1796193000000,
-    "title": "Public Special",
-    "desc": "The host presents the latest news and developments surrounding various socio-economic and political issues and provides updates on current events, live."
+    "title": "Super Scenes",
+    "desc": "A comprehensive collection of interesting sequences from popular movies."
   },
   {
     "start": "06:30",
@@ -349,7 +305,7 @@
     "startTs": 1796193000000,
     "stopTs": 1796195700000,
     "title": "Public News Live",
-    "desc": "Get real-time updates on major social, political, and economic events with expert analysis and diverse perspectives to keep you informed as the news unfolds."
+    "desc": "The host presents the latest news, updates and developments of the day, live."
   },
   {
     "start": "07:15",
@@ -359,19 +315,19 @@
     "channelName": "Public TV",
     "startTs": 1796195700000,
     "stopTs": 1796196600000,
-    "title": "Teleshopping",
-    "desc": "The host showcases the features of a variety of products manufactured by renowned brands that can be purchased from the comfort of one&apos;s home."
+    "title": "Commercial",
+    "desc": "The host promotes a range of products that can be bought from the comfort of one&apos;s home."
   },
   {
     "start": "07:30",
-    "stop": "08:00",
+    "stop": "08:30",
     "channel": "PublicTV.in",
     "channelId": "PublicTV.in",
     "channelName": "Public TV",
     "startTs": 1796196600000,
-    "stopTs": 1796198400000,
+    "stopTs": 1796200200000,
     "title": "Public News Live",
-    "desc": "Get real-time updates on major social, political, and economic events with expert analysis and diverse perspectives to keep you informed as the news unfolds."
+    "desc": "The host presents the latest news, updates and developments of the day, live."
   },
   {
     "start": "08:00",
@@ -386,14 +342,14 @@
   },
   {
     "start": "08:30",
-    "stop": "09:30",
+    "stop": "09:00",
     "channel": "PublicTV.in",
     "channelId": "PublicTV.in",
     "channelName": "Public TV",
     "startTs": 1796200200000,
-    "stopTs": 1796203800000,
-    "title": "Mirror Live",
-    "desc": "The host presents the latest news and developments surrounding various socio-economic and political issues and provides updates on current events, live."
+    "stopTs": 1796202000000,
+    "title": "Public Mirror",
+    "desc": "The host presents the latest news updates from around the state and the nation."
   },
   {
     "start": "09:00",
@@ -404,7 +360,7 @@
     "startTs": 1796202000000,
     "stopTs": 1796203800000,
     "title": "Public Mirror / Special Segment",
-    "desc": "The host presents some of the latest news and events on a variety of topics; the host provides an insight into current affairs and important developments of public interest."
+    "desc": "The host presents the latest news; the host reports on current events of public interest."
   },
   {
     "start": "09:30",
@@ -415,18 +371,18 @@
     "startTs": 1796203800000,
     "stopTs": 1796205600000,
     "title": "Public News Live",
-    "desc": "Get real-time updates on major social, political, and economic events with expert analysis and diverse perspectives to keep you informed as the news unfolds."
+    "desc": "The host presents the latest news, updates and developments of the day, live."
   },
   {
     "start": "10:00",
-    "stop": "10:15",
+    "stop": "10:30",
     "channel": "PublicTV.in",
     "channelId": "PublicTV.in",
     "channelName": "Public TV",
     "startTs": 1796205600000,
-    "stopTs": 1796206500000,
-    "title": "Public Special",
-    "desc": "The host presents the latest news and developments surrounding various socio-economic and political issues and provides updates on current events, live."
+    "stopTs": 1796207400000,
+    "title": "Special",
+    "desc": "Bringing the best in television."
   },
   {
     "start": "10:15",
@@ -448,7 +404,7 @@
     "startTs": 1796207400000,
     "stopTs": 1796210100000,
     "title": "Public News Live",
-    "desc": "Get real-time updates on major social, political, and economic events with expert analysis and diverse perspectives to keep you informed as the news unfolds."
+    "desc": "The host presents the latest news, updates and developments of the day, live."
   },
   {
     "start": "11:15",
@@ -458,19 +414,19 @@
     "channelName": "Public TV",
     "startTs": 1796210100000,
     "stopTs": 1796211000000,
-    "title": "Teleshopping",
-    "desc": "The host showcases the features of a variety of products manufactured by renowned brands that can be purchased from the comfort of one&apos;s home."
+    "title": "Commercial",
+    "desc": "The host promotes a range of products that can be bought from the comfort of one&apos;s home."
   },
   {
     "start": "11:30",
-    "stop": "12:00",
+    "stop": "12:30",
     "channel": "PublicTV.in",
     "channelId": "PublicTV.in",
     "channelName": "Public TV",
     "startTs": 1796211000000,
-    "stopTs": 1796212800000,
-    "title": "Public News Live",
-    "desc": "Get real-time updates on major social, political, and economic events with expert analysis and diverse perspectives to keep you informed as the news unfolds."
+    "stopTs": 1796214600000,
+    "title": "War Room - Debate",
+    "desc": "The host moderates a panel of experts and guests as they engage in insightful discussions."
   },
   {
     "start": "12:00",
@@ -485,14 +441,14 @@
   },
   {
     "start": "12:30",
-    "stop": "13:30",
+    "stop": "13:00",
     "channel": "PublicTV.in",
     "channelId": "PublicTV.in",
     "channelName": "Public TV",
     "startTs": 1796214600000,
-    "stopTs": 1796218200000,
-    "title": "Public Super Prime",
-    "desc": "The host presents the latest news and developments surrounding various socio-economic and political issues and provides updates on current events, live."
+    "stopTs": 1796216400000,
+    "title": "Namaskara Karnataka",
+    "desc": "The host provides comprehensive coverage of impactful events shaping the state."
   },
   {
     "start": "13:00",
@@ -503,7 +459,7 @@
     "startTs": 1796216400000,
     "stopTs": 1796218200000,
     "title": "Super Scenes",
-    "desc": "A comprehensive collection of interesting and entertaining scenes and sequences from popular movies in the Indian film industry."
+    "desc": "A comprehensive collection of interesting sequences from popular movies."
   },
   {
     "start": "13:30",
@@ -513,8 +469,8 @@
     "channelName": "Public TV",
     "startTs": 1796218200000,
     "stopTs": 1796220000000,
-    "title": "Corona Alert",
-    "desc": "Reporters investigate and reveal the developments taking place all across the state in the wake of COVID-19. They comment on crucial matters related to the pandemic."
+    "title": "7 PM Prime News",
+    "desc": "The host presents the latest updates on various pressing issues across the nation."
   },
   {
     "start": "14:00",
@@ -524,8 +480,8 @@
     "channelName": "Public TV",
     "startTs": 1796220000000,
     "stopTs": 1796221800000,
-    "title": "Cine Adda",
-    "desc": "The host presents a compilation of movie reviews, live audience responses and the latest updates from the Kannada film industry."
+    "title": "Cini Adda",
+    "desc": "The host presents the latest updates from the Kannada entertainment industry."
   },
   {
     "start": "14:30",
@@ -536,7 +492,7 @@
     "startTs": 1796221800000,
     "stopTs": 1796223600000,
     "title": "Public Super Prime",
-    "desc": "The host presents the latest news and developments surrounding various socio-economic and political issues and provides updates on current events, live."
+    "desc": "The host presents a detailed analysis of some of the major political and economic news updates."
   },
   {
     "start": "15:00",
@@ -547,7 +503,7 @@
     "startTs": 1796223600000,
     "stopTs": 1796225400000,
     "title": "Public Super Special",
-    "desc": "The host presents the latest news and developments surrounding various socio-economic and political issues and provides updates on current events, live."
+    "desc": "The host gives a detailed insight into relevant issues that concern the people at large."
   },
   {
     "start": "15:30",
@@ -558,7 +514,7 @@
     "startTs": 1796225400000,
     "stopTs": 1796229000000,
     "title": "Big Bulletin",
-    "desc": "The host presents numerous top stories, latest events and significant updates from the happenings in and around Karnataka."
+    "desc": "The anchor delivers the latest news stories and important updates affecting the nation."
   },
   {
     "start": "16:30",
@@ -568,8 +524,8 @@
     "channelName": "Public TV",
     "startTs": 1796229000000,
     "stopTs": 1796230800000,
-    "title": "Bangalore Today",
-    "desc": "This program features exclusive news, updates, current affairs and developments about the city of Bangalore, Karnataka."
+    "title": "Bengaluru Today",
+    "desc": "The host presents the day&apos;s top news on a variety of topics related to Bengaluru."
   },
   {
     "start": "17:00",
@@ -580,7 +536,7 @@
     "startTs": 1796230800000,
     "stopTs": 1796232600000,
     "title": "Special Time",
-    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+    "desc": "The host presents a special report of the latest news stories from around the region."
   },
   {
     "start": "17:30",
@@ -590,19 +546,19 @@
     "channelName": "Public TV",
     "startTs": 1796232600000,
     "stopTs": 1796234400000,
-    "title": "Last News",
-    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+    "title": "Public News Live",
+    "desc": "The host presents the latest news, updates and developments of the day, live."
   },
   {
     "start": "18:00",
-    "stop": "19:00",
+    "stop": "18:30",
     "channel": "PublicTV.in",
     "channelId": "PublicTV.in",
     "channelName": "Public TV",
     "startTs": 1796234400000,
-    "stopTs": 1796238000000,
+    "stopTs": 1796236200000,
     "title": "Big Bulletin",
-    "desc": "The host presents numerous top stories, latest events and significant updates from the happenings in and around Karnataka."
+    "desc": "The anchor delivers the latest news stories and important updates affecting the nation."
   },
   {
     "start": "19:00",
@@ -1010,5 +966,38 @@
     "stopTs": 1796310000000,
     "title": "Public Super Prime",
     "desc": "The host presents the latest news and developments surrounding various socio-economic and political issues and provides updates on current events, live."
+  },
+  {
+    "start": "15:00",
+    "stop": "15:30",
+    "channel": "PublicTV.in",
+    "channelId": "PublicTV.in",
+    "channelName": "Public TV",
+    "startTs": 1796310000000,
+    "stopTs": 1796311800000,
+    "title": "Public Super Special",
+    "desc": "The host presents the latest news and developments surrounding various socio-economic and political issues and provides updates on current events, live."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:30",
+    "channel": "PublicTV.in",
+    "channelId": "PublicTV.in",
+    "channelName": "Public TV",
+    "startTs": 1796311800000,
+    "stopTs": 1796315400000,
+    "title": "Big Bulletin",
+    "desc": "The host presents numerous top stories, latest events and significant updates from the happenings in and around Karnataka."
+  },
+  {
+    "start": "16:30",
+    "stop": "17:00",
+    "channel": "PublicTV.in",
+    "channelId": "PublicTV.in",
+    "channelName": "Public TV",
+    "startTs": 1796315400000,
+    "stopTs": 1796317200000,
+    "title": "Bangalore Today",
+    "desc": "This program features exclusive news, updates, current affairs and developments about the city of Bangalore, Karnataka."
   }
 ]

@@ -1,93 +1,5 @@
 [
   {
-    "start": "13:30",
-    "stop": "14:15",
-    "channel": "AsianetNews.in",
-    "channelId": "AsianetNews.in",
-    "channelName": "Asianet News",
-    "startTs": 1796131800000,
-    "stopTs": 1796134500000,
-    "title": "Vartha Neram",
-    "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
-  },
-  {
-    "start": "14:15",
-    "stop": "14:30",
-    "channel": "AsianetNews.in",
-    "channelId": "AsianetNews.in",
-    "channelName": "Asianet News",
-    "startTs": 1796134500000,
-    "stopTs": 1796135400000,
-    "title": "Surgical Strike",
-    "desc": "An in-depth program examining military operations, national security issues and strategic developments affecting global affairs."
-  },
-  {
-    "start": "14:25",
-    "stop": "14:30",
-    "channel": "AsianetNews.in",
-    "channelId": "AsianetNews.in",
-    "channelName": "Asianet News",
-    "startTs": 1796135100000,
-    "stopTs": 1796135400000,
-    "title": "Body Guard",
-    "desc": "Sudhi tackles serious issues with humor, entertaining and sparking thought while highlighting important topics. His unique approach makes complex subjects accessible."
-  },
-  {
-    "start": "14:30",
-    "stop": "15:30",
-    "channel": "AsianetNews.in",
-    "channelId": "AsianetNews.in",
-    "channelName": "Asianet News",
-    "startTs": 1796135400000,
-    "stopTs": 1796139000000,
-    "title": "News Hour - 20.00",
-    "desc": "A comprehensive news bulletin covering major stories, breaking news and key developments from across the nation and around the world."
-  },
-  {
-    "start": "15:00",
-    "stop": "15:30",
-    "channel": "AsianetNews.in",
-    "channelId": "AsianetNews.in",
-    "channelName": "Asianet News",
-    "startTs": 1796137200000,
-    "stopTs": 1796139000000,
-    "title": "News Hour -- Debate",
-    "desc": "The host invites guests from different walks of life to engage in a debate surrounding various matters concerning the nation and the world."
-  },
-  {
-    "start": "15:30",
-    "stop": "15:55",
-    "channel": "AsianetNews.in",
-    "channelId": "AsianetNews.in",
-    "channelName": "Asianet News",
-    "startTs": 1796139000000,
-    "stopTs": 1796140500000,
-    "title": "Nine @ 9",
-    "desc": "The host presents a detailed analysis of some of the most important stories, the latest news updates and developments of the day."
-  },
-  {
-    "start": "15:55",
-    "stop": "16:00",
-    "channel": "AsianetNews.in",
-    "channelId": "AsianetNews.in",
-    "channelName": "Asianet News",
-    "startTs": 1796140500000,
-    "stopTs": 1796140800000,
-    "title": "Richu Talks",
-    "desc": "Richu talks with various notable public figures, artists, and celebrities, discussing their personal life journeys, career milestones, and experiences in the entertainment industry."
-  },
-  {
-    "start": "15:59",
-    "stop": "16:00",
-    "channel": "AsianetNews.in",
-    "channelId": "AsianetNews.in",
-    "channelName": "Asianet News",
-    "startTs": 1796140740000,
-    "stopTs": 1796140800000,
-    "title": "Richu Talks",
-    "desc": "This is Sport - Talk Show Category"
-  },
-  {
     "start": "16:00",
     "stop": "16:25",
     "channel": "AsianetNews.in",
@@ -96,7 +8,7 @@
     "startTs": 1796140800000,
     "stopTs": 1796142300000,
     "title": "News Reel",
-    "desc": "A presenter reports the latest regional, national and international news of the day and provides updates on current events."
+    "desc": "The host sheds light on the latest news updates concerning the political, social, economic and sports fronts from across the nation and the world."
   },
   {
     "start": "16:25",
@@ -106,8 +18,8 @@
     "channelName": "Asianet News",
     "startTs": 1796142300000,
     "stopTs": 1796142600000,
-    "title": "Munshi 18.55",
-    "desc": "A news and current affairs program delivering top headlines, breaking developments and important updates from various sectors."
+    "title": "Munshi",
+    "desc": "People coming from different religious and political backgrounds interact with each other and talk about current issues in a humorous manner."
   },
   {
     "start": "16:30",
@@ -1505,5 +1417,60 @@
     "stopTs": 1796311800000,
     "title": "News Hour - 20.00",
     "desc": "A comprehensive news bulletin covering major stories, breaking news and key developments from across the nation and around the world."
+  },
+  {
+    "start": "15:30",
+    "stop": "15:55",
+    "channel": "AsianetNews.in",
+    "channelId": "AsianetNews.in",
+    "channelName": "Asianet News",
+    "startTs": 1796311800000,
+    "stopTs": 1796313300000,
+    "title": "Nine @ 9",
+    "desc": "The host presents a detailed analysis of some of the most important stories, the latest news updates and developments of the day."
+  },
+  {
+    "start": "15:55",
+    "stop": "16:00",
+    "channel": "AsianetNews.in",
+    "channelId": "AsianetNews.in",
+    "channelName": "Asianet News",
+    "startTs": 1796313300000,
+    "stopTs": 1796313600000,
+    "title": "Richu Talks",
+    "desc": "Richu talks with various notable public figures, artists, and celebrities, discussing their personal life journeys, career milestones, and experiences in the entertainment industry."
+  },
+  {
+    "start": "16:00",
+    "stop": "16:25",
+    "channel": "AsianetNews.in",
+    "channelId": "AsianetNews.in",
+    "channelName": "Asianet News",
+    "startTs": 1796313600000,
+    "stopTs": 1796315100000,
+    "title": "News Reel",
+    "desc": "A presenter reports the latest regional, national and international news of the day and provides updates on current events."
+  },
+  {
+    "start": "16:25",
+    "stop": "16:30",
+    "channel": "AsianetNews.in",
+    "channelId": "AsianetNews.in",
+    "channelName": "Asianet News",
+    "startTs": 1796315100000,
+    "stopTs": 1796315400000,
+    "title": "Munshi 18.55",
+    "desc": "A news and current affairs program delivering top headlines, breaking developments and important updates from various sectors."
+  },
+  {
+    "start": "16:30",
+    "stop": "17:00",
+    "channel": "AsianetNews.in",
+    "channelId": "AsianetNews.in",
+    "channelName": "Asianet News",
+    "startTs": 1796315400000,
+    "stopTs": 1796317200000,
+    "title": "News @ 22",
+    "desc": "Catch up on the day&apos;s most significant events, headlines, and important stories from India and around the globe in this detailed evening bulletin with all the updates you need at night."
   }
 ]

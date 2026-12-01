@@ -1,27 +1,5 @@
 [
   {
-    "start": "13:30",
-    "stop": "14:30",
-    "channel": "NewsMalayalam24x7.in",
-    "channelId": "NewsMalayalam24x7.in",
-    "channelName": "News Malayalam 24x7",
-    "startTs": 1796131800000,
-    "stopTs": 1796135400000,
-    "title": "Sandhyaa Vaartha",
-    "desc": "The host presents a detailed report on the latest news and developments."
-  },
-  {
-    "start": "14:30",
-    "stop": "15:30",
-    "channel": "NewsMalayalam24x7.in",
-    "channelId": "NewsMalayalam24x7.in",
-    "channelName": "News Malayalam 24x7",
-    "startTs": 1796135400000,
-    "stopTs": 1796139000000,
-    "title": "Twenty Twenty",
-    "desc": "Bringing the best in television."
-  },
-  {
     "start": "15:30",
     "stop": "16:30",
     "channel": "NewsMalayalam24x7.in",
@@ -30,7 +8,7 @@
     "startTs": 1796139000000,
     "stopTs": 1796142600000,
     "title": "Superfast 100",
-    "desc": "The host presents the top 100 stories, updates and huge developments from the world."
+    "desc": "The host presents the top 100 stories, significant updates and huge developments from the national and international front."
   },
   {
     "start": "16:30",
@@ -41,7 +19,7 @@
     "startTs": 1796142600000,
     "stopTs": 1796146200000,
     "title": "Night Edition",
-    "desc": "The host presents the top important news highlights, major updates and events."
+    "desc": "Catch a special report on the latest breaking stories and in-depth coverage. Stay informed with exclusive updates and valuable insights-watch now for more!"
   },
   {
     "start": "17:30",
@@ -52,18 +30,18 @@
     "startTs": 1796146200000,
     "stopTs": 1796148000000,
     "title": "News Persia",
-    "desc": "The host presents the latest news updates from across the Persian region."
+    "desc": "The host presents the latest updates on various social, political, and economic issues."
   },
   {
     "start": "18:00",
-    "stop": "18:30",
+    "stop": "19:30",
     "channel": "NewsMalayalam24x7.in",
     "channelId": "NewsMalayalam24x7.in",
     "channelName": "News Malayalam 24x7",
     "startTs": 1796148000000,
-    "stopTs": 1796149800000,
+    "stopTs": 1796153400000,
     "title": "Nightout",
-    "desc": "The host presents the latest news stories, major developments and key updates."
+    "desc": "Join us for a special report with exclusive insights from around the world. Stay tuned for breaking news and in-depth coverage of important events!"
   },
   {
     "start": "18:30",
@@ -559,5 +537,27 @@
     "stopTs": 1796311800000,
     "title": "Twenty Twenty",
     "desc": "The host presents the latest updates on politics, sports, social, and economic news."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:30",
+    "channel": "NewsMalayalam24x7.in",
+    "channelId": "NewsMalayalam24x7.in",
+    "channelName": "News Malayalam 24x7",
+    "startTs": 1796311800000,
+    "stopTs": 1796315400000,
+    "title": "Superfast 100",
+    "desc": "News bulletin covering latest incidents and developments."
+  },
+  {
+    "start": "16:30",
+    "stop": "17:30",
+    "channel": "NewsMalayalam24x7.in",
+    "channelId": "NewsMalayalam24x7.in",
+    "channelName": "News Malayalam 24x7",
+    "startTs": 1796315400000,
+    "stopTs": 1796319000000,
+    "title": "Night Edition",
+    "desc": "Catch a special report on the latest breaking stories and in-depth coverage. Stay informed with exclusive updates and valuable insights-watch now for more!"
   }
 ]

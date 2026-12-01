@@ -1,60 +1,5 @@
 [
   {
-    "start": "13:30",
-    "stop": "14:00",
-    "channel": "CNBCTV18.in",
-    "channelId": "CNBCTV18.in",
-    "channelName": "CNBC TV18",
-    "startTs": 1796131800000,
-    "stopTs": 1796133600000,
-    "title": "U.S Markets Opening Bell",
-    "desc": "The host provides the latest news and updates related to the stock markets while also providing advice on trading and investing."
-  },
-  {
-    "start": "14:00",
-    "stop": "14:30",
-    "channel": "CNBCTV18.in",
-    "channelId": "CNBCTV18.in",
-    "channelName": "CNBC TV18",
-    "startTs": 1796133600000,
-    "stopTs": 1796135400000,
-    "title": "CNBC-TV18 Special",
-    "desc": "Latest business news and special articles on startups, entrepreneurs, and founders."
-  },
-  {
-    "start": "14:30",
-    "stop": "15:00",
-    "channel": "CNBCTV18.in",
-    "channelId": "CNBCTV18.in",
-    "channelName": "CNBC TV18",
-    "startTs": 1796135400000,
-    "stopTs": 1796137200000,
-    "title": "India Business Hour",
-    "desc": "Shereen Bhan and Harsha Subramaniam offer editorial insight on the best of the day events, be it business, politics, sports or even entertainment."
-  },
-  {
-    "start": "15:00",
-    "stop": "15:30",
-    "channel": "CNBCTV18.in",
-    "channelId": "CNBCTV18.in",
-    "channelName": "CNBC TV18",
-    "startTs": 1796137200000,
-    "stopTs": 1796139000000,
-    "title": "Markets Today",
-    "desc": "Markets Today gives a daily wrap up of the Indian stock market action to give you the edge for your investing decisions."
-  },
-  {
-    "start": "15:30",
-    "stop": "16:00",
-    "channel": "CNBCTV18.in",
-    "channelId": "CNBCTV18.in",
-    "channelName": "CNBC TV18",
-    "startTs": 1796139000000,
-    "stopTs": 1796140800000,
-    "title": "India Business Hour",
-    "desc": "Shereen Bhan and Harsha Subramaniam offer editorial insight on the best of the day events, be it business, politics, sports or even entertainment."
-  },
-  {
     "start": "16:00",
     "stop": "16:30",
     "channel": "CNBCTV18.in",
@@ -63,7 +8,7 @@
     "startTs": 1796140800000,
     "stopTs": 1796142600000,
     "title": "CNBC-TV18 Special",
-    "desc": "Latest business news and special articles on startups, entrepreneurs, and founders."
+    "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
   },
   {
     "start": "16:30",
@@ -801,5 +746,49 @@
     "stopTs": 1796310000000,
     "title": "India Business Hour",
     "desc": "Shereen Bhan and Harsha Subramaniam offer editorial insight on the best of the day events, be it business, politics, sports or even entertainment."
+  },
+  {
+    "start": "15:00",
+    "stop": "15:30",
+    "channel": "CNBCTV18.in",
+    "channelId": "CNBCTV18.in",
+    "channelName": "CNBC TV18",
+    "startTs": 1796310000000,
+    "stopTs": 1796311800000,
+    "title": "Markets Today",
+    "desc": "Markets Today gives a daily wrap up of the Indian stock market action to give you the edge for your investing decisions."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:00",
+    "channel": "CNBCTV18.in",
+    "channelId": "CNBCTV18.in",
+    "channelName": "CNBC TV18",
+    "startTs": 1796311800000,
+    "stopTs": 1796313600000,
+    "title": "India Business Hour",
+    "desc": "Shereen Bhan and Harsha Subramaniam offer editorial insight on the best of the day events, be it business, politics, sports or even entertainment."
+  },
+  {
+    "start": "16:00",
+    "stop": "16:30",
+    "channel": "CNBCTV18.in",
+    "channelId": "CNBCTV18.in",
+    "channelName": "CNBC TV18",
+    "startTs": 1796313600000,
+    "stopTs": 1796315400000,
+    "title": "CNBC-TV18 Special",
+    "desc": "Latest business news and special articles on startups, entrepreneurs, and founders."
+  },
+  {
+    "start": "16:30",
+    "stop": "17:00",
+    "channel": "CNBCTV18.in",
+    "channelId": "CNBCTV18.in",
+    "channelName": "CNBC TV18",
+    "startTs": 1796315400000,
+    "stopTs": 1796317200000,
+    "title": "CNBC-TV18 Special",
+    "desc": "Latest business news and special articles on startups, entrepreneurs, and founders."
   }
 ]

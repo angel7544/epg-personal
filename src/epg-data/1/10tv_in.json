@@ -1,60 +1,5 @@
 [
   {
-    "start": "13:30",
-    "stop": "14:00",
-    "channel": "10TV.in",
-    "channelId": "10TV.in",
-    "channelName": "10TV",
-    "startTs": 1796131800000,
-    "stopTs": 1796133600000,
-    "title": "Prime Time Debate / Solid News",
-    "desc": "The host invites a panel of guests to engage in a debate on various pressing matters; the host presents the latest news updates from around the state and the nation."
-  },
-  {
-    "start": "14:00",
-    "stop": "14:27",
-    "channel": "10TV.in",
-    "channelId": "10TV.in",
-    "channelName": "10TV",
-    "startTs": 1796133600000,
-    "stopTs": 1796135220000,
-    "title": "Gossips Garage",
-    "desc": "The host delivers an in-depth report on major political developments and the latest gossip surrounding politicians and their parties."
-  },
-  {
-    "start": "14:27",
-    "stop": "15:00",
-    "channel": "10TV.in",
-    "channelId": "10TV.in",
-    "channelName": "10TV",
-    "startTs": 1796135220000,
-    "stopTs": 1796137200000,
-    "title": "Clear Cut Triple Dhamaka",
-    "desc": "Stay updated with the latest news! We&apos;ll cover three important stories, giving you the essential information you need. Get a quick and easy overview of today&apos;s top headlines."
-  },
-  {
-    "start": "15:00",
-    "stop": "15:27",
-    "channel": "10TV.in",
-    "channelId": "10TV.in",
-    "channelName": "10TV",
-    "startTs": 1796137200000,
-    "stopTs": 1796138820000,
-    "title": "Patas News",
-    "desc": "The hosts delve deeper into the latest news updates as well as developments from across the world with the help of satire."
-  },
-  {
-    "start": "15:27",
-    "stop": "16:00",
-    "channel": "10TV.in",
-    "channelId": "10TV.in",
-    "channelName": "10TV",
-    "startTs": 1796138820000,
-    "stopTs": 1796140800000,
-    "title": "Nonstop 90",
-    "desc": "The host discusses the day&apos;s key socio-economic and political news. They share updates and explain current events, providing important information in an easy-to-understand way."
-  },
-  {
     "start": "16:00",
     "stop": "16:27",
     "channel": "10TV.in",
@@ -62,8 +7,8 @@
     "channelName": "10TV",
     "startTs": 1796140800000,
     "stopTs": 1796142420000,
-    "title": "Political Fire",
-    "desc": "The host explains the newest political news and events happening in the state. They give clear and thorough information so people understand what&apos;s going on."
+    "title": "Special Focus",
+    "desc": "The host presents an in-depth analysis of important political and economic news stories that impact the lives of common citizens."
   },
   {
     "start": "16:27",
@@ -1208,5 +1153,49 @@
     "stopTs": 1796310000000,
     "title": "Clear Cut Triple Dhamaka",
     "desc": "Stay updated with the latest news! We&apos;ll cover three important stories, giving you the essential information you need. Get a quick and easy overview of today&apos;s top headlines."
+  },
+  {
+    "start": "15:00",
+    "stop": "15:27",
+    "channel": "10TV.in",
+    "channelId": "10TV.in",
+    "channelName": "10TV",
+    "startTs": 1796310000000,
+    "stopTs": 1796311620000,
+    "title": "Patas News",
+    "desc": "The hosts delve deeper into the latest news updates as well as developments from across the world with the help of satire."
+  },
+  {
+    "start": "15:27",
+    "stop": "16:00",
+    "channel": "10TV.in",
+    "channelId": "10TV.in",
+    "channelName": "10TV",
+    "startTs": 1796311620000,
+    "stopTs": 1796313600000,
+    "title": "Nonstop 90",
+    "desc": "The host discusses the day&apos;s key socio-economic and political news. They share updates and explain current events, providing important information in an easy-to-understand way."
+  },
+  {
+    "start": "16:00",
+    "stop": "16:27",
+    "channel": "10TV.in",
+    "channelId": "10TV.in",
+    "channelName": "10TV",
+    "startTs": 1796313600000,
+    "stopTs": 1796315220000,
+    "title": "Political Fire",
+    "desc": "The host explains the newest political news and events happening in the state. They give clear and thorough information so people understand what&apos;s going on."
+  },
+  {
+    "start": "16:27",
+    "stop": "17:00",
+    "channel": "10TV.in",
+    "channelId": "10TV.in",
+    "channelName": "10TV",
+    "startTs": 1796315220000,
+    "stopTs": 1796317200000,
+    "title": "Mega Prime Time",
+    "desc": "The host collates and presents the latest news updates and developments pertaining to society, business, economics, sports and culture."
   }
 ]

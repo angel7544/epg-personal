@@ -1,16 +1,5 @@
 [
   {
-    "start": "11:30",
-    "stop": "16:30",
-    "channel": "PearTV.in",
-    "channelId": "PearTV.in",
-    "channelName": "Pear TV",
-    "startTs": 1796124600000,
-    "stopTs": 1796142600000,
-    "title": "Best Of The World",
-    "desc": "Tune in to our lively show where experts from different fields share and debate fascinating topics, keeping you entertained and informed in an engaging, interactive format!"
-  },
-  {
     "start": "16:30",
     "stop": "18:30",
     "channel": "PearTV.in",
@@ -251,5 +240,16 @@
     "stopTs": 1796315400000,
     "title": "Best Of The World",
     "desc": "Tune in to our lively show where experts from different fields share and debate fascinating topics, keeping you entertained and informed in an engaging, interactive format!"
+  },
+  {
+    "start": "16:30",
+    "stop": "18:30",
+    "channel": "PearTV.in",
+    "channelId": "PearTV.in",
+    "channelName": "Pear TV",
+    "startTs": 1796315400000,
+    "stopTs": 1796322600000,
+    "title": "Movie",
+    "desc": "Movie name is yet to be announced by this channel."
   }
 ]

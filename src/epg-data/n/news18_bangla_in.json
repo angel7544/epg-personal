@@ -1,38 +1,5 @@
 [
   {
-    "start": "13:30",
-    "stop": "14:00",
-    "channel": "News18Bangla.in",
-    "channelId": "News18Bangla.in",
-    "channelName": "News18 Bangla",
-    "startTs": 1796131800000,
-    "stopTs": 1796133600000,
-    "title": "Aamar Bangla",
-    "desc": "The host talks about the latest news and updates from various parts of West Bengal."
-  },
-  {
-    "start": "14:00",
-    "stop": "14:30",
-    "channel": "News18Bangla.in",
-    "channelId": "News18Bangla.in",
-    "channelName": "News18 Bangla",
-    "startTs": 1796133600000,
-    "stopTs": 1796135400000,
-    "title": "Aamar Bangla",
-    "desc": "The host talks about the latest news and updates from various parts of West Bengal."
-  },
-  {
-    "start": "14:30",
-    "stop": "15:30",
-    "channel": "News18Bangla.in",
-    "channelId": "News18Bangla.in",
-    "channelName": "News18 Bangla",
-    "startTs": 1796135400000,
-    "stopTs": 1796139000000,
-    "title": "Darbar",
-    "desc": "The host invites famous personalities to talk about their personal and professional lives."
-  },
-  {
     "start": "15:30",
     "stop": "16:30",
     "channel": "News18Bangla.in",
@@ -41,7 +8,7 @@
     "startTs": 1796139000000,
     "stopTs": 1796142600000,
     "title": "Newsroom Live",
-    "desc": "The host talks about the latest and most important news from the city and world, live."
+    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments from the city and the world, live."
   },
   {
     "start": "16:30",
@@ -51,8 +18,8 @@
     "channelName": "News18 Bangla",
     "startTs": 1796142600000,
     "stopTs": 1796144400000,
-    "title": "Pathshala",
-    "desc": "."
+    "title": "Khobor Dinbhor",
+    "desc": "The host discusses key socio-economic and political news and updates from the city."
   },
   {
     "start": "17:00",
@@ -62,8 +29,8 @@
     "channelName": "News18 Bangla",
     "startTs": 1796144400000,
     "stopTs": 1796146200000,
-    "title": "Khobordar 2026",
-    "desc": "."
+    "title": "Jhoro Ponero",
+    "desc": "A power-packed show covering 15 hot-button issues through fast-paced coverage, debates, and viewer feedback from across the Bengali-speaking world."
   },
   {
     "start": "17:30",
@@ -73,8 +40,8 @@
     "channelName": "News18 Bangla",
     "startTs": 1796146200000,
     "stopTs": 1796148000000,
-    "title": "18 Ana Khobor",
-    "desc": "."
+    "title": "Sera 11",
+    "desc": "The host shares updates on current social, economic, and political issues."
   },
   {
     "start": "18:00",
@@ -84,8 +51,8 @@
     "channelName": "News18 Bangla",
     "startTs": 1796148000000,
     "stopTs": 1796149800000,
-    "title": "18 Ana Khobor",
-    "desc": "."
+    "title": "Speed News",
+    "desc": "Hourly news bulletins update viewers with all the latest happenings around the world."
   },
   {
     "start": "18:30",
@@ -768,5 +735,38 @@
     "stopTs": 1796310000000,
     "title": "Duare Reporter",
     "desc": "The host shares updates on social, economic, and political issues of the day."
+  },
+  {
+    "start": "15:00",
+    "stop": "15:30",
+    "channel": "News18Bangla.in",
+    "channelId": "News18Bangla.in",
+    "channelName": "News18 Bangla",
+    "startTs": 1796310000000,
+    "stopTs": 1796311800000,
+    "title": "Duare Reporter",
+    "desc": "The host shares updates on social, economic, and political issues of the day."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:30",
+    "channel": "News18Bangla.in",
+    "channelId": "News18Bangla.in",
+    "channelName": "News18 Bangla",
+    "startTs": 1796311800000,
+    "stopTs": 1796315400000,
+    "title": "Newsroom Live",
+    "desc": "A reporter presents the latest global news, updates, and current affairs live."
+  },
+  {
+    "start": "16:30",
+    "stop": "17:00",
+    "channel": "News18Bangla.in",
+    "channelId": "News18Bangla.in",
+    "channelName": "News18 Bangla",
+    "startTs": 1796315400000,
+    "stopTs": 1796317200000,
+    "title": "Khobor Dinbhor",
+    "desc": "The host discusses key socio-economic and political news and updates from the city."
   }
 ]

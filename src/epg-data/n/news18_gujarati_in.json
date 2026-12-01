@@ -1,60 +1,5 @@
 [
   {
-    "start": "13:30",
-    "stop": "14:00",
-    "channel": "News18Gujarati.in",
-    "channelId": "News18Gujarati.in",
-    "channelName": "News18 Gujarati",
-    "startTs": 1796131800000,
-    "stopTs": 1796133600000,
-    "title": "Aapnu Gujarat",
-    "desc": "The host presents a compilation of the latest political, social and economic news updates and developments from Gujarat."
-  },
-  {
-    "start": "14:00",
-    "stop": "14:30",
-    "channel": "News18Gujarati.in",
-    "channelId": "News18Gujarati.in",
-    "channelName": "News18 Gujarati",
-    "startTs": 1796133600000,
-    "stopTs": 1796135400000,
-    "title": "Muddo Viral Che",
-    "desc": "The host covers trending social, political, economic, and cultural news updates."
-  },
-  {
-    "start": "14:30",
-    "stop": "15:00",
-    "channel": "News18Gujarati.in",
-    "channelId": "News18Gujarati.in",
-    "channelName": "News18 Gujarati",
-    "startTs": 1796135400000,
-    "stopTs": 1796137200000,
-    "title": "Ground Report",
-    "desc": "Reports from the ground with local voices and original footage, this program dives into Gujarat&apos;s real stories and citizen-driven narratives."
-  },
-  {
-    "start": "15:00",
-    "stop": "15:30",
-    "channel": "News18Gujarati.in",
-    "channelId": "News18Gujarati.in",
-    "channelName": "News18 Gujarati",
-    "startTs": 1796137200000,
-    "stopTs": 1796139000000,
-    "title": "Viral No Vayro",
-    "desc": "The host reviews the latest viral videos, pictures, and posts from social media."
-  },
-  {
-    "start": "15:30",
-    "stop": "16:00",
-    "channel": "News18Gujarati.in",
-    "channelId": "News18Gujarati.in",
-    "channelName": "News18 Gujarati",
-    "startTs": 1796139000000,
-    "stopTs": 1796140800000,
-    "title": "Samachar Super Fast",
-    "desc": "Samachar Super Fast is a Gujarati news program delivering quick, important headlines and updates from Gujarat, covering major local, national, and international events in a concise format."
-  },
-  {
     "start": "16:00",
     "stop": "16:30",
     "channel": "News18Gujarati.in",
@@ -63,7 +8,7 @@
     "startTs": 1796140800000,
     "stopTs": 1796142600000,
     "title": "Special Report",
-    "desc": "Get a deep dive into current developments, scandals, or policy shifts in Gujarat with this analytical feature focused on presenting unbiased facts."
+    "desc": "The host presents some of the latest news stories, current affairs and developments."
   },
   {
     "start": "16:30",
@@ -73,8 +18,8 @@
     "channelName": "News18 Gujarati",
     "startTs": 1796142600000,
     "stopTs": 1796144400000,
-    "title": "Divas Ni Top 100",
-    "desc": "Divas Ni Top 100 is a Gujarati news program presenting the top 100 important news stories of the day, covering national, international, and regional events with quick and concise updates."
+    "title": "Aparadh",
+    "desc": "The host presents the latest news and headlines on issues related to crime."
   },
   {
     "start": "17:00",
@@ -85,7 +30,7 @@
     "startTs": 1796144400000,
     "stopTs": 1796146200000,
     "title": "Viral No Vayro",
-    "desc": "The host reviews the latest viral videos, pictures, and posts from social media."
+    "desc": "The host discusses the latest videos that have gone viral on social media networks."
   },
   {
     "start": "17:30",
@@ -96,7 +41,7 @@
     "startTs": 1796146200000,
     "stopTs": 1796149800000,
     "title": "Kasumbal Dayro",
-    "desc": "The host covers a religious event with musicians performing spiritual songs."
+    "desc": "The host sheds light on an event wherein professional musicians perform spiritual songs."
   },
   {
     "start": "18:30",
@@ -1065,5 +1010,49 @@
     "stopTs": 1796310000000,
     "title": "Ground Report",
     "desc": "Reports from the ground with local voices and original footage, this program dives into Gujarat&apos;s real stories and citizen-driven narratives."
+  },
+  {
+    "start": "15:00",
+    "stop": "15:30",
+    "channel": "News18Gujarati.in",
+    "channelId": "News18Gujarati.in",
+    "channelName": "News18 Gujarati",
+    "startTs": 1796310000000,
+    "stopTs": 1796311800000,
+    "title": "Viral No Vayro",
+    "desc": "The host reviews the latest viral videos, pictures, and posts from social media."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:00",
+    "channel": "News18Gujarati.in",
+    "channelId": "News18Gujarati.in",
+    "channelName": "News18 Gujarati",
+    "startTs": 1796311800000,
+    "stopTs": 1796313600000,
+    "title": "Samachar Super Fast",
+    "desc": "Samachar Super Fast is a Gujarati news program delivering quick, important headlines and updates from Gujarat, covering major local, national, and international events in a concise format."
+  },
+  {
+    "start": "16:00",
+    "stop": "16:30",
+    "channel": "News18Gujarati.in",
+    "channelId": "News18Gujarati.in",
+    "channelName": "News18 Gujarati",
+    "startTs": 1796313600000,
+    "stopTs": 1796315400000,
+    "title": "Special Report",
+    "desc": "Get a deep dive into current developments, scandals, or policy shifts in Gujarat with this analytical feature focused on presenting unbiased facts."
+  },
+  {
+    "start": "16:30",
+    "stop": "17:00",
+    "channel": "News18Gujarati.in",
+    "channelId": "News18Gujarati.in",
+    "channelName": "News18 Gujarati",
+    "startTs": 1796315400000,
+    "stopTs": 1796317200000,
+    "title": "Divas Ni Top 100",
+    "desc": "Divas Ni Top 100 is a Gujarati news program presenting the top 100 important news stories of the day, covering national, international, and regional events with quick and concise updates."
   }
 ]

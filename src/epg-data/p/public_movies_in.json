@@ -1,16 +1,5 @@
 [
   {
-    "start": "12:30",
-    "stop": "15:30",
-    "channel": "PublicMovies.in",
-    "channelId": "PublicMovies.in",
-    "channelName": "PUBLIC MOVIES",
-    "startTs": 1796128200000,
-    "stopTs": 1796139000000,
-    "title": "Ibbani Karagithu",
-    "desc": "FILM FAMILY BSED"
-  },
-  {
     "start": "15:30",
     "stop": "18:30",
     "channel": "PublicMovies.in",
@@ -183,6 +172,17 @@
     "channelName": "PUBLIC MOVIES",
     "startTs": 1796301000000,
     "stopTs": 1796311800000,
+    "title": "Movie",
+    "desc": "The movie name is yet to be announced by the channel."
+  },
+  {
+    "start": "15:30",
+    "stop": "18:30",
+    "channel": "PublicMovies.in",
+    "channelId": "PublicMovies.in",
+    "channelName": "PUBLIC MOVIES",
+    "startTs": 1796311800000,
+    "stopTs": 1796322600000,
     "title": "Movie",
     "desc": "The movie name is yet to be announced by the channel."
   }

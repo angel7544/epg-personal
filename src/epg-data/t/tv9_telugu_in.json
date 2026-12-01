@@ -1,60 +1,5 @@
 [
   {
-    "start": "13:30",
-    "stop": "14:00",
-    "channel": "TV9Telugu.in",
-    "channelId": "TV9Telugu.in",
-    "channelName": "TV9 Telugu",
-    "startTs": 1796131800000,
-    "stopTs": 1796133600000,
-    "title": "2 States",
-    "desc": "The host presents the latest political and socio-economic news, updates and developments from Andhra Pradesh and Telangana."
-  },
-  {
-    "start": "14:00",
-    "stop": "14:30",
-    "channel": "TV9Telugu.in",
-    "channelId": "TV9Telugu.in",
-    "channelName": "TV9 Telugu",
-    "startTs": 1796133600000,
-    "stopTs": 1796135400000,
-    "title": "Task Force",
-    "desc": "This is a news update. We will share the most recent news stories and important events that happened today. Stay informed with our quick and easy summary."
-  },
-  {
-    "start": "14:30",
-    "stop": "15:00",
-    "channel": "TV9Telugu.in",
-    "channelId": "TV9Telugu.in",
-    "channelName": "TV9 Telugu",
-    "startTs": 1796135400000,
-    "stopTs": 1796137200000,
-    "title": "Super Prime Time",
-    "desc": "A prime-time news show offering in-depth coverage, expert analysis and discussions on the biggest stories shaping the day."
-  },
-  {
-    "start": "15:00",
-    "stop": "15:30",
-    "channel": "TV9Telugu.in",
-    "channelId": "TV9Telugu.in",
-    "channelName": "TV9 Telugu",
-    "startTs": 1796137200000,
-    "stopTs": 1796139000000,
-    "title": "Pakka Local",
-    "desc": "A news programme covering local elections, political campaigns, candidate profiles, voter concerns and key issues shaping grassroots democracy."
-  },
-  {
-    "start": "15:30",
-    "stop": "16:00",
-    "channel": "TV9Telugu.in",
-    "channelId": "TV9Telugu.in",
-    "channelName": "TV9 Telugu",
-    "startTs": 1796139000000,
-    "stopTs": 1796140800000,
-    "title": "Top9 News",
-    "desc": "The host along with experts share their views and opinions on important political, economic and social issues across the country."
-  },
-  {
     "start": "16:00",
     "stop": "16:30",
     "channel": "TV9Telugu.in",
@@ -63,7 +8,7 @@
     "startTs": 1796140800000,
     "stopTs": 1796142600000,
     "title": "Burning Topic",
-    "desc": "Join our host as they bring together a panel of top experts to tackle the nation&apos;s biggest challenges. Tune in for insightful discussions and fresh perspectives on pressing issues!"
+    "desc": "The host presents the latest news updates on various pressing issues of the nation."
   },
   {
     "start": "16:30",
@@ -74,7 +19,7 @@
     "startTs": 1796142600000,
     "stopTs": 1796144400000,
     "title": "News Guaranty",
-    "desc": "&apos;Comprehensive News With 3 Anchor&apos; delivers engaging updates and insights from three dynamic hosts, ensuring you stay informed about the latest happenings in a casual and relatable way."
+    "desc": "The host presents information about the social, economic and political issues of the day."
   },
   {
     "start": "17:00",
@@ -84,8 +29,8 @@
     "channelName": "TV9 Telugu",
     "startTs": 1796144400000,
     "stopTs": 1796146200000,
-    "title": "Et",
-    "desc": "Get the latest updates on entertainment, culture and trending stories, featuring news, insights and exclusive reports."
+    "title": "E.T.",
+    "desc": "Bringing the best in television."
   },
   {
     "start": "17:30",
@@ -96,7 +41,7 @@
     "startTs": 1796146200000,
     "stopTs": 1796147100000,
     "title": "News @ 11",
-    "desc": "The Host Presents The Latest News And Developments From The Political, Social, Economic And Sports Fronts From Around The Country And The World."
+    "desc": "The host presents the latest news stories and developments around the country."
   },
   {
     "start": "17:45",
@@ -106,8 +51,8 @@
     "channelName": "TV9 Telugu",
     "startTs": 1796147100000,
     "stopTs": 1796148900000,
-    "title": "Top9 News",
-    "desc": "The host along with experts share their views and opinions on important political, economic and social issues across the country."
+    "title": "News Top 9",
+    "desc": "The host highlights the nine most significant news stories of the day."
   },
   {
     "start": "18:15",
@@ -118,7 +63,7 @@
     "startTs": 1796148900000,
     "stopTs": 1796149800000,
     "title": "Badhirula Varthalu",
-    "desc": "Check out this article for the latest on empowering people with disabilities! Discover innovative solutions, inspiring stories, and community support to help improve daily life."
+    "desc": "The host presents information about the social, economic and political issues of the day."
   },
   {
     "start": "18:30",
@@ -1109,5 +1054,49 @@
     "stopTs": 1796310000000,
     "title": "Super Prime Time",
     "desc": "A prime-time news show offering in-depth coverage, expert analysis and discussions on the biggest stories shaping the day."
+  },
+  {
+    "start": "15:00",
+    "stop": "15:30",
+    "channel": "TV9Telugu.in",
+    "channelId": "TV9Telugu.in",
+    "channelName": "TV9 Telugu",
+    "startTs": 1796310000000,
+    "stopTs": 1796311800000,
+    "title": "Pakka Local",
+    "desc": "A news programme covering local elections, political campaigns, candidate profiles, voter concerns and key issues shaping grassroots democracy."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:00",
+    "channel": "TV9Telugu.in",
+    "channelId": "TV9Telugu.in",
+    "channelName": "TV9 Telugu",
+    "startTs": 1796311800000,
+    "stopTs": 1796313600000,
+    "title": "Top9 News",
+    "desc": "The host along with experts share their views and opinions on important political, economic and social issues across the country."
+  },
+  {
+    "start": "16:00",
+    "stop": "16:30",
+    "channel": "TV9Telugu.in",
+    "channelId": "TV9Telugu.in",
+    "channelName": "TV9 Telugu",
+    "startTs": 1796313600000,
+    "stopTs": 1796315400000,
+    "title": "Burning Topic",
+    "desc": "Join our host as they bring together a panel of top experts to tackle the nation&apos;s biggest challenges. Tune in for insightful discussions and fresh perspectives on pressing issues!"
+  },
+  {
+    "start": "16:30",
+    "stop": "17:00",
+    "channel": "TV9Telugu.in",
+    "channelId": "TV9Telugu.in",
+    "channelName": "TV9 Telugu",
+    "startTs": 1796315400000,
+    "stopTs": 1796317200000,
+    "title": "News Guaranty",
+    "desc": "&apos;Comprehensive News With 3 Anchor&apos; delivers engaging updates and insights from three dynamic hosts, ensuring you stay informed about the latest happenings in a casual and relatable way."
   }
 ]

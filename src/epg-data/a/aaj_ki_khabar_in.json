@@ -1,47 +1,14 @@
 [
   {
-    "start": "13:30",
-    "stop": "14:30",
-    "channel": "AajKiKhabar.in",
-    "channelId": "AajKiKhabar.in",
-    "channelName": "Aaj Ki Khabar",
-    "startTs": 1796131800000,
-    "stopTs": 1796135400000,
-    "title": "Shekhar Varta",
-    "desc": "Shekhar Varta"
-  },
-  {
-    "start": "14:30",
-    "stop": "15:00",
-    "channel": "AajKiKhabar.in",
-    "channelId": "AajKiKhabar.in",
-    "channelName": "Aaj Ki Khabar",
-    "startTs": 1796135400000,
-    "stopTs": 1796137200000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
-  },
-  {
-    "start": "15:00",
-    "stop": "15:30",
-    "channel": "AajKiKhabar.in",
-    "channelId": "AajKiKhabar.in",
-    "channelName": "Aaj Ki Khabar",
-    "startTs": 1796137200000,
-    "stopTs": 1796139000000,
-    "title": "Rapid News",
-    "desc": "Rapid News"
-  },
-  {
-    "start": "15:30",
+    "start": "16:00",
     "stop": "16:30",
     "channel": "AajKiKhabar.in",
     "channelId": "AajKiKhabar.in",
     "channelName": "Aaj Ki Khabar",
-    "startTs": 1796139000000,
+    "startTs": 1796140800000,
     "stopTs": 1796142600000,
-    "title": "Vande Rashtra",
-    "desc": "Vande Rashtra"
+    "title": "Hamar Rajasthan",
+    "desc": "The host presents major news of public interest relevant to the state of Rajasthan."
   },
   {
     "start": "16:30",
@@ -51,8 +18,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796142600000,
     "stopTs": 1796144400000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Bollywood Ki Khabrein At Night",
+    "desc": "The host sheds light on the latest gossip and happenings from Bollywood."
   },
   {
     "start": "17:00",
@@ -62,8 +29,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796144400000,
     "stopTs": 1796146200000,
-    "title": "Rapid News",
-    "desc": "Rapid News"
+    "title": "National Khabar",
+    "desc": "The host provides the latest updates and stories from around the country and the world."
   },
   {
     "start": "17:30",
@@ -73,19 +40,30 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796146200000,
     "stopTs": 1796148000000,
-    "title": "Devbhoomi",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Khabar Din Bhar",
+    "desc": "The host presents some of the latest updates, current affairs and developments."
   },
   {
     "start": "18:00",
-    "stop": "19:00",
+    "stop": "18:30",
     "channel": "AajKiKhabar.in",
     "channelId": "AajKiKhabar.in",
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796148000000,
+    "stopTs": 1796149800000,
+    "title": "Hamar Rajasthan",
+    "desc": "The host presents major news of public interest relevant to the state of Rajasthan."
+  },
+  {
+    "start": "18:30",
+    "stop": "19:00",
+    "channel": "AajKiKhabar.in",
+    "channelId": "AajKiKhabar.in",
+    "channelName": "Aaj Ki Khabar",
+    "startTs": 1796149800000,
     "stopTs": 1796151600000,
-    "title": "Shekhar Varta",
-    "desc": "Shekhar Varta"
+    "title": "Morning News",
+    "desc": "The host presents the latest updates on various social, political and economic issues."
   },
   {
     "start": "19:00",
@@ -95,8 +73,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796151600000,
     "stopTs": 1796153400000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Daily Update",
+    "desc": "The host sheds light on the latest news updates from across the nation and the world."
   },
   {
     "start": "19:30",
@@ -106,8 +84,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796153400000,
     "stopTs": 1796155200000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Hamar Rajasthan",
+    "desc": "The host presents major news of public interest relevant to the state of Rajasthan."
   },
   {
     "start": "20:00",
@@ -117,8 +95,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796155200000,
     "stopTs": 1796157000000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Jan Bhakti",
+    "desc": "The host presents the latest news and updates regarding religious events and festivals."
   },
   {
     "start": "20:30",
@@ -128,8 +106,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796157000000,
     "stopTs": 1796158800000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Jan Ki Charcha",
+    "desc": "A panel of local representatives discuss various issues faced by the common people."
   },
   {
     "start": "21:00",
@@ -139,8 +117,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796158800000,
     "stopTs": 1796160600000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Jan Super Fast",
+    "desc": "The host presents the latest updates on various social, economic and political issues."
   },
   {
     "start": "21:30",
@@ -150,8 +128,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796160600000,
     "stopTs": 1796162400000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Khabar Din Bhar",
+    "desc": "The host presents some of the latest updates, current affairs and developments."
   },
   {
     "start": "22:00",
@@ -161,8 +139,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796162400000,
     "stopTs": 1796164200000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "National Khabar",
+    "desc": "The host provides the latest updates and stories from around the country and the world."
   },
   {
     "start": "22:30",
@@ -172,8 +150,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796164200000,
     "stopTs": 1796166000000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Dear Docter",
+    "desc": "The host interacts with a doctor who provides insights into various health issues."
   },
   {
     "start": "23:00",
@@ -183,8 +161,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796166000000,
     "stopTs": 1796167800000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "In Short Story",
+    "desc": "Bringing the best in television."
   },
   {
     "start": "23:30",
@@ -194,8 +172,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796167800000,
     "stopTs": 1796169600000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Bollywood Ki Khabrein",
+    "desc": "The host presents the latest updates and developments from the Hindi film industry."
   },
   {
     "start": "00:00",
@@ -205,8 +183,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796169600000,
     "stopTs": 1796171400000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Bhajan Darshan",
+    "desc": "A comprehensive compilation of devotional songs and music is played back to back."
   },
   {
     "start": "00:30",
@@ -216,8 +194,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796171400000,
     "stopTs": 1796173200000,
-    "title": "Ram Katha",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Apna Pradesh",
+    "desc": "The host presents the latest updates on various social, economic and political issues."
   },
   {
     "start": "01:00",
@@ -227,8 +205,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796173200000,
     "stopTs": 1796175000000,
-    "title": "Escon Temple",
-    "desc": "Escon Temple"
+    "title": "Daily Update",
+    "desc": "The host sheds light on the latest news updates from across the nation and the world."
   },
   {
     "start": "01:30",
@@ -238,8 +216,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796175000000,
     "stopTs": 1796176800000,
-    "title": "Vidhi Ka Vidhan",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Hamar Rajasthan",
+    "desc": "The host presents major news of public interest relevant to the state of Rajasthan."
   },
   {
     "start": "02:00",
@@ -249,19 +227,30 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796176800000,
     "stopTs": 1796178600000,
-    "title": "Rapid News",
-    "desc": "Rapid News"
+    "title": "Jan Bhakti",
+    "desc": "The host presents the latest news and updates regarding religious events and festivals."
   },
   {
     "start": "02:30",
-    "stop": "03:30",
+    "stop": "03:00",
     "channel": "AajKiKhabar.in",
     "channelId": "AajKiKhabar.in",
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796178600000,
+    "stopTs": 1796180400000,
+    "title": "Jan Ki Charcha",
+    "desc": "A panel of local representatives discuss various issues faced by the common people."
+  },
+  {
+    "start": "03:00",
+    "stop": "03:30",
+    "channel": "AajKiKhabar.in",
+    "channelId": "AajKiKhabar.in",
+    "channelName": "Aaj Ki Khabar",
+    "startTs": 1796180400000,
     "stopTs": 1796182200000,
-    "title": "Shekhar Varta",
-    "desc": "Shekhar Varta"
+    "title": "Jan Super Fast",
+    "desc": "The host presents the latest updates on various social, economic and political issues."
   },
   {
     "start": "03:30",
@@ -271,8 +260,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796182200000,
     "stopTs": 1796184000000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Khabar Din Bhar",
+    "desc": "The host presents some of the latest updates, current affairs and developments."
   },
   {
     "start": "04:00",
@@ -282,8 +271,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796184000000,
     "stopTs": 1796185800000,
-    "title": "Vidhi Ka Vidhan",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "National Khabar",
+    "desc": "The host provides the latest updates and stories from around the country and the world."
   },
   {
     "start": "04:30",
@@ -293,8 +282,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796185800000,
     "stopTs": 1796187600000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Dear Docter",
+    "desc": "The host interacts with a doctor who provides insights into various health issues."
   },
   {
     "start": "05:00",
@@ -304,8 +293,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796187600000,
     "stopTs": 1796189400000,
-    "title": "Gunah",
-    "desc": "Gunah"
+    "title": "In Short Story",
+    "desc": "Bringing the best in television."
   },
   {
     "start": "05:30",
@@ -315,8 +304,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796189400000,
     "stopTs": 1796191200000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Apna Pradesh",
+    "desc": "The host presents the latest updates on various social, economic and political issues."
   },
   {
     "start": "06:00",
@@ -326,8 +315,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796191200000,
     "stopTs": 1796193000000,
-    "title": "Rapid News",
-    "desc": "Rapid News"
+    "title": "Daily Update",
+    "desc": "The host sheds light on the latest news updates from across the nation and the world."
   },
   {
     "start": "06:30",
@@ -337,8 +326,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796193000000,
     "stopTs": 1796194800000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Hamar Rajasthan",
+    "desc": "The host presents major news of public interest relevant to the state of Rajasthan."
   },
   {
     "start": "07:00",
@@ -348,8 +337,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796194800000,
     "stopTs": 1796196600000,
-    "title": "Vande Rashtra",
-    "desc": "Vande Rashtra"
+    "title": "Jan Bhakti",
+    "desc": "The host presents the latest news and updates regarding religious events and festivals."
   },
   {
     "start": "07:30",
@@ -359,8 +348,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796196600000,
     "stopTs": 1796198400000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Jan Ki Charcha",
+    "desc": "A panel of local representatives discuss various issues faced by the common people."
   },
   {
     "start": "08:00",
@@ -370,8 +359,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796198400000,
     "stopTs": 1796200200000,
-    "title": "Rapid News",
-    "desc": "Rapid News"
+    "title": "Jan Super Fast",
+    "desc": "The host presents the latest updates on various social, economic and political issues."
   },
   {
     "start": "08:30",
@@ -381,8 +370,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796200200000,
     "stopTs": 1796202000000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Khabar Din Bhar",
+    "desc": "The host presents some of the latest updates, current affairs and developments."
   },
   {
     "start": "09:00",
@@ -392,8 +381,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796202000000,
     "stopTs": 1796203800000,
-    "title": "Devbhoomi",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "National Khabar",
+    "desc": "The host provides the latest updates and stories from around the country and the world."
   },
   {
     "start": "09:30",
@@ -403,8 +392,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796203800000,
     "stopTs": 1796205600000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Dear Docter",
+    "desc": "The host interacts with a doctor who provides insights into various health issues."
   },
   {
     "start": "10:00",
@@ -414,8 +403,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796205600000,
     "stopTs": 1796207400000,
-    "title": "Rapid News",
-    "desc": "Rapid News"
+    "title": "In Short Story",
+    "desc": "Bringing the best in television."
   },
   {
     "start": "10:30",
@@ -425,8 +414,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796207400000,
     "stopTs": 1796209200000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Apna Pradesh",
+    "desc": "The host presents the latest updates on various social, economic and political issues."
   },
   {
     "start": "11:00",
@@ -436,8 +425,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796209200000,
     "stopTs": 1796211000000,
-    "title": "3 State Bulletin",
-    "desc": "3 State Bulletin"
+    "title": "Daily Update",
+    "desc": "The host sheds light on the latest news updates from across the nation and the world."
   },
   {
     "start": "11:30",
@@ -447,8 +436,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796211000000,
     "stopTs": 1796212800000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Hamar Rajasthan",
+    "desc": "The host presents major news of public interest relevant to the state of Rajasthan."
   },
   {
     "start": "12:00",
@@ -458,8 +447,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796212800000,
     "stopTs": 1796214600000,
-    "title": "Rapid News",
-    "desc": "Rapid News"
+    "title": "Jan Bhakti",
+    "desc": "The host presents the latest news and updates regarding religious events and festivals."
   },
   {
     "start": "12:30",
@@ -469,8 +458,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796214600000,
     "stopTs": 1796216400000,
-    "title": "Devbhoomi",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Jan Ki Charcha",
+    "desc": "A panel of local representatives discuss various issues faced by the common people."
   },
   {
     "start": "13:00",
@@ -480,19 +469,30 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796216400000,
     "stopTs": 1796218200000,
-    "title": "Game Plan",
-    "desc": "Game Plan"
+    "title": "Jan Super Fast",
+    "desc": "The host presents the latest updates on various social, economic and political issues."
   },
   {
     "start": "13:30",
-    "stop": "14:30",
+    "stop": "14:00",
     "channel": "AajKiKhabar.in",
     "channelId": "AajKiKhabar.in",
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796218200000,
+    "stopTs": 1796220000000,
+    "title": "Khabar Din Bhar",
+    "desc": "The host presents some of the latest updates, current affairs and developments."
+  },
+  {
+    "start": "14:00",
+    "stop": "14:30",
+    "channel": "AajKiKhabar.in",
+    "channelId": "AajKiKhabar.in",
+    "channelName": "Aaj Ki Khabar",
+    "startTs": 1796220000000,
     "stopTs": 1796221800000,
-    "title": "Shekhar Varta",
-    "desc": "Shekhar Varta"
+    "title": "National Khabar",
+    "desc": "The host provides the latest updates and stories from around the country and the world."
   },
   {
     "start": "14:30",
@@ -502,8 +502,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796221800000,
     "stopTs": 1796223600000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Dear Docter",
+    "desc": "The host interacts with a doctor who provides insights into various health issues."
   },
   {
     "start": "15:00",
@@ -513,19 +513,30 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796223600000,
     "stopTs": 1796225400000,
-    "title": "Rapid News",
-    "desc": "Rapid News"
+    "title": "In Short Story",
+    "desc": "Bringing the best in television."
   },
   {
     "start": "15:30",
-    "stop": "16:30",
+    "stop": "16:00",
     "channel": "AajKiKhabar.in",
     "channelId": "AajKiKhabar.in",
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796225400000,
+    "stopTs": 1796227200000,
+    "title": "Apna Pradesh",
+    "desc": "The host presents the latest updates on various social, economic and political issues."
+  },
+  {
+    "start": "16:00",
+    "stop": "16:30",
+    "channel": "AajKiKhabar.in",
+    "channelId": "AajKiKhabar.in",
+    "channelName": "Aaj Ki Khabar",
+    "startTs": 1796227200000,
     "stopTs": 1796229000000,
-    "title": "Vande Rashtra",
-    "desc": "Vande Rashtra"
+    "title": "Hamar Rajasthan",
+    "desc": "The host presents major news of public interest relevant to the state of Rajasthan."
   },
   {
     "start": "16:30",
@@ -535,8 +546,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796229000000,
     "stopTs": 1796230800000,
-    "title": "News Bulletin",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Bollywood Ki Khabrein At Night",
+    "desc": "The host sheds light on the latest gossip and happenings from Bollywood."
   },
   {
     "start": "17:00",
@@ -546,8 +557,8 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796230800000,
     "stopTs": 1796232600000,
-    "title": "Rapid News",
-    "desc": "Rapid News"
+    "title": "National Khabar",
+    "desc": "The host provides the latest updates and stories from around the country and the world."
   },
   {
     "start": "17:30",
@@ -557,19 +568,19 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796232600000,
     "stopTs": 1796234400000,
-    "title": "Devbhoomi",
-    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+    "title": "Khabar Din Bhar",
+    "desc": "The host presents some of the latest updates, current affairs and developments."
   },
   {
     "start": "18:00",
-    "stop": "19:00",
+    "stop": "18:30",
     "channel": "AajKiKhabar.in",
     "channelId": "AajKiKhabar.in",
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796234400000,
-    "stopTs": 1796238000000,
-    "title": "Shekhar Varta",
-    "desc": "Shekhar Varta"
+    "stopTs": 1796236200000,
+    "title": "Hamar Rajasthan",
+    "desc": "The host presents major news of public interest relevant to the state of Rajasthan."
   },
   {
     "start": "19:00",
@@ -986,6 +997,39 @@
     "channelName": "Aaj Ki Khabar",
     "startTs": 1796308200000,
     "stopTs": 1796310000000,
+    "title": "News Bulletin",
+    "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
+  },
+  {
+    "start": "15:00",
+    "stop": "15:30",
+    "channel": "AajKiKhabar.in",
+    "channelId": "AajKiKhabar.in",
+    "channelName": "Aaj Ki Khabar",
+    "startTs": 1796310000000,
+    "stopTs": 1796311800000,
+    "title": "Rapid News",
+    "desc": "Rapid News"
+  },
+  {
+    "start": "15:30",
+    "stop": "16:30",
+    "channel": "AajKiKhabar.in",
+    "channelId": "AajKiKhabar.in",
+    "channelName": "Aaj Ki Khabar",
+    "startTs": 1796311800000,
+    "stopTs": 1796315400000,
+    "title": "Vande Rashtra",
+    "desc": "Vande Rashtra"
+  },
+  {
+    "start": "16:30",
+    "stop": "17:00",
+    "channel": "AajKiKhabar.in",
+    "channelId": "AajKiKhabar.in",
+    "channelName": "Aaj Ki Khabar",
+    "startTs": 1796315400000,
+    "stopTs": 1796317200000,
     "title": "News Bulletin",
     "desc": "An anchor delivers in-depth coverage of social, political, and economic events, while also tracking global developments impacting the country and shaping life for viewers everywhere today."
   }

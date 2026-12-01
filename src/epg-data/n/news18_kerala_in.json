@@ -1,27 +1,5 @@
 [
   {
-    "start": "13:30",
-    "stop": "14:30",
-    "channel": "News18Kerala.in",
-    "channelId": "News18Kerala.in",
-    "channelName": "News18 Kerala",
-    "startTs": 1796131800000,
-    "stopTs": 1796135400000,
-    "title": "Prime Debate",
-    "desc": "The host invites a panel of experts to share their opinions on important topics."
-  },
-  {
-    "start": "14:30",
-    "stop": "15:30",
-    "channel": "News18Kerala.in",
-    "channelId": "News18Kerala.in",
-    "channelName": "News18 Kerala",
-    "startTs": 1796135400000,
-    "stopTs": 1796139000000,
-    "title": "Special Edition",
-    "desc": "Personalities from different fields of expertise discuss and debate various issues."
-  },
-  {
     "start": "15:30",
     "stop": "16:30",
     "channel": "News18Kerala.in",
@@ -30,18 +8,7 @@
     "startTs": 1796139000000,
     "stopTs": 1796142600000,
     "title": "News Update",
-    "desc": "The host delivers news updates on trending issues across the state of Punjab."
-  },
-  {
-    "start": "16:00",
-    "stop": "16:30",
-    "channel": "News18Kerala.in",
-    "channelId": "News18Kerala.in",
-    "channelName": "News18 Kerala",
-    "startTs": 1796140800000,
-    "stopTs": 1796142600000,
-    "title": "Njanundivide Chodikkan",
-    "desc": "Analytical deep dives into special reports covering politics, environment, health, and human stories that go beyond surface headlines."
+    "desc": "The host delivers news headlines and updates on trending issues and occurrences from various sectors across the state of Punjab."
   },
   {
     "start": "16:30",
@@ -52,7 +19,7 @@
     "startTs": 1796142600000,
     "stopTs": 1796144400000,
     "title": "Police Patrol",
-    "desc": "The host sheds light on various unscrupulous activities that conspire in society."
+    "desc": "A ground-level news programme covering police activities, crime investigations, law enforcement operations and public safety issues across Kerala, highlighting key incidents and developments."
   },
   {
     "start": "17:00",
@@ -62,8 +29,8 @@
     "channelName": "News18 Kerala",
     "startTs": 1796144400000,
     "stopTs": 1796146200000,
-    "title": "Fast News 30 Minutes",
-    "desc": "The host provides rapid-fire roundup of the day&apos;s top headlines and key updates."
+    "title": "Sakalamana Keralam",
+    "desc": "A debate-format show that highlights current political and cultural issues, promoting healthy disagreement and critical thinking."
   },
   {
     "start": "17:30",
@@ -73,8 +40,8 @@
     "channelName": "News18 Kerala",
     "startTs": 1796146200000,
     "stopTs": 1796148000000,
-    "title": "Sakalamana Keralam",
-    "desc": "The host provides a detailed report on matters concerning the state of Kerala."
+    "title": "News Update",
+    "desc": "Stay updated with the latest national and international developments, breaking headlines, important events and current affairs, bringing essential news and timely information to viewers."
   },
   {
     "start": "18:00",
@@ -84,8 +51,8 @@
     "channelName": "News18 Kerala",
     "startTs": 1796148000000,
     "stopTs": 1796149800000,
-    "title": "Njanundivide Chodikkan",
-    "desc": "A reporter sheds light on a topic or issue that is in the national news."
+    "title": "Police Patrol",
+    "desc": "A ground-level news programme covering police activities, crime investigations, law enforcement operations and public safety issues across Kerala, highlighting key incidents and developments."
   },
   {
     "start": "18:30",
@@ -790,5 +757,38 @@
     "stopTs": 1796311800000,
     "title": "Special Edition",
     "desc": "A comprehensive coverage of Kerala&apos;s events, trends, and important developments, bringing together regional stories from diverse districts."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:00",
+    "channel": "News18Kerala.in",
+    "channelId": "News18Kerala.in",
+    "channelName": "News18 Kerala",
+    "startTs": 1796311800000,
+    "stopTs": 1796313600000,
+    "title": "Live 9 Pm",
+    "desc": "Stay updated with breaking news and the latest socio-political developments, covering major events, current affairs and important happenings from across the country and around the world."
+  },
+  {
+    "start": "16:00",
+    "stop": "16:30",
+    "channel": "News18Kerala.in",
+    "channelId": "News18Kerala.in",
+    "channelName": "News18 Kerala",
+    "startTs": 1796313600000,
+    "stopTs": 1796315400000,
+    "title": "Njanundivide Chodikkan",
+    "desc": "Analytical deep dives into special reports covering politics, environment, health, and human stories that go beyond surface headlines."
+  },
+  {
+    "start": "16:30",
+    "stop": "17:00",
+    "channel": "News18Kerala.in",
+    "channelId": "News18Kerala.in",
+    "channelName": "News18 Kerala",
+    "startTs": 1796315400000,
+    "stopTs": 1796317200000,
+    "title": "Police Patrol",
+    "desc": "A ground-level news programme covering police activities, crime investigations, law enforcement operations and public safety issues across Kerala, highlighting key incidents and developments."
   }
 ]

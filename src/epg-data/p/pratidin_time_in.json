@@ -1,27 +1,5 @@
 [
   {
-    "start": "12:30",
-    "stop": "14:15",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Pratidin Time",
-    "startTs": 1796128200000,
-    "stopTs": 1796134500000,
-    "title": "Prime Time",
-    "desc": "The host presents the latest updates on crucial events happening in India and abroad pertaining to different fields like sports, politics and entertainment."
-  },
-  {
-    "start": "14:15",
-    "stop": "15:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Pratidin Time",
-    "startTs": 1796134500000,
-    "stopTs": 1796139000000,
-    "title": "A To Z",
-    "desc": "Tune in to a comprehensive news program covering politics, culture, and more."
-  },
-  {
     "start": "15:30",
     "stop": "16:30",
     "channel": "PratidinTime.in",
@@ -29,8 +7,8 @@
     "channelName": "Pratidin Time",
     "startTs": 1796139000000,
     "stopTs": 1796142600000,
-    "title": "9Pm News",
-    "desc": "Prime-time bulletin offering comprehensive coverage of the day&apos;s top stories and events."
+    "title": "9 PM News",
+    "desc": "The host presents the latest news stories and updates pertaining to the political, social, economic and sports fronts from around the country and the world."
   },
   {
     "start": "16:30",
@@ -634,6 +612,28 @@
     "channelName": "Pratidin Time",
     "startTs": 1796307300000,
     "stopTs": 1796311800000,
+    "title": "Special Programme",
+    "desc": "Exclusive coverage on significant topics, offering in-depth insights and analysis for viewers&apos; understanding."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:30",
+    "channel": "PratidinTime.in",
+    "channelId": "PratidinTime.in",
+    "channelName": "Pratidin Time",
+    "startTs": 1796311800000,
+    "stopTs": 1796315400000,
+    "title": "News",
+    "desc": "Regular updates on current events, delivering essential information to keep viewers informed throughout the day."
+  },
+  {
+    "start": "16:30",
+    "stop": "17:00",
+    "channel": "PratidinTime.in",
+    "channelId": "PratidinTime.in",
+    "channelName": "Pratidin Time",
+    "startTs": 1796315400000,
+    "stopTs": 1796317200000,
     "title": "Special Programme",
     "desc": "Exclusive coverage on significant topics, offering in-depth insights and analysis for viewers&apos; understanding."
   }

@@ -1,60 +1,5 @@
 [
   {
-    "start": "13:30",
-    "stop": "14:00",
-    "channel": "News18MadhyaPradeshChhattisgarh.in",
-    "channelId": "News18MadhyaPradeshChhattisgarh.in",
-    "channelName": "News18 Madhya Pradesh Chhattisgarh",
-    "startTs": 1796131800000,
-    "stopTs": 1796133600000,
-    "title": "MP Ab Tak",
-    "desc": "The host presents the latest news updates and developments pertaining to various political and socio-economic issues in the state of Madhya Pradesh."
-  },
-  {
-    "start": "14:00",
-    "stop": "14:30",
-    "channel": "News18MadhyaPradeshChhattisgarh.in",
-    "channelId": "News18MadhyaPradeshChhattisgarh.in",
-    "channelName": "News18 Madhya Pradesh Chhattisgarh",
-    "startTs": 1796133600000,
-    "stopTs": 1796135400000,
-    "title": "Hamar Chhattisgarh",
-    "desc": "Morning city news bulletin offering viewers a round-up of urban developments, civic issues, and lifestyle features before the day begins."
-  },
-  {
-    "start": "14:30",
-    "stop": "15:00",
-    "channel": "News18MadhyaPradeshChhattisgarh.in",
-    "channelId": "News18MadhyaPradeshChhattisgarh.in",
-    "channelName": "News18 Madhya Pradesh Chhattisgarh",
-    "startTs": 1796135400000,
-    "stopTs": 1796137200000,
-    "title": "Madhyapradesh Ki Mahadebate",
-    "desc": "Madhyapradesh Ki Mahadebate is a live debate show focusing on political, social, and current issues in Madhya Pradesh, featuring discussions with leaders and experts to inform viewers."
-  },
-  {
-    "start": "15:00",
-    "stop": "15:30",
-    "channel": "News18MadhyaPradeshChhattisgarh.in",
-    "channelId": "News18MadhyaPradeshChhattisgarh.in",
-    "channelName": "News18 Madhya Pradesh Chhattisgarh",
-    "startTs": 1796137200000,
-    "stopTs": 1796139000000,
-    "title": "Chhattisgarh Round Up",
-    "desc": "Chhattisgarh Round Up covers the latest news and events from across the state, including politics, social issues, local incidents, and developments, providing a comprehensive state-wide update."
-  },
-  {
-    "start": "15:30",
-    "stop": "16:00",
-    "channel": "News18MadhyaPradeshChhattisgarh.in",
-    "channelId": "News18MadhyaPradeshChhattisgarh.in",
-    "channelName": "News18 Madhya Pradesh Chhattisgarh",
-    "startTs": 1796139000000,
-    "stopTs": 1796140800000,
-    "title": "Khabar Asardar",
-    "desc": "Khabar Asardar is a Hindi news program that delivers impactful, timely reports and updates on current affairs, politics, and social issues with strong, engaging coverage."
-  },
-  {
     "start": "16:00",
     "stop": "16:30",
     "channel": "News18MadhyaPradeshChhattisgarh.in",
@@ -63,7 +8,7 @@
     "startTs": 1796140800000,
     "stopTs": 1796142600000,
     "title": "Criminals",
-    "desc": "The criminals segment reports on recent crime events in Madhya Pradesh and Chhattisgarh, covering robbery, murder, arrests, and police investigations involving thieves, killers, and fraudsters."
+    "desc": "The host provides a detailed report on some of the latest and most important crime-related news stories, updates and happenings."
   },
   {
     "start": "16:30",
@@ -1087,5 +1032,49 @@
     "stopTs": 1796310000000,
     "title": "Madhyapradesh Ki Mahadebate",
     "desc": "Madhyapradesh Ki Mahadebate is a live debate show focusing on political, social, and current issues in Madhya Pradesh, featuring discussions with leaders and experts to inform viewers."
+  },
+  {
+    "start": "15:00",
+    "stop": "15:30",
+    "channel": "News18MadhyaPradeshChhattisgarh.in",
+    "channelId": "News18MadhyaPradeshChhattisgarh.in",
+    "channelName": "News18 Madhya Pradesh Chhattisgarh",
+    "startTs": 1796310000000,
+    "stopTs": 1796311800000,
+    "title": "Chhattisgarh Round Up",
+    "desc": "Chhattisgarh Round Up covers the latest news and events from across the state, including politics, social issues, local incidents, and developments, providing a comprehensive state-wide update."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:00",
+    "channel": "News18MadhyaPradeshChhattisgarh.in",
+    "channelId": "News18MadhyaPradeshChhattisgarh.in",
+    "channelName": "News18 Madhya Pradesh Chhattisgarh",
+    "startTs": 1796311800000,
+    "stopTs": 1796313600000,
+    "title": "Khabar Asardar",
+    "desc": "Khabar Asardar is a Hindi news program that delivers impactful, timely reports and updates on current affairs, politics, and social issues with strong, engaging coverage."
+  },
+  {
+    "start": "16:00",
+    "stop": "16:30",
+    "channel": "News18MadhyaPradeshChhattisgarh.in",
+    "channelId": "News18MadhyaPradeshChhattisgarh.in",
+    "channelName": "News18 Madhya Pradesh Chhattisgarh",
+    "startTs": 1796313600000,
+    "stopTs": 1796315400000,
+    "title": "Khabron Ki 50-50/News Spl",
+    "desc": "Catch our anchor sharing 50 exciting breaking news updates you don&apos;t want to miss!"
+  },
+  {
+    "start": "16:30",
+    "stop": "17:00",
+    "channel": "News18MadhyaPradeshChhattisgarh.in",
+    "channelId": "News18MadhyaPradeshChhattisgarh.in",
+    "channelName": "News18 Madhya Pradesh Chhattisgarh",
+    "startTs": 1796315400000,
+    "stopTs": 1796317200000,
+    "title": "10 Shahar, 10 Khabar",
+    "desc": "An editorial-style news program delivering exclusive reports, special features, and behind-the-scenes stories relevant to Keralites."
   }
 ]
