@@ -1,384 +1,98 @@
 [
   {
-    "start": "23:00",
-    "stop": "23:30",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India",
-    "startTs": 1796338800000,
-    "stopTs": 1796340600000,
-    "title": "Voice of the Global South",
-    "desc": "Senior news correspondent and anchor Akshay Dongare presents a detailed report on a wide range of stories from Latin America, Asia, Africa, and Oceania."
-  },
-  {
-    "start": "23:30",
-    "stop": "00:00",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796340600000,
-    "stopTs": 1796342400000,
-    "title": "Dd-India News Hour",
-    "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
-  },
-  {
-    "start": "00:00",
-    "stop": "01:00",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796342400000,
-    "stopTs": 1796346000000,
-    "title": "Paradise Unexplored",
-    "desc": "Explore India&apos;s hidden travel gems, breathtaking landscapes, and cultural treasures, unveiling lesser-known destinations that offer unique experiences beyond the usual tourist trails."
-  },
-  {
-    "start": "00:30",
-    "stop": "01:00",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD INDIA",
-    "startTs": 1796344200000,
-    "stopTs": 1796346000000,
-    "title": "Sadhguru Speaks",
-    "desc": "Sadhguru, a renowned spiritual leader, delivers enlightening discourses on various topics and shares his wisdom on different aspects of life and spirituality."
-  },
-  {
-    "start": "01:00",
-    "stop": "01:30",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796346000000,
-    "stopTs": 1796347800000,
-    "title": "Sadhguru Speaks",
-    "desc": "Gain wisdom from Sadhguru as he addresses key life topics and spiritual insights. Tune in for enlightening perspectives and guidance for personal growth."
-  },
-  {
-    "start": "01:30",
-    "stop": "02:00",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796347800000,
-    "stopTs": 1796349600000,
-    "title": "Dd-India Live",
-    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
-  },
-  {
-    "start": "02:00",
-    "stop": "02:30",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796349600000,
-    "stopTs": 1796351400000,
-    "title": "Dd-India Live",
-    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
-  },
-  {
-    "start": "02:30",
-    "stop": "03:30",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796351400000,
-    "stopTs": 1796355000000,
-    "title": "Dd-India News Hour",
-    "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
-  },
-  {
-    "start": "03:00",
-    "stop": "03:30",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India",
-    "startTs": 1796353200000,
-    "stopTs": 1796355000000,
-    "title": "55th International Film Festival of India-2024 (IFFI)",
-    "desc": "Various actors and prominent personalities associated with the film industry attend the 55th International Film Festival of India in 2024."
-  },
-  {
-    "start": "03:30",
-    "stop": "04:30",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796355000000,
-    "stopTs": 1796358600000,
-    "title": "Dd-India News Hour",
-    "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
-  },
-  {
-    "start": "04:00",
-    "stop": "05:00",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India",
-    "startTs": 1796356800000,
-    "stopTs": 1796360400000,
-    "title": "DD India News Hour",
-    "desc": "he host presents latest updates and developments from across the globe pertaining to current affairs, the economy, business and more."
-  },
-  {
-    "start": "04:30",
-    "stop": "05:30",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796358600000,
-    "stopTs": 1796362200000,
-    "title": "Dd-India News Hour",
-    "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
-  },
-  {
-    "start": "05:00",
-    "stop": "06:00",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India",
-    "startTs": 1796360400000,
-    "stopTs": 1796364000000,
-    "title": "DD India News Hour",
-    "desc": "he host presents latest updates and developments from across the globe pertaining to current affairs, the economy, business and more."
-  },
-  {
-    "start": "05:30",
-    "stop": "06:30",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796362200000,
-    "stopTs": 1796365800000,
-    "title": "Dd-India News Hour",
-    "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
-  },
-  {
-    "start": "06:00",
-    "stop": "06:30",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India",
-    "startTs": 1796364000000,
-    "stopTs": 1796365800000,
-    "title": "DD India",
-    "desc": "The host provides a detailed report on the Victory Day parade staged in Moscow, Russia, whilst highlighting the historical significance of the same."
-  },
-  {
-    "start": "06:30",
-    "stop": "07:00",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796365800000,
-    "stopTs": 1796367600000,
-    "title": "Dd-India Live",
-    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
-  },
-  {
-    "start": "07:00",
-    "stop": "07:30",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796367600000,
-    "stopTs": 1796369400000,
-    "title": "Dd-India Live",
-    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
-  },
-  {
-    "start": "07:30",
-    "stop": "08:00",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796369400000,
-    "stopTs": 1796371200000,
-    "title": "India Lens",
-    "desc": "India Lens"
-  },
-  {
-    "start": "08:00",
-    "stop": "08:30",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796371200000,
-    "stopTs": 1796373000000,
-    "title": "Guardians Of The Western Frontier-Documentary On Bsf",
-    "desc": "Guardians Of The Western Frontier-Documentary On Bsf"
-  },
-  {
-    "start": "08:30",
-    "stop": "09:30",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796373000000,
-    "stopTs": 1796376600000,
-    "title": "Dd-India News Hour",
-    "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
-  },
-  {
-    "start": "09:00",
-    "stop": "09:30",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India",
-    "startTs": 1796374800000,
-    "stopTs": 1796376600000,
-    "title": "55th International Film Festival of India-2024 (IFFI)",
-    "desc": "Various actors and prominent personalities associated with the film industry attend the 55th International Film Festival of India in 2024."
-  },
-  {
-    "start": "09:30",
-    "stop": "10:00",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796376600000,
-    "stopTs": 1796378400000,
-    "title": "Express News",
-    "desc": "100 Best News in Fast Mode from India and Around the Globe."
-  },
-  {
-    "start": "10:00",
-    "stop": "10:30",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796378400000,
-    "stopTs": 1796380200000,
-    "title": "India Hits New Human Development HighGuest -Dr. Angela Lusigi, Resident Representative Undp, India",
-    "desc": "India Hits New Human Development HighGuest -Dr. Angela Lusigi, Resident Representative Undp, India"
-  },
-  {
-    "start": "10:30",
-    "stop": "11:00",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796380200000,
-    "stopTs": 1796382000000,
-    "title": "Dd-India Live",
-    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
-  },
-  {
-    "start": "11:00",
-    "stop": "11:30",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796382000000,
-    "stopTs": 1796383800000,
-    "title": "In Conversation Interview With Mr. Vijay Sankar, President, Ficci",
-    "desc": "In Conversation Interview With Mr. Vijay Sankar, President, Ficci"
-  },
-  {
-    "start": "11:30",
-    "stop": "12:00",
-    "channel": "DDIndia.in",
-    "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
-    "startTs": 1796383800000,
-    "stopTs": 1796385600000,
-    "title": "Dd-India Live",
-    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
-  },
-  {
     "start": "12:00",
     "stop": "12:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796385600000,
     "stopTs": 1796387400000,
-    "title": "Dd-India Live",
-    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
+    "title": "DD India Live",
+    "desc": "The host presents some of the latest updates and top stories of the country, live."
   },
   {
     "start": "12:30",
     "stop": "13:00",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796387400000,
     "stopTs": 1796389200000,
-    "title": "Dd-India Live",
-    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
+    "title": "DD India Live",
+    "desc": "The host presents some of the latest updates and top stories of the country, live."
   },
   {
     "start": "13:00",
     "stop": "13:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796389200000,
     "stopTs": 1796391000000,
-    "title": "Dd-India Live",
-    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
+    "title": "DD India Live",
+    "desc": "The host presents some of the latest updates and top stories of the country, live."
   },
   {
     "start": "13:30",
     "stop": "14:00",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796391000000,
     "stopTs": 1796392800000,
     "title": "Express News",
-    "desc": "100 Best News in Fast Mode from India and Around the Globe."
+    "desc": "The anchor covers news updates from around the world on an exhaustive range of topics."
   },
   {
     "start": "14:00",
     "stop": "14:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796392800000,
     "stopTs": 1796394600000,
-    "title": "Dd-India Live",
-    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
+    "title": "DD India Live",
+    "desc": "The host presents some of the latest updates and top stories of the country, live."
   },
   {
     "start": "14:30",
     "stop": "15:00",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796394600000,
     "stopTs": 1796396400000,
     "title": "India Lens",
-    "desc": "India Lens"
+    "desc": "."
   },
   {
     "start": "15:00",
     "stop": "15:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796396400000,
     "stopTs": 1796398200000,
-    "title": "Connecting The Dots",
-    "desc": "&apos;Connect the Dots&apos; is a collection of inspiring stories of 20 entrepreneurs written by Rashmi Bansal."
+    "title": "Connecting the Dots",
+    "desc": "The host presents a detailed report on the pressing global issues and current affairs."
   },
   {
     "start": "15:30",
     "stop": "16:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796398200000,
     "stopTs": 1796401800000,
-    "title": "Dd-India News Hour",
-    "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
+    "title": "DD India News Hour",
+    "desc": "The host presents latest updates and top stories across the globe."
   },
   {
     "start": "16:00",
     "stop": "16:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India",
+    "channelName": "DD INDIA",
     "startTs": 1796400000000,
     "stopTs": 1796401800000,
     "title": "55th International Film Festival of India-2024 (IFFI)",
@@ -389,40 +103,40 @@
     "stop": "17:00",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796401800000,
     "stopTs": 1796403600000,
     "title": "India Lens",
-    "desc": "India Lens"
+    "desc": "."
   },
   {
     "start": "17:00",
     "stop": "17:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796403600000,
     "stopTs": 1796405400000,
-    "title": "Connecting The Dots",
-    "desc": "&apos;Connect the Dots&apos; is a collection of inspiring stories of 20 entrepreneurs written by Rashmi Bansal."
+    "title": "Connecting the Dots",
+    "desc": "The host presents a detailed report on the pressing global issues and current affairs."
   },
   {
     "start": "17:30",
     "stop": "18:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796405400000,
     "stopTs": 1796409000000,
-    "title": "Dd-India News Hour",
-    "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
+    "title": "DD India News Hour",
+    "desc": "The host presents latest updates and top stories across the globe."
   },
   {
     "start": "18:00",
     "stop": "18:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India",
+    "channelName": "DD INDIA",
     "startTs": 1796407200000,
     "stopTs": 1796409000000,
     "title": "Spotlight Cinema",
@@ -433,40 +147,40 @@
     "stop": "19:00",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796409000000,
     "stopTs": 1796410800000,
-    "title": "Indian Diplomacy-Invest in India",
-    "desc": "Indian Diplomacy-Invest in India"
+    "title": "Indian Diplomacy",
+    "desc": "The host discusses the matters of India&apos;s foreign affairs and diplomatic relations."
   },
   {
     "start": "19:00",
     "stop": "19:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796410800000,
     "stopTs": 1796412600000,
     "title": "Defence Dynamics",
-    "desc": "Defence Dynamics on DD India explores military strategies and innovations."
+    "desc": "The host presents the latest news stories pertaining to India&apos;s defence systems."
   },
   {
     "start": "19:30",
     "stop": "20:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796412600000,
     "stopTs": 1796416200000,
-    "title": "Dd-India News Hour",
-    "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
+    "title": "DD India News Hour",
+    "desc": "The host presents latest updates and top stories across the globe."
   },
   {
     "start": "20:00",
     "stop": "20:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India",
+    "channelName": "DD INDIA",
     "startTs": 1796414400000,
     "stopTs": 1796416200000,
     "title": "In conversation with Hitesh Kumar S. Makwana-Surveyor General of India",
@@ -477,40 +191,40 @@
     "stop": "21:00",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796416200000,
     "stopTs": 1796418000000,
     "title": "India Lens",
-    "desc": "India Lens"
+    "desc": "."
   },
   {
     "start": "21:00",
     "stop": "21:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796418000000,
     "stopTs": 1796419800000,
-    "title": "Connecting The Dots",
-    "desc": "&apos;Connect the Dots&apos; is a collection of inspiring stories of 20 entrepreneurs written by Rashmi Bansal."
+    "title": "Connecting the Dots",
+    "desc": "The host presents a detailed report on the pressing global issues and current affairs."
   },
   {
     "start": "21:30",
     "stop": "22:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796419800000,
     "stopTs": 1796423400000,
-    "title": "Dd-India News Hour",
-    "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
+    "title": "DD India News Hour",
+    "desc": "The host presents latest updates and top stories across the globe."
   },
   {
     "start": "22:00",
     "stop": "22:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India",
+    "channelName": "DD INDIA",
     "startTs": 1796421600000,
     "stopTs": 1796423400000,
     "title": "Wellness Watch",
@@ -521,121 +235,121 @@
     "stop": "23:00",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796423400000,
     "stopTs": 1796425200000,
-    "title": "Voice Of The Global South",
-    "desc": "India&apos;s Voice of Global South Summit aims to unite developing countries to discuss concerns, interests, and priorities, exchange ideas, and promote unity in addressing these issues."
+    "title": "Voice of the Global South",
+    "desc": "Akshay Dongare presents a range of stories from different parts of the world."
   },
   {
     "start": "23:00",
     "stop": "23:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796425200000,
     "stopTs": 1796427000000,
     "title": "The Economic Brief",
-    "desc": "TV host David Johnson humorously explains economic topics in the series."
+    "desc": "The host discusses the key developments of the Indian economy and its impacts."
   },
   {
     "start": "23:30",
     "stop": "00:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796427000000,
     "stopTs": 1796430600000,
-    "title": "Dd-India News Hour",
-    "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
+    "title": "DD India News Hour",
+    "desc": "The host presents latest updates and top stories across the globe."
   },
   {
     "start": "00:30",
     "stop": "01:00",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796430600000,
     "stopTs": 1796432400000,
-    "title": "Tale Of Trails-The Shangrila",
-    "desc": "Journey through the breathtaking landscapes of Shangrila, uncovering its mystical beauty, ancient traditions, and hidden trails in this immersive travel exploration of paradise."
+    "title": "Explorer of the Misty Mountains",
+    "desc": "The host explores the natural landscapes and local cultures of north-eastern India."
   },
   {
     "start": "01:00",
     "stop": "01:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796432400000,
     "stopTs": 1796434200000,
-    "title": "Meditation Session By Gurudev Sri Sri Ravi Shankar",
-    "desc": "Guru Srisri Ravishankar delivers a discourse to discuss the benefits of meditation and encourages people to make it a part of their day-to-day routine."
+    "title": "Sadhguru Speaks",
+    "desc": "Spiritual leader Sadhguru shares his wisdom on different aspects of life and spirituality."
   },
   {
     "start": "01:30",
     "stop": "02:00",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796434200000,
     "stopTs": 1796436000000,
-    "title": "Dd-India Live",
-    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
+    "title": "DD India",
+    "desc": "The host provides a detailed report surrounding the Victory Day parade in Moscow, Russia."
   },
   {
     "start": "02:00",
     "stop": "02:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796436000000,
     "stopTs": 1796437800000,
-    "title": "Dd-India Live",
-    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
+    "title": "55th International Film Festival of India-2024 (IFFI)",
+    "desc": "Personalities from the film industry attend the 55th International Film Festival of India."
   },
   {
     "start": "02:30",
     "stop": "03:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796437800000,
     "stopTs": 1796441400000,
-    "title": "Dd-India News Hour",
-    "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
+    "title": "DD India News Hour",
+    "desc": "The host presents latest updates and top stories across the globe."
   },
   {
     "start": "03:30",
     "stop": "04:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796441400000,
     "stopTs": 1796445000000,
-    "title": "Indian Diplomacy-Leadership In Multilateral Institutions-BRICS",
-    "desc": "Indian Diplomacy-Leadership In Multilateral Institutions-BRICS"
+    "title": "DD India News Hour",
+    "desc": "The host presents latest updates and top stories across the globe."
   },
   {
     "start": "04:30",
     "stop": "05:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796445000000,
     "stopTs": 1796448600000,
-    "title": "Dd-India News Hour",
-    "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
+    "title": "DD India News Hour",
+    "desc": "The host presents latest updates and top stories across the globe."
   },
   {
     "start": "05:30",
-    "stop": "07:30",
+    "stop": "06:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796448600000,
-    "stopTs": 1796455800000,
-    "title": "BRICS Bridge To Tomorrow",
-    "desc": "BRICS Bridge To Tomorrow"
+    "stopTs": 1796452200000,
+    "title": "DD India News Hour",
+    "desc": "The host presents latest updates and top stories across the globe."
   },
   {
     "start": "06:30",
@@ -646,18 +360,18 @@
     "startTs": 1796452200000,
     "stopTs": 1796455800000,
     "title": "DD India News Hour",
-    "desc": "he host presents latest updates and developments from across the globe pertaining to current affairs, the economy, business and more."
+    "desc": "The host presents latest updates and top stories across the globe."
   },
   {
     "start": "07:30",
-    "stop": "09:30",
+    "stop": "08:00",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796455800000,
-    "stopTs": 1796463000000,
-    "title": "BRICS Bridge To Tomorrow-Arrival In Bharat Mandapam",
-    "desc": "BRICS Bridge To Tomorrow-Arrival In Bharat Mandapam"
+    "stopTs": 1796457600000,
+    "title": "In conversation with Hitesh Kumar S. Makwana-Surveyor General of India",
+    "desc": "The host invites Hitesh Kumar S Makwana to discuss India&apos;s geospatial landscape."
   },
   {
     "start": "08:00",
@@ -668,7 +382,7 @@
     "startTs": 1796457600000,
     "stopTs": 1796459400000,
     "title": "Indian Diplomacy",
-    "desc": "The host discusses with the designated officials on matters relating to India&apos;s affairs and diplomatic relations with the foreign countries."
+    "desc": "The host discusses the matters of India&apos;s foreign affairs and diplomatic relations."
   },
   {
     "start": "08:30",
@@ -679,7 +393,7 @@
     "startTs": 1796459400000,
     "stopTs": 1796461200000,
     "title": "DD India",
-    "desc": "The host provides a detailed report on the Victory Day parade staged in Moscow, Russia, whilst highlighting the historical significance of the same."
+    "desc": "The host provides a detailed report surrounding the Victory Day parade in Moscow, Russia."
   },
   {
     "start": "09:00",
@@ -690,18 +404,18 @@
     "startTs": 1796461200000,
     "stopTs": 1796463000000,
     "title": "DD India",
-    "desc": "The host provides a detailed report on the Victory Day parade staged in Moscow, Russia, whilst highlighting the historical significance of the same."
+    "desc": "The host provides a detailed report surrounding the Victory Day parade in Moscow, Russia."
   },
   {
     "start": "09:30",
-    "stop": "11:30",
+    "stop": "10:00",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796463000000,
-    "stopTs": 1796470200000,
-    "title": "BRICS Bridge To Tomorrow",
-    "desc": "BRICS Bridge To Tomorrow"
+    "stopTs": 1796464800000,
+    "title": "55th International Film Festival of India-2024 (IFFI)",
+    "desc": "Personalities from the film industry attend the 55th International Film Festival of India."
   },
   {
     "start": "10:00",
@@ -712,7 +426,7 @@
     "startTs": 1796464800000,
     "stopTs": 1796466600000,
     "title": "Defence Dynamics",
-    "desc": "The host presents the latest news stories and developments pertaining to India&apos;s defence systems and their military regimes."
+    "desc": "The host presents the latest news stories pertaining to India&apos;s defence systems."
   },
   {
     "start": "10:30",
@@ -723,18 +437,18 @@
     "startTs": 1796466600000,
     "stopTs": 1796470200000,
     "title": "DD India News Hour",
-    "desc": "he host presents latest updates and developments from across the globe pertaining to current affairs, the economy, business and more."
+    "desc": "The host presents latest updates and top stories across the globe."
   },
   {
     "start": "11:30",
-    "stop": "14:30",
+    "stop": "12:00",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796470200000,
-    "stopTs": 1796481000000,
-    "title": "BRICS Bridge To Tomorrow-Events And Bilaterals",
-    "desc": "BRICS Bridge To Tomorrow-Events And Bilaterals"
+    "stopTs": 1796472000000,
+    "title": "PM Visit to Nigeria-India-Negeria Strengthening Relations",
+    "desc": "The host provides an in-depth look into Prime Minister Modi&apos;s visit to Nigeria."
   },
   {
     "start": "12:00",
@@ -745,7 +459,7 @@
     "startTs": 1796472000000,
     "stopTs": 1796473800000,
     "title": "Connecting the Dots",
-    "desc": "The host presents a detailed report on some of the pressing global issues and current affairs that have an impact on the lives of people."
+    "desc": "The host presents a detailed report on the pressing global issues and current affairs."
   },
   {
     "start": "12:30",
@@ -756,7 +470,7 @@
     "startTs": 1796473800000,
     "stopTs": 1796475600000,
     "title": "DD India",
-    "desc": "The host provides a detailed report on the Victory Day parade staged in Moscow, Russia, whilst highlighting the historical significance of the same."
+    "desc": "The host provides a detailed report surrounding the Victory Day parade in Moscow, Russia."
   },
   {
     "start": "13:00",
@@ -767,7 +481,7 @@
     "startTs": 1796475600000,
     "stopTs": 1796477400000,
     "title": "DD India",
-    "desc": "The host provides a detailed report on the Victory Day parade staged in Moscow, Russia, whilst highlighting the historical significance of the same."
+    "desc": "The host provides a detailed report surrounding the Victory Day parade in Moscow, Russia."
   },
   {
     "start": "13:30",
@@ -778,7 +492,7 @@
     "startTs": 1796477400000,
     "stopTs": 1796479200000,
     "title": "Voice of the Global South",
-    "desc": "Senior news correspondent and anchor Akshay Dongare presents a detailed report on a wide range of stories from Latin America, Asia, Africa, and Oceania."
+    "desc": "Akshay Dongare presents a range of stories from different parts of the world."
   },
   {
     "start": "14:00",
@@ -789,18 +503,18 @@
     "startTs": 1796479200000,
     "stopTs": 1796481000000,
     "title": "In conversation with Hitesh Kumar S. Makwana-Surveyor General of India",
-    "desc": "The host invites Hitesh Kumar S Makwana, Surveyor General of India, to discuss his vision for overhauling India&apos;s geospatial governance, with a focus on accurate data for effective policymaking."
+    "desc": "The host invites Hitesh Kumar S Makwana to discuss India&apos;s geospatial landscape."
   },
   {
     "start": "14:30",
-    "stop": "16:30",
+    "stop": "15:00",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796481000000,
-    "stopTs": 1796488200000,
-    "title": "Dd-India News Hour",
-    "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
+    "stopTs": 1796482800000,
+    "title": "Media Scan-Has the New Right Arrived in India?",
+    "desc": "The host holds a discussion with experts on a new right-wing thought emerging in India."
   },
   {
     "start": "15:00",
@@ -811,7 +525,7 @@
     "startTs": 1796482800000,
     "stopTs": 1796484600000,
     "title": "Indian Diplomacy",
-    "desc": "The host discusses with the designated officials on matters relating to India&apos;s affairs and diplomatic relations with the foreign countries."
+    "desc": "The host discusses the matters of India&apos;s foreign affairs and diplomatic relations."
   },
   {
     "start": "15:30",
@@ -822,18 +536,18 @@
     "startTs": 1796484600000,
     "stopTs": 1796488200000,
     "title": "DD India News Hour",
-    "desc": "he host presents latest updates and developments from across the globe pertaining to current affairs, the economy, business and more."
+    "desc": "The host presents latest updates and top stories across the globe."
   },
   {
     "start": "16:30",
-    "stop": "17:30",
+    "stop": "17:00",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796488200000,
-    "stopTs": 1796491800000,
-    "title": "Bridge To Tomorrow: BRICS India 2026 Can Expanded BRICS Trigger Multilateral Reforms? Open Forum",
-    "desc": "Bridge To Tomorrow: BRICS India 2026 Can Expanded BRICS Trigger Multilateral Reforms? Open Forum"
+    "stopTs": 1796490000000,
+    "title": "55th International Film Festival of India-2024 (IFFI)",
+    "desc": "Personalities from the film industry attend the 55th International Film Festival of India."
   },
   {
     "start": "17:00",
@@ -844,18 +558,18 @@
     "startTs": 1796490000000,
     "stopTs": 1796491800000,
     "title": "PM Visit to Nigeria-India-Negeria Strengthening Relations",
-    "desc": "The host provides an in-depth look into Prime Minister Modi&apos;s visit to Nigeria while shedding light on the significance it poses to strengthen relations between India and Nigeria."
+    "desc": "The host provides an in-depth look into Prime Minister Modi&apos;s visit to Nigeria."
   },
   {
     "start": "17:30",
     "stop": "18:30",
     "channel": "DDIndia.in",
     "channelId": "DDIndia.in",
-    "channelName": "DD India HD",
+    "channelName": "DD India",
     "startTs": 1796491800000,
     "stopTs": 1796495400000,
-    "title": "Indian Diplomacy-Leadership In Multilateral Institutions-BRICS",
-    "desc": "Indian Diplomacy-Leadership In Multilateral Institutions-BRICS"
+    "title": "DD India News Hour",
+    "desc": "The host presents latest updates and top stories across the globe."
   },
   {
     "start": "18:30",
@@ -955,5 +669,258 @@
     "stopTs": 1796517000000,
     "title": "Dd-India News Hour",
     "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
+  },
+  {
+    "start": "00:30",
+    "stop": "01:00",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796517000000,
+    "stopTs": 1796518800000,
+    "title": "Souls Of The Mountains",
+    "desc": "Journey into the lives of mountain communities and their unique cultures. Discover the beauty and struggles of highland living in this captivating series."
+  },
+  {
+    "start": "01:00",
+    "stop": "01:30",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796518800000,
+    "stopTs": 1796520600000,
+    "title": "Sadhguru Speaks",
+    "desc": "Gain wisdom from Sadhguru as he addresses key life topics and spiritual insights. Tune in for enlightening perspectives and guidance for personal growth."
+  },
+  {
+    "start": "01:30",
+    "stop": "02:00",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796520600000,
+    "stopTs": 1796522400000,
+    "title": "Dd-India Live",
+    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
+  },
+  {
+    "start": "02:00",
+    "stop": "02:30",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796522400000,
+    "stopTs": 1796524200000,
+    "title": "Dd-India Live",
+    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
+  },
+  {
+    "start": "02:30",
+    "stop": "03:00",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796524200000,
+    "stopTs": 1796526000000,
+    "title": "Media Scan- Col Pavithran Rajan, One Of India&apos;s Biggest Names In Cyber Warfare",
+    "desc": "Media Scan- Col Pavithran Rajan, One Of India&apos;s Biggest Names In Cyber Warfare"
+  },
+  {
+    "start": "03:00",
+    "stop": "03:30",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796526000000,
+    "stopTs": 1796527800000,
+    "title": "Voice Of The Global South",
+    "desc": "India&apos;s Voice of Global South Summit aims to unite developing countries to discuss concerns, interests, and priorities, exchange ideas, and promote unity in addressing these issues."
+  },
+  {
+    "start": "03:30",
+    "stop": "04:00",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796527800000,
+    "stopTs": 1796529600000,
+    "title": "Connecting The Dots",
+    "desc": "&apos;Connect the Dots&apos; is a collection of inspiring stories of 20 entrepreneurs written by Rashmi Bansal."
+  },
+  {
+    "start": "04:00",
+    "stop": "04:30",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796529600000,
+    "stopTs": 1796531400000,
+    "title": "The Economic Brief",
+    "desc": "TV host David Johnson humorously explains economic topics in the series."
+  },
+  {
+    "start": "04:30",
+    "stop": "05:30",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796531400000,
+    "stopTs": 1796535000000,
+    "title": "Dd-India News Hour",
+    "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
+  },
+  {
+    "start": "05:30",
+    "stop": "06:30",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796535000000,
+    "stopTs": 1796538600000,
+    "title": "Dd-India News Hour",
+    "desc": "The host reports on the most recent events and updates from across the world in the areas of business, current affairs, and the economy."
+  },
+  {
+    "start": "06:30",
+    "stop": "07:00",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796538600000,
+    "stopTs": 1796540400000,
+    "title": "Dd-India Live",
+    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
+  },
+  {
+    "start": "07:00",
+    "stop": "07:30",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796540400000,
+    "stopTs": 1796542200000,
+    "title": "Dd-India Live",
+    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:00",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796542200000,
+    "stopTs": 1796544000000,
+    "title": "Media Scan- Col Pavithran Rajan, One Of India&apos;s Biggest Names In Cyber Warfare",
+    "desc": "Media Scan- Col Pavithran Rajan, One Of India&apos;s Biggest Names In Cyber Warfare"
+  },
+  {
+    "start": "08:00",
+    "stop": "08:30",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796544000000,
+    "stopTs": 1796545800000,
+    "title": "Voice Of The Global South",
+    "desc": "India&apos;s Voice of Global South Summit aims to unite developing countries to discuss concerns, interests, and priorities, exchange ideas, and promote unity in addressing these issues."
+  },
+  {
+    "start": "08:30",
+    "stop": "09:30",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796545800000,
+    "stopTs": 1796549400000,
+    "title": "Special Ddi Newshour Diwali Segment With Reporter Hsws From Across The Country",
+    "desc": "Special Ddi Newshour Diwali Segment With Reporter Hsws From Across The Country"
+  },
+  {
+    "start": "09:30",
+    "stop": "10:00",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796549400000,
+    "stopTs": 1796551200000,
+    "title": "Defence Dynamics",
+    "desc": "Defence Dynamics on DD India explores military strategies and innovations."
+  },
+  {
+    "start": "10:00",
+    "stop": "10:30",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796551200000,
+    "stopTs": 1796553000000,
+    "title": "Connecting The Dots",
+    "desc": "&apos;Connect the Dots&apos; is a collection of inspiring stories of 20 entrepreneurs written by Rashmi Bansal."
+  },
+  {
+    "start": "10:30",
+    "stop": "11:00",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796553000000,
+    "stopTs": 1796554800000,
+    "title": "Dd-India Live",
+    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
+  },
+  {
+    "start": "11:00",
+    "stop": "11:30",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796554800000,
+    "stopTs": 1796556600000,
+    "title": "Dd-India Live",
+    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
+  },
+  {
+    "start": "11:30",
+    "stop": "12:00",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796556600000,
+    "stopTs": 1796558400000,
+    "title": "Eco - India",
+    "desc": "Eco - India"
+  },
+  {
+    "start": "12:00",
+    "stop": "12:30",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796558400000,
+    "stopTs": 1796560200000,
+    "title": "Indian Diplomacy-India&apos;s Unstoppable Rise",
+    "desc": "Indian Diplomacy-India&apos;s Unstoppable Rise"
+  },
+  {
+    "start": "12:30",
+    "stop": "13:00",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796560200000,
+    "stopTs": 1796562000000,
+    "title": "Dd-India Live",
+    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
+  },
+  {
+    "start": "13:00",
+    "stop": "13:30",
+    "channel": "DDIndia.in",
+    "channelId": "DDIndia.in",
+    "channelName": "DD India HD",
+    "startTs": 1796562000000,
+    "stopTs": 1796563800000,
+    "title": "Dd-India Live",
+    "desc": "The newsreader provides a thorough report on some of the most significant and recent global news articles and updates in real-time."
   }
 ]
