@@ -1,93 +1,5 @@
 [
   {
-    "start": "10:30",
-    "stop": "13:30",
-    "channel": "KTV.in",
-    "channelId": "KTV.in",
-    "channelName": "KTV",
-    "startTs": 1796380200000,
-    "stopTs": 1796391000000,
-    "title": "Vetri Vizha",
-    "desc": "A man suffering from amnesia marries a local girl and went to find his identity."
-  },
-  {
-    "start": "13:30",
-    "stop": "17:30",
-    "channel": "KTV.in",
-    "channelId": "KTV.in",
-    "channelName": "KTV",
-    "startTs": 1796391000000,
-    "stopTs": 1796405400000,
-    "title": "Anniyan",
-    "desc": "Ramanujam suffers from multiple personality disorder."
-  },
-  {
-    "start": "17:30",
-    "stop": "20:00",
-    "channel": "KTV.in",
-    "channelId": "KTV.in",
-    "channelName": "KTV",
-    "startTs": 1796405400000,
-    "stopTs": 1796414400000,
-    "title": "Aasal",
-    "desc": "2 brothers envy their step-brother Shiva and plan to deal in drugs and arms."
-  },
-  {
-    "start": "20:00",
-    "stop": "22:30",
-    "channel": "KTV.in",
-    "channelId": "KTV.in",
-    "channelName": "KTV",
-    "startTs": 1796414400000,
-    "stopTs": 1796423400000,
-    "title": "Movie",
-    "desc": "The movie name is yet to be announced by the channel."
-  },
-  {
-    "start": "22:30",
-    "stop": "01:00",
-    "channel": "KTV.in",
-    "channelId": "KTV.in",
-    "channelName": "KTV",
-    "startTs": 1796423400000,
-    "stopTs": 1796432400000,
-    "title": "Movie",
-    "desc": "The movie name is yet to be announced by the channel."
-  },
-  {
-    "start": "00:30",
-    "stop": "01:30",
-    "channel": "KTV.in",
-    "channelId": "KTV.in",
-    "channelName": "KTV HD",
-    "startTs": 1796430600000,
-    "stopTs": 1796434200000,
-    "title": "Fillers",
-    "desc": "A comprehensive compilation of promotional videos and trailers of Bollywood movies featuring popular actors and actresses."
-  },
-  {
-    "start": "01:00",
-    "stop": "01:30",
-    "channel": "KTV.in",
-    "channelId": "KTV.in",
-    "channelName": "KTV",
-    "startTs": 1796432400000,
-    "stopTs": 1796434200000,
-    "title": "Fillers",
-    "desc": "This is short, engaging segments designed to entertain and inform viewers between programs. They feature a mix of fun, trivia, promos, and interactive content to keep the audience entertained."
-  },
-  {
-    "start": "01:30",
-    "stop": "04:30",
-    "channel": "KTV.in",
-    "channelId": "KTV.in",
-    "channelName": "KTV",
-    "startTs": 1796434200000,
-    "stopTs": 1796445000000,
-    "title": "Movie",
-    "desc": "The movie name is yet to be announced by the channel."
-  },
-  {
     "start": "04:30",
     "stop": "07:30",
     "channel": "KTV.in",
@@ -165,6 +77,17 @@
     "desc": "The movie name is yet to be announced by the channel."
   },
   {
+    "start": "00:30",
+    "stop": "01:30",
+    "channel": "KTV.in",
+    "channelId": "KTV.in",
+    "channelName": "KTV HD",
+    "startTs": 1796517000000,
+    "stopTs": 1796520600000,
+    "title": "Teleshopping",
+    "desc": "The host showcases a range of products manufactured by a reputed brand that can be purchased from the comfort of one&apos;s home."
+  },
+  {
     "start": "01:00",
     "stop": "01:30",
     "channel": "KTV.in",
@@ -216,6 +139,94 @@
     "channelName": "KTV",
     "startTs": 1796553000000,
     "stopTs": 1796563800000,
+    "title": "Movie",
+    "desc": "The movie name is yet to be announced by the channel."
+  },
+  {
+    "start": "13:30",
+    "stop": "17:00",
+    "channel": "KTV.in",
+    "channelId": "KTV.in",
+    "channelName": "KTV",
+    "startTs": 1796563800000,
+    "stopTs": 1796576400000,
+    "title": "Movie",
+    "desc": "The movie name is yet to be announced by the channel."
+  },
+  {
+    "start": "16:30",
+    "stop": "20:00",
+    "channel": "KTV.in",
+    "channelId": "KTV.in",
+    "channelName": "KTV HD",
+    "startTs": 1796574600000,
+    "stopTs": 1796587200000,
+    "title": "Gemini",
+    "desc": "Gemini, a gangster, falls for Manisha, who reciprocates his love without knowing his truth. After getting arrested and completing his term, he tries to convince his lover that he is a changed man."
+  },
+  {
+    "start": "17:00",
+    "stop": "20:00",
+    "channel": "KTV.in",
+    "channelId": "KTV.in",
+    "channelName": "KTV",
+    "startTs": 1796576400000,
+    "stopTs": 1796587200000,
+    "title": "Movie",
+    "desc": "The movie name is yet to be announced by the channel."
+  },
+  {
+    "start": "20:00",
+    "stop": "22:30",
+    "channel": "KTV.in",
+    "channelId": "KTV.in",
+    "channelName": "KTV",
+    "startTs": 1796587200000,
+    "stopTs": 1796596200000,
+    "title": "Movie",
+    "desc": "The movie name is yet to be announced by the channel."
+  },
+  {
+    "start": "22:30",
+    "stop": "01:00",
+    "channel": "KTV.in",
+    "channelId": "KTV.in",
+    "channelName": "KTV",
+    "startTs": 1796596200000,
+    "stopTs": 1796605200000,
+    "title": "Movie",
+    "desc": "The movie name is yet to be announced by the channel."
+  },
+  {
+    "start": "01:00",
+    "stop": "01:30",
+    "channel": "KTV.in",
+    "channelId": "KTV.in",
+    "channelName": "KTV",
+    "startTs": 1796605200000,
+    "stopTs": 1796607000000,
+    "title": "Fillers",
+    "desc": "This is short, engaging segments designed to entertain and inform viewers between programs. They feature a mix of fun, trivia, promos, and interactive content to keep the audience entertained."
+  },
+  {
+    "start": "01:30",
+    "stop": "04:30",
+    "channel": "KTV.in",
+    "channelId": "KTV.in",
+    "channelName": "KTV",
+    "startTs": 1796607000000,
+    "stopTs": 1796617800000,
+    "title": "Movie",
+    "desc": "The movie name is yet to be announced by the channel."
+  },
+  {
+    "start": "04:30",
+    "stop": "07:30",
+    "channel": "KTV.in",
+    "channelId": "KTV.in",
+    "channelName": "KTV",
+    "startTs": 1796617800000,
+    "stopTs": 1796628600000,
     "title": "Movie",
     "desc": "The movie name is yet to be announced by the channel."
   }
