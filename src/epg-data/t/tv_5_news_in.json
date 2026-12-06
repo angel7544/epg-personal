@@ -1,47 +1,102 @@
 [
   {
+    "start": "05:00",
+    "stop": "05:30",
+    "channel": "TV5News.in",
+    "channelId": "TV5News.in",
+    "channelName": "TV 5 News",
+    "startTs": 1796533200000,
+    "stopTs": 1796535000000,
+    "title": "Special Focus",
+    "desc": "The host provides a detailed analysis of significant events, offering clear insights and breaking down complex topics to reveal their deeper meanings and impact on society."
+  },
+  {
     "start": "05:30",
+    "stop": "06:00",
+    "channel": "TV5News.in",
+    "channelId": "TV5News.in",
+    "channelName": "TV 5 News",
+    "startTs": 1796535000000,
+    "stopTs": 1796536800000,
+    "title": "11 AM News",
+    "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
+  },
+  {
+    "start": "06:00",
     "stop": "06:30",
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796448600000,
-    "stopTs": 1796452200000,
-    "title": "11 AM News / Big Breaking",
-    "desc": "The host presents an insight into the latest news and updates relating to political, social and economic issues from around the world."
+    "startTs": 1796536800000,
+    "stopTs": 1796538600000,
+    "title": "Teleshopping",
+    "desc": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home."
   },
   {
     "start": "06:30",
-    "stop": "07:30",
+    "stop": "07:00",
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796452200000,
-    "stopTs": 1796455800000,
+    "startTs": 1796538600000,
+    "stopTs": 1796540400000,
     "title": "12 Noon News",
     "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
   },
   {
-    "start": "07:30",
-    "stop": "08:30",
+    "start": "07:00",
+    "stop": "07:30",
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796455800000,
-    "stopTs": 1796459400000,
+    "startTs": 1796540400000,
+    "stopTs": 1796542200000,
+    "title": "Big Screen",
+    "desc": "The host presents the latest updates and developments pertaining to upcoming movies, celebrity interviews and gossip from across the world."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:00",
+    "channel": "TV5News.in",
+    "channelId": "TV5News.in",
+    "channelName": "TV 5 News",
+    "startTs": 1796542200000,
+    "stopTs": 1796544000000,
     "title": "1 PM News",
     "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
   },
   {
+    "start": "08:00",
+    "stop": "08:30",
+    "channel": "TV5News.in",
+    "channelId": "TV5News.in",
+    "channelName": "TV 5 News",
+    "startTs": 1796544000000,
+    "stopTs": 1796545800000,
+    "title": "Health Time",
+    "desc": "Bringing the best in television."
+  },
+  {
     "start": "08:30",
+    "stop": "09:00",
+    "channel": "TV5News.in",
+    "channelId": "TV5News.in",
+    "channelName": "TV 5 News",
+    "startTs": 1796545800000,
+    "stopTs": 1796547600000,
+    "title": "2 PM News",
+    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments making headlines."
+  },
+  {
+    "start": "09:00",
     "stop": "09:30",
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796459400000,
-    "stopTs": 1796463000000,
-    "title": "2 PM News",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments making headlines."
+    "startTs": 1796547600000,
+    "stopTs": 1796549400000,
+    "title": "Filmy Updates",
+    "desc": "The host presents the latest news stories and updates on significant events involving personalities from the regional film industry."
   },
   {
     "start": "09:30",
@@ -49,8 +104,8 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796463000000,
-    "stopTs": 1796464800000,
+    "startTs": 1796549400000,
+    "stopTs": 1796551200000,
     "title": "3 PM News",
     "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
   },
@@ -60,43 +115,76 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796464800000,
-    "stopTs": 1796466600000,
-    "title": "Commercial Slot",
-    "desc": "The host showcases the features of a wide range of products manufactured by reputed brands that can be purchased from the comfort of one&apos;s home."
+    "startTs": 1796551200000,
+    "stopTs": 1796553000000,
+    "title": "Health File",
+    "desc": "The host interacts with healthcare professionals to seek insights into various medical conditions, while answering queries from the viewers."
   },
   {
     "start": "10:30",
+    "stop": "11:00",
+    "channel": "TV5News.in",
+    "channelId": "TV5News.in",
+    "channelName": "TV 5 News",
+    "startTs": 1796553000000,
+    "stopTs": 1796554800000,
+    "title": "4 PM News",
+    "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
+  },
+  {
+    "start": "11:00",
     "stop": "11:30",
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796466600000,
-    "stopTs": 1796470200000,
-    "title": "Telugu States",
-    "desc": "The host provides in-depth analysis of political, social and economic developments, offering valuable insights into key issues shaping the region."
+    "startTs": 1796554800000,
+    "stopTs": 1796556600000,
+    "title": "News",
+    "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
   },
   {
     "start": "11:30",
-    "stop": "12:30",
+    "stop": "12:00",
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796470200000,
-    "stopTs": 1796473800000,
+    "startTs": 1796556600000,
+    "stopTs": 1796558400000,
     "title": "5 PM News",
     "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
   },
   {
+    "start": "12:00",
+    "stop": "12:30",
+    "channel": "TV5News.in",
+    "channelId": "TV5News.in",
+    "channelName": "TV 5 News",
+    "startTs": 1796558400000,
+    "stopTs": 1796560200000,
+    "title": "Cinema Prog / Commercial Slot",
+    "desc": "Bringing the best in television."
+  },
+  {
     "start": "12:30",
+    "stop": "13:00",
+    "channel": "TV5News.in",
+    "channelId": "TV5News.in",
+    "channelName": "TV 5 News",
+    "startTs": 1796560200000,
+    "stopTs": 1796562000000,
+    "title": "6 PM News",
+    "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
+  },
+  {
+    "start": "13:00",
     "stop": "13:30",
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796473800000,
-    "stopTs": 1796477400000,
-    "title": "6 PM News",
-    "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
+    "startTs": 1796562000000,
+    "stopTs": 1796563800000,
+    "title": "Teleshopping",
+    "desc": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home."
   },
   {
     "start": "13:30",
@@ -104,8 +192,8 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796477400000,
-    "stopTs": 1796482800000,
+    "startTs": 1796563800000,
+    "stopTs": 1796569200000,
     "title": "Top Story",
     "desc": "The host brings critical national and international developments into focus through crisp updates, balanced reporting and expert inputs."
   },
@@ -115,8 +203,8 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796482800000,
-    "stopTs": 1796484600000,
+    "startTs": 1796569200000,
+    "stopTs": 1796571000000,
     "title": "Mass Mallanna",
     "desc": "The host presents a hilarious commentary on various issues pertaining to political, social, and economic matters across the country."
   },
@@ -126,8 +214,8 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796484600000,
-    "stopTs": 1796490000000,
+    "startTs": 1796571000000,
+    "stopTs": 1796576400000,
     "title": "Big News",
     "desc": "The host presents a comprehensive analysis of numerous top stories and significant updates from the national and international front."
   },
@@ -137,10 +225,10 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796490000000,
-    "stopTs": 1796491800000,
-    "title": "Sparsha",
-    "desc": "The host invites health experts who provide tips and advice on sex-related issues while answering queries about different problems."
+    "startTs": 1796576400000,
+    "stopTs": 1796578200000,
+    "title": "Deva Rahasham",
+    "desc": "A religious leader provides deeper insights into various mysteries surrounding temples and deities, highlighting various aspects concerning the same."
   },
   {
     "start": "17:30",
@@ -148,8 +236,8 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796491800000,
-    "stopTs": 1796493600000,
+    "startTs": 1796578200000,
+    "stopTs": 1796580000000,
     "title": "11 PM News",
     "desc": "The host discusses the latest socio-economic and political news, offering detailed updates and analysis on significant developments."
   },
@@ -159,32 +247,21 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796493600000,
-    "stopTs": 1796495400000,
+    "startTs": 1796580000000,
+    "stopTs": 1796581800000,
     "title": "Cinema Programme",
     "desc": "The host provides insights into the latest news stories and significant developments concerning the entertainment industry."
   },
   {
     "start": "18:30",
-    "stop": "19:00",
-    "channel": "TV5News.in",
-    "channelId": "TV5News.in",
-    "channelName": "TV 5 News",
-    "startTs": 1796495400000,
-    "stopTs": 1796497200000,
-    "title": "News Focus",
-    "desc": "The host presents the latest updates and headlines on the social, economic and political issues and shares information on current affairs."
-  },
-  {
-    "start": "19:00",
     "stop": "19:30",
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796497200000,
-    "stopTs": 1796499000000,
-    "title": "Teleshopping",
-    "desc": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home."
+    "startTs": 1796581800000,
+    "stopTs": 1796585400000,
+    "title": "Top Story",
+    "desc": "The host brings critical national and international developments into focus through crisp updates, balanced reporting and expert inputs."
   },
   {
     "start": "19:30",
@@ -192,8 +269,8 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796499000000,
-    "stopTs": 1796502600000,
+    "startTs": 1796585400000,
+    "stopTs": 1796589000000,
     "title": "1 AM News",
     "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
   },
@@ -203,8 +280,8 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796502600000,
-    "stopTs": 1796504400000,
+    "startTs": 1796589000000,
+    "stopTs": 1796590800000,
     "title": "Mass Mallanna",
     "desc": "The host presents a hilarious commentary on various issues pertaining to political, social, and economic matters across the country."
   },
@@ -214,10 +291,10 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796504400000,
-    "stopTs": 1796506200000,
-    "title": "USA Round Up",
-    "desc": "The host presents the latest political, economic, social and sports updates and stories from all across the United States of America."
+    "startTs": 1796590800000,
+    "stopTs": 1796592600000,
+    "title": "Big Screen",
+    "desc": "The host presents the latest updates and developments pertaining to upcoming movies, celebrity interviews and gossip from across the world."
   },
   {
     "start": "21:30",
@@ -225,8 +302,8 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796506200000,
-    "stopTs": 1796509800000,
+    "startTs": 1796592600000,
+    "stopTs": 1796596200000,
     "title": "3 AM News",
     "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
   },
@@ -236,8 +313,8 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796509800000,
-    "stopTs": 1796511600000,
+    "startTs": 1796596200000,
+    "stopTs": 1796598000000,
     "title": "Favourite 5",
     "desc": "A comprehensive compilation featuring various popular songs, scenes, dialogues and dances from renowned movies is played."
   },
@@ -247,10 +324,10 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796511600000,
-    "stopTs": 1796513400000,
-    "title": "South Show",
-    "desc": "The host collates and presents the latest news, top stories and important developments from across the South Indian film industry."
+    "startTs": 1796598000000,
+    "stopTs": 1796599800000,
+    "title": "Nijam",
+    "desc": "The host provides comprehensive coverage as well as in-depth insights into global political, economic and social developments shaping the world today."
   },
   {
     "start": "23:30",
@@ -258,8 +335,8 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796513400000,
-    "stopTs": 1796515200000,
+    "startTs": 1796599800000,
+    "stopTs": 1796601600000,
     "title": "5 AM News",
     "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
   },
@@ -269,10 +346,10 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796515200000,
-    "stopTs": 1796517000000,
-    "title": "Venkateswara Suprabhatam",
-    "desc": "A spiritual scholar delivers a religious discourse and chants morning prayers attributed to Lord Venkateswara in front of devotees."
+    "startTs": 1796601600000,
+    "stopTs": 1796603400000,
+    "title": "Ganapathi Suprabhatam",
+    "desc": "A collection of sacred hymns and chants to Lord Ganesha, offering a serene and uplifting experience for spiritual seekers."
   },
   {
     "start": "00:30",
@@ -280,8 +357,8 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796517000000,
-    "stopTs": 1796518800000,
+    "startTs": 1796603400000,
+    "stopTs": 1796605200000,
     "title": "6 AM News / 10 Min 50 News",
     "desc": "The host sheds light on the significant updates from around the world; the host presents 50 latest news stories in quick succession."
   },
@@ -291,8 +368,8 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796518800000,
-    "stopTs": 1796520600000,
+    "startTs": 1796605200000,
+    "stopTs": 1796607000000,
     "title": "Mass Mallanna",
     "desc": "The host presents a hilarious commentary on various issues pertaining to political, social, and economic matters across the country."
   },
@@ -302,8 +379,8 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796520600000,
-    "stopTs": 1796522400000,
+    "startTs": 1796607000000,
+    "stopTs": 1796608800000,
     "title": "7 AM News",
     "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
   },
@@ -313,8 +390,8 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796522400000,
-    "stopTs": 1796526000000,
+    "startTs": 1796608800000,
+    "stopTs": 1796612400000,
     "title": "News Scan",
     "desc": "The host sheds light on the latest news updates and developments, pertaining to society, economics, politics and health from across the country."
   },
@@ -324,10 +401,10 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796526000000,
-    "stopTs": 1796527800000,
-    "title": "Film Based Programme",
-    "desc": "Bringing the best in television."
+    "startTs": 1796612400000,
+    "stopTs": 1796614200000,
+    "title": "Business Breakfast",
+    "desc": "The host updates the viewers with the performance of the stock market indices and other business related matters across the country."
   },
   {
     "start": "03:30",
@@ -335,8 +412,8 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796527800000,
-    "stopTs": 1796529600000,
+    "startTs": 1796614200000,
+    "stopTs": 1796616000000,
     "title": "9 AM News",
     "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
   },
@@ -346,10 +423,10 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796529600000,
-    "stopTs": 1796531400000,
-    "title": "Teleshopping",
-    "desc": "Learn about a wide selection of products and take advantage of a convenient method of shopping. A show for those who love to shop from the comforts of their home."
+    "startTs": 1796616000000,
+    "stopTs": 1796617800000,
+    "title": "Favourite 5",
+    "desc": "A comprehensive compilation featuring various popular songs, scenes, dialogues and dances from renowned movies is played."
   },
   {
     "start": "04:30",
@@ -357,8 +434,8 @@
     "channel": "TV5News.in",
     "channelId": "TV5News.in",
     "channelName": "TV 5 News",
-    "startTs": 1796531400000,
-    "stopTs": 1796533200000,
+    "startTs": 1796617800000,
+    "stopTs": 1796619600000,
     "title": "10 AM News",
     "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
   }
