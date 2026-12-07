@@ -1,544 +1,5 @@
 [
   {
-    "start": "05:00",
-    "stop": "05:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796533200000,
-    "stopTs": 1796535000000,
-    "title": "To The Point",
-    "desc": "The host analyses the latest developments and important updates that concern people living in different parts of the country."
-  },
-  {
-    "start": "05:30",
-    "stop": "06:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796535000000,
-    "stopTs": 1796536800000,
-    "title": "Battleground",
-    "desc": "A concise roundup of current national and international news, covering politics, world events, entertainment, sports, finance, and weather for a broad audience."
-  },
-  {
-    "start": "06:00",
-    "stop": "06:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796536800000,
-    "stopTs": 1796538600000,
-    "title": "Battleground",
-    "desc": "A concise roundup of current national and international news, covering politics, world events, entertainment, sports, finance, and weather for a broad audience."
-  },
-  {
-    "start": "06:30",
-    "stop": "07:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796538600000,
-    "stopTs": 1796540400000,
-    "title": "12 Ka Agenda",
-    "desc": "A concise roundup of current national and international news, covering politics, world events, entertainment, sports, finance, and weather for a broad audience."
-  },
-  {
-    "start": "07:00",
-    "stop": "07:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796540400000,
-    "stopTs": 1796542200000,
-    "title": "Gangester",
-    "desc": "A gritty investigative look into the rise of notorious underworld figures, detailing dangerous criminal syndicates, high-stakes police operations, and dramatic power struggles."
-  },
-  {
-    "start": "07:30",
-    "stop": "08:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796542200000,
-    "stopTs": 1796544000000,
-    "title": "Ek Se Bhadkar Ek",
-    "desc": "A news show featuring competitive debates and discussions on current affairs, with sharp analysis and lively interactions."
-  },
-  {
-    "start": "08:00",
-    "stop": "08:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796544000000,
-    "stopTs": 1796545800000,
-    "title": "Zee Special",
-    "desc": "The host presents the latest news updates and developments from across the world, pertaining to health, society, politics and finance."
-  },
-  {
-    "start": "08:30",
-    "stop": "09:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796545800000,
-    "stopTs": 1796547600000,
-    "title": "Rashtrahit",
-    "desc": "In-depth analysis of critical national security issues, defense developments, patriotic achievements, and key geopolitical strategies impacting the nation&apos;s proud sovereignty and future."
-  },
-  {
-    "start": "09:00",
-    "stop": "09:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796547600000,
-    "stopTs": 1796549400000,
-    "title": "Rashtrahit",
-    "desc": "In-depth analysis of critical national security issues, defense developments, patriotic achievements, and key geopolitical strategies impacting the nation&apos;s proud sovereignty and future."
-  },
-  {
-    "start": "09:30",
-    "stop": "10:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796549400000,
-    "stopTs": 1796551200000,
-    "title": "Haq Ki Baat",
-    "desc": "A hard-hitting public affairs show giving voice to citizens, tackling social injustices, demanding accountability, and championing fundamental human rights across every community."
-  },
-  {
-    "start": "10:00",
-    "stop": "10:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796551200000,
-    "stopTs": 1796553000000,
-    "title": "Zee Special",
-    "desc": "The host presents the latest news updates and developments from across the world, pertaining to health, society, politics and finance."
-  },
-  {
-    "start": "10:30",
-    "stop": "11:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796553000000,
-    "stopTs": 1796554800000,
-    "title": "Fast and Fact",
-    "desc": "A quick-paced news segment that breaks down major stories with clear facts, sharp analysis, and timely updates. Fast and Fact delivers essential information without the noise."
-  },
-  {
-    "start": "11:00",
-    "stop": "11:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796554800000,
-    "stopTs": 1796556600000,
-    "title": "Fast and Fact",
-    "desc": "A quick-paced news segment that breaks down major stories with clear facts, sharp analysis, and timely updates. Fast and Fact delivers essential information without the noise."
-  },
-  {
-    "start": "11:30",
-    "stop": "12:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796556600000,
-    "stopTs": 1796558400000,
-    "title": "Taal Thok Ke",
-    "desc": "The host presents an in-depth analysis of the top stories, latest happening and major events that have made the headlines."
-  },
-  {
-    "start": "12:00",
-    "stop": "12:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796558400000,
-    "stopTs": 1796560200000,
-    "title": "Taal Thok Ke",
-    "desc": "The host presents an in-depth analysis of the top stories, latest happening and major events that have made the headlines."
-  },
-  {
-    "start": "12:30",
-    "stop": "13:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796560200000,
-    "stopTs": 1796562000000,
-    "title": "Spy Man",
-    "desc": "Delve into the shadow world of global espionage, high-stakes undercover operations, intelligence gathering, and secret missions that shaped major historic international events."
-  },
-  {
-    "start": "13:00",
-    "stop": "13:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796562000000,
-    "stopTs": 1796563800000,
-    "title": "Spy Man",
-    "desc": "Delve into the shadow world of global espionage, high-stakes undercover operations, intelligence gathering, and secret missions that shaped major historic international events."
-  },
-  {
-    "start": "13:30",
-    "stop": "14:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796563800000,
-    "stopTs": 1796565600000,
-    "title": "Baat Pate Ki",
-    "desc": "The host presents the latest news stories and important developments from various fronts that impact people around the world."
-  },
-  {
-    "start": "14:00",
-    "stop": "14:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796565600000,
-    "stopTs": 1796567400000,
-    "title": "Baat Pate Ki",
-    "desc": "The host presents the latest news stories and important developments from various fronts that impact people around the world."
-  },
-  {
-    "start": "14:30",
-    "stop": "15:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796567400000,
-    "stopTs": 1796569200000,
-    "title": "Deshhit",
-    "desc": "The host provides the latest and breaking socio-economic and political news, updates and developments from various parts of India."
-  },
-  {
-    "start": "15:00",
-    "stop": "15:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796569200000,
-    "stopTs": 1796571000000,
-    "title": "Deshhit",
-    "desc": "The host provides the latest and breaking socio-economic and political news, updates and developments from various parts of India."
-  },
-  {
-    "start": "15:30",
-    "stop": "16:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796571000000,
-    "stopTs": 1796572800000,
-    "title": "Daily News & Analysis",
-    "desc": "The host presents an in-depth analysis of the top stories, latest happening and major events that have made the headlines."
-  },
-  {
-    "start": "16:00",
-    "stop": "16:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796572800000,
-    "stopTs": 1796574600000,
-    "title": "Mrityu Danav",
-    "desc": "Uncovering terrifying real-life cases, deadly criminal mindsets, and chilling thrillers that investigate the darkest, most dangerous corners of human nature and crime."
-  },
-  {
-    "start": "16:30",
-    "stop": "17:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796574600000,
-    "stopTs": 1796576400000,
-    "title": "Sach-Subhash Chandra Show",
-    "desc": "Subhash Chandra discusses national issues, politics and social concerns with experts and leaders while uncovering untold stories shaping the nation."
-  },
-  {
-    "start": "17:00",
-    "stop": "17:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796576400000,
-    "stopTs": 1796578200000,
-    "title": "Sach-Subhash Chandra Show",
-    "desc": "Subhash Chandra discusses national issues, politics and social concerns with experts and leaders while uncovering untold stories shaping the nation."
-  },
-  {
-    "start": "17:30",
-    "stop": "18:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796578200000,
-    "stopTs": 1796580000000,
-    "title": "Zee Special",
-    "desc": "The host presents the latest news updates and developments from across the world, pertaining to health, society, politics and finance."
-  },
-  {
-    "start": "18:00",
-    "stop": "18:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796580000000,
-    "stopTs": 1796581800000,
-    "title": "Zee Special",
-    "desc": "The host presents the latest news updates and developments from across the world, pertaining to health, society, politics and finance."
-  },
-  {
-    "start": "18:30",
-    "stop": "19:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796581800000,
-    "stopTs": 1796583600000,
-    "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
-  },
-  {
-    "start": "19:00",
-    "stop": "19:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796583600000,
-    "stopTs": 1796585400000,
-    "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
-  },
-  {
-    "start": "19:30",
-    "stop": "20:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796585400000,
-    "stopTs": 1796587200000,
-    "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
-  },
-  {
-    "start": "20:00",
-    "stop": "20:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796587200000,
-    "stopTs": 1796589000000,
-    "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
-  },
-  {
-    "start": "20:30",
-    "stop": "21:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796589000000,
-    "stopTs": 1796590800000,
-    "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
-  },
-  {
-    "start": "21:00",
-    "stop": "21:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796590800000,
-    "stopTs": 1796592600000,
-    "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
-  },
-  {
-    "start": "21:30",
-    "stop": "22:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796592600000,
-    "stopTs": 1796594400000,
-    "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
-  },
-  {
-    "start": "22:00",
-    "stop": "22:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796594400000,
-    "stopTs": 1796596200000,
-    "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
-  },
-  {
-    "start": "22:30",
-    "stop": "23:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796596200000,
-    "stopTs": 1796598000000,
-    "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
-  },
-  {
-    "start": "23:00",
-    "stop": "23:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796598000000,
-    "stopTs": 1796599800000,
-    "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
-  },
-  {
-    "start": "23:30",
-    "stop": "00:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796599800000,
-    "stopTs": 1796601600000,
-    "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
-  },
-  {
-    "start": "00:00",
-    "stop": "00:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796601600000,
-    "stopTs": 1796603400000,
-    "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
-  },
-  {
-    "start": "00:30",
-    "stop": "01:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796603400000,
-    "stopTs": 1796605200000,
-    "title": "Namaste Zee",
-    "desc": "Stay in the loop with our national news updates on politics, economy, and sports. Get all the info you need to stay informed and engaged in today&apos;s world!"
-  },
-  {
-    "start": "01:00",
-    "stop": "01:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796605200000,
-    "stopTs": 1796607000000,
-    "title": "Namaste Zee",
-    "desc": "Stay in the loop with our national news updates on politics, economy, and sports. Get all the info you need to stay informed and engaged in today&apos;s world!"
-  },
-  {
-    "start": "01:30",
-    "stop": "02:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796607000000,
-    "stopTs": 1796608800000,
-    "title": "Namaste Zee",
-    "desc": "Stay in the loop with our national news updates on politics, economy, and sports. Get all the info you need to stay informed and engaged in today&apos;s world!"
-  },
-  {
-    "start": "02:00",
-    "stop": "02:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796608800000,
-    "stopTs": 1796610600000,
-    "title": "Morning Zee",
-    "desc": "The host presents a compilation of the latest updates and developments pertaining to politics, sports, social and economic news."
-  },
-  {
-    "start": "02:30",
-    "stop": "03:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796610600000,
-    "stopTs": 1796612400000,
-    "title": "Morning Zee",
-    "desc": "The host presents a compilation of the latest updates and developments pertaining to politics, sports, social and economic news."
-  },
-  {
-    "start": "03:00",
-    "stop": "03:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796612400000,
-    "stopTs": 1796614200000,
-    "title": "Morning Zee",
-    "desc": "The host presents a compilation of the latest updates and developments pertaining to politics, sports, social and economic news."
-  },
-  {
-    "start": "03:30",
-    "stop": "04:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796614200000,
-    "stopTs": 1796616000000,
-    "title": "9 Ki News",
-    "desc": "The host presents the latest news updates and developments of the day pertaining to politics, the economy, society, sports and more."
-  },
-  {
-    "start": "04:00",
-    "stop": "04:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796616000000,
-    "stopTs": 1796617800000,
-    "title": "9 Ki News",
-    "desc": "The host presents the latest news updates and developments of the day pertaining to politics, the economy, society, sports and more."
-  },
-  {
-    "start": "04:30",
-    "stop": "05:00",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796617800000,
-    "stopTs": 1796619600000,
-    "title": "To The Point",
-    "desc": "The host brings together experts from diverse fields to discuss and share their views on important current issues."
-  },
-  {
-    "start": "05:00",
-    "stop": "05:30",
-    "channel": "ZeeNews.in",
-    "channelId": "ZeeNews.in",
-    "channelName": "Zee News",
-    "startTs": 1796619600000,
-    "stopTs": 1796621400000,
-    "title": "Din Ki Baat",
-    "desc": "Stay in the loop with the latest global and national news covering politics, sports, and more. Get all the info you need, right at your fingertips!"
-  },
-  {
     "start": "05:30",
     "stop": "06:00",
     "channel": "ZeeNews.in",
@@ -546,8 +7,8 @@
     "channelName": "Zee News",
     "startTs": 1796621400000,
     "stopTs": 1796623200000,
-    "title": "News@11",
-    "desc": "The host presents the top news headlines and developments surrounding various socio-economic and political issues and provides updates on current events."
+    "title": "Battel Ground",
+    "desc": "Bringing the best in television."
   },
   {
     "start": "06:00",
@@ -557,8 +18,8 @@
     "channelName": "Zee News",
     "startTs": 1796623200000,
     "stopTs": 1796625000000,
-    "title": "News 50",
-    "desc": "The host presents the top 50 news updates and developments pertaining to society, business, economics, sports and culture."
+    "title": "Battel Ground",
+    "desc": "Bringing the best in television."
   },
   {
     "start": "06:30",
@@ -568,8 +29,8 @@
     "channelName": "Zee News",
     "startTs": 1796625000000,
     "stopTs": 1796626800000,
-    "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+    "title": "12 Ka Agenda",
+    "desc": "Presents the top news stories from across the world with in-depth analysis of important updates."
   },
   {
     "start": "07:00",
@@ -580,7 +41,7 @@
     "startTs": 1796626800000,
     "stopTs": 1796628600000,
     "title": "Zee Special",
-    "desc": "The host presents the latest news updates and developments from across the world, pertaining to health, society, politics and finance."
+    "desc": "Presenting the latest updates on pressing issues from around the world."
   },
   {
     "start": "07:30",
@@ -590,8 +51,8 @@
     "channelName": "Zee News",
     "startTs": 1796628600000,
     "stopTs": 1796630400000,
-    "title": "Ek Se Bhadkar Ek",
-    "desc": "A news show featuring competitive debates and discussions on current affairs, with sharp analysis and lively interactions."
+    "title": "Ek Se Bhaskar Ek",
+    "desc": "The host collates and presents the most important news updates and developments."
   },
   {
     "start": "08:00",
@@ -601,8 +62,8 @@
     "channelName": "Zee News",
     "startTs": 1796630400000,
     "stopTs": 1796632200000,
-    "title": "Rahasya",
-    "desc": "A news bulletin offering in-depth investigations of unsolved historical and contemporary mysteries from across India."
+    "title": "Spy Man",
+    "desc": "The filmmaker sheds light on the spy Bhagat Ram Talwar, and his role in the 20th century."
   },
   {
     "start": "08:30",
@@ -612,8 +73,8 @@
     "channelName": "Zee News",
     "startTs": 1796632200000,
     "stopTs": 1796634000000,
-    "title": "2 Baje 2 Min 2 Khabar",
-    "desc": "The host presents the latest updates on national and global politics, economics, social issues, and sports, offering timely insights and comprehensive news coverage to the viewers."
+    "title": "Rashtrahit",
+    "desc": "The host presents the latest updates pertaining to the upcoming elections."
   },
   {
     "start": "09:00",
@@ -623,8 +84,8 @@
     "channelName": "Zee News",
     "startTs": 1796634000000,
     "stopTs": 1796635800000,
-    "title": "Damdar 200",
-    "desc": "A news bulletin of 200 top news headlines across social, economic, and political and updated swiftly on key developments, offering bite-sized reports on current affairs and major news stories."
+    "title": "Rashtrahit",
+    "desc": "The host presents the latest updates pertaining to the upcoming elections."
   },
   {
     "start": "09:30",
@@ -634,8 +95,8 @@
     "channelName": "Zee News",
     "startTs": 1796635800000,
     "stopTs": 1796637600000,
-    "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+    "title": "Bollywood Breaking",
+    "desc": "Presents the latest updates and developments on Bollywood and celebrities."
   },
   {
     "start": "10:00",
@@ -645,8 +106,8 @@
     "channelName": "Zee News",
     "startTs": 1796637600000,
     "stopTs": 1796639400000,
-    "title": "Viral Zee",
-    "desc": "News bulletin - various events and current affairs. The most trending, viral videos and stories from around the world, all in one place."
+    "title": "Zee Special",
+    "desc": "Presenting the latest updates on pressing issues from around the world."
   },
   {
     "start": "10:30",
@@ -656,8 +117,8 @@
     "channelName": "Zee News",
     "startTs": 1796639400000,
     "stopTs": 1796641200000,
-    "title": "Rajpath",
-    "desc": "Journey through India&apos;s political landscape, exploring historical and contemporary events that shape the nation&apos;s governance and democracy, providing valuable insights."
+    "title": "Fast N Facts",
+    "desc": "Presents comprehensive and detailed insights into the developments that are making the headlines."
   },
   {
     "start": "11:00",
@@ -667,8 +128,8 @@
     "channelName": "Zee News",
     "startTs": 1796641200000,
     "stopTs": 1796643000000,
-    "title": "Rajpath",
-    "desc": "Journey through India&apos;s political landscape, exploring historical and contemporary events that shape the nation&apos;s governance and democracy, providing valuable insights."
+    "title": "Fast N Facts",
+    "desc": "Presents comprehensive and detailed insights into the developments that are making the headlines."
   },
   {
     "start": "11:30",
@@ -679,7 +140,7 @@
     "startTs": 1796643000000,
     "stopTs": 1796644800000,
     "title": "Taal Thok Ke",
-    "desc": "The host presents an in-depth analysis of the top stories, latest happening and major events that have made the headlines."
+    "desc": "An in-depth analysis of the latest updates and current events worldwide."
   },
   {
     "start": "12:00",
@@ -690,7 +151,7 @@
     "startTs": 1796644800000,
     "stopTs": 1796646600000,
     "title": "Taal Thok Ke",
-    "desc": "The host presents an in-depth analysis of the top stories, latest happening and major events that have made the headlines."
+    "desc": "An in-depth analysis of the latest updates and current events worldwide."
   },
   {
     "start": "12:30",
@@ -701,7 +162,7 @@
     "startTs": 1796646600000,
     "stopTs": 1796648400000,
     "title": "Rajneeti",
-    "desc": "The host shares the latest election updates, offering insights into major political developments while analyzing party agendas, campaign strategies, and public sentiment."
+    "desc": "The host analyses the latest and most important political news from around the world."
   },
   {
     "start": "13:00",
@@ -712,7 +173,7 @@
     "startTs": 1796648400000,
     "stopTs": 1796650200000,
     "title": "Rajneeti",
-    "desc": "The host shares the latest election updates, offering insights into major political developments while analyzing party agendas, campaign strategies, and public sentiment."
+    "desc": "The host analyses the latest and most important political news from around the world."
   },
   {
     "start": "13:30",
@@ -723,7 +184,7 @@
     "startTs": 1796650200000,
     "stopTs": 1796652000000,
     "title": "Baat Pate Ki",
-    "desc": "The host presents the latest news stories and important developments from various fronts that impact people around the world."
+    "desc": "Presents news updates and the latest developing stories from around the world."
   },
   {
     "start": "14:00",
@@ -734,7 +195,7 @@
     "startTs": 1796652000000,
     "stopTs": 1796653800000,
     "title": "Baat Pate Ki",
-    "desc": "The host presents the latest news stories and important developments from various fronts that impact people around the world."
+    "desc": "Presents news updates and the latest developing stories from around the world."
   },
   {
     "start": "14:30",
@@ -745,7 +206,7 @@
     "startTs": 1796653800000,
     "stopTs": 1796655600000,
     "title": "Deshhit",
-    "desc": "The host provides the latest and breaking socio-economic and political news, updates and developments from various parts of India."
+    "desc": "The host presents the latest updates and key developments from around the nation."
   },
   {
     "start": "15:00",
@@ -756,7 +217,7 @@
     "startTs": 1796655600000,
     "stopTs": 1796657400000,
     "title": "Deshhit",
-    "desc": "The host provides the latest and breaking socio-economic and political news, updates and developments from various parts of India."
+    "desc": "The host presents the latest updates and key developments from around the nation."
   },
   {
     "start": "15:30",
@@ -767,7 +228,7 @@
     "startTs": 1796657400000,
     "stopTs": 1796659200000,
     "title": "Daily News & Analysis",
-    "desc": "The host presents an in-depth analysis of the top stories, latest happening and major events that have made the headlines."
+    "desc": "In-depth analysis of the latest news and current affairs around the world."
   },
   {
     "start": "16:00",
@@ -778,7 +239,7 @@
     "startTs": 1796659200000,
     "stopTs": 1796661000000,
     "title": "Daily News & Analysis",
-    "desc": "The host presents an in-depth analysis of the top stories, latest happening and major events that have made the headlines."
+    "desc": "In-depth analysis of the latest news and current affairs around the world."
   },
   {
     "start": "16:30",
@@ -789,7 +250,7 @@
     "startTs": 1796661000000,
     "stopTs": 1796662800000,
     "title": "Badi Khabar",
-    "desc": "This program highlights the top story of the day that concerns and aims to throw light on the hidden aspects behind it."
+    "desc": "The hosts present a detailed analysis of the top stories of the day."
   },
   {
     "start": "17:00",
@@ -799,8 +260,8 @@
     "channelName": "Zee News",
     "startTs": 1796662800000,
     "stopTs": 1796664600000,
-    "title": "Rahasya",
-    "desc": "A news bulletin offering in-depth investigations of unsolved historical and contemporary mysteries from across India."
+    "title": "Zee Special",
+    "desc": "Presenting the latest updates on pressing issues from around the world."
   },
   {
     "start": "17:30",
@@ -810,8 +271,8 @@
     "channelName": "Zee News",
     "startTs": 1796664600000,
     "stopTs": 1796666400000,
-    "title": "Deshhit",
-    "desc": "The host provides the latest and breaking socio-economic and political news, updates and developments from various parts of India."
+    "title": "Daily News & Analysis",
+    "desc": "In-depth analysis of the latest news and current affairs around the world."
   },
   {
     "start": "18:00",
@@ -821,8 +282,8 @@
     "channelName": "Zee News",
     "startTs": 1796666400000,
     "stopTs": 1796668200000,
-    "title": "Deshhit",
-    "desc": "The host provides the latest and breaking socio-economic and political news, updates and developments from various parts of India."
+    "title": "Zee Special",
+    "desc": "Presenting the latest updates on pressing issues from around the world."
   },
   {
     "start": "18:30",
@@ -833,7 +294,7 @@
     "startTs": 1796668200000,
     "stopTs": 1796670000000,
     "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+    "desc": "The hosts cover the latest news stories and events in India and around the world."
   },
   {
     "start": "19:00",
@@ -844,7 +305,7 @@
     "startTs": 1796670000000,
     "stopTs": 1796671800000,
     "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+    "desc": "The hosts cover the latest news stories and events in India and around the world."
   },
   {
     "start": "19:30",
@@ -855,7 +316,7 @@
     "startTs": 1796671800000,
     "stopTs": 1796673600000,
     "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+    "desc": "The hosts cover the latest news stories and events in India and around the world."
   },
   {
     "start": "20:00",
@@ -866,7 +327,7 @@
     "startTs": 1796673600000,
     "stopTs": 1796675400000,
     "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+    "desc": "The hosts cover the latest news stories and events in India and around the world."
   },
   {
     "start": "20:30",
@@ -877,7 +338,7 @@
     "startTs": 1796675400000,
     "stopTs": 1796677200000,
     "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+    "desc": "The hosts cover the latest news stories and events in India and around the world."
   },
   {
     "start": "21:00",
@@ -888,7 +349,7 @@
     "startTs": 1796677200000,
     "stopTs": 1796679000000,
     "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+    "desc": "The hosts cover the latest news stories and events in India and around the world."
   },
   {
     "start": "21:30",
@@ -899,7 +360,7 @@
     "startTs": 1796679000000,
     "stopTs": 1796680800000,
     "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+    "desc": "The hosts cover the latest news stories and events in India and around the world."
   },
   {
     "start": "22:00",
@@ -910,7 +371,7 @@
     "startTs": 1796680800000,
     "stopTs": 1796682600000,
     "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+    "desc": "The hosts cover the latest news stories and events in India and around the world."
   },
   {
     "start": "22:30",
@@ -921,7 +382,7 @@
     "startTs": 1796682600000,
     "stopTs": 1796684400000,
     "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+    "desc": "The hosts cover the latest news stories and events in India and around the world."
   },
   {
     "start": "23:00",
@@ -932,7 +393,7 @@
     "startTs": 1796684400000,
     "stopTs": 1796686200000,
     "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+    "desc": "The hosts cover the latest news stories and events in India and around the world."
   },
   {
     "start": "23:30",
@@ -943,7 +404,7 @@
     "startTs": 1796686200000,
     "stopTs": 1796688000000,
     "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+    "desc": "The hosts cover the latest news stories and events in India and around the world."
   },
   {
     "start": "00:00",
@@ -954,7 +415,7 @@
     "startTs": 1796688000000,
     "stopTs": 1796689800000,
     "title": "News Bulletin",
-    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+    "desc": "The hosts cover the latest news stories and events in India and around the world."
   },
   {
     "start": "00:30",
@@ -964,8 +425,8 @@
     "channelName": "Zee News",
     "startTs": 1796689800000,
     "stopTs": 1796691600000,
-    "title": "Namaste Zee",
-    "desc": "Stay in the loop with our national news updates on politics, economy, and sports. Get all the info you need to stay informed and engaged in today&apos;s world!"
+    "title": "Good Morning Zee",
+    "desc": "The hosts analyse the trending news stories and headlines appearing in newspapers."
   },
   {
     "start": "01:00",
@@ -975,8 +436,8 @@
     "channelName": "Zee News",
     "startTs": 1796691600000,
     "stopTs": 1796693400000,
-    "title": "Namaste Zee",
-    "desc": "Stay in the loop with our national news updates on politics, economy, and sports. Get all the info you need to stay informed and engaged in today&apos;s world!"
+    "title": "Subha Ka Shtak",
+    "desc": "The host invites experts to discuss the latest updates in the world."
   },
   {
     "start": "01:30",
@@ -986,8 +447,8 @@
     "channelName": "Zee News",
     "startTs": 1796693400000,
     "stopTs": 1796695200000,
-    "title": "Namaste Zee",
-    "desc": "Stay in the loop with our national news updates on politics, economy, and sports. Get all the info you need to stay informed and engaged in today&apos;s world!"
+    "title": "Nakshatra",
+    "desc": "An expert makes predictions based on the charts for all zodiac signs."
   },
   {
     "start": "02:00",
@@ -997,8 +458,8 @@
     "channelName": "Zee News",
     "startTs": 1796695200000,
     "stopTs": 1796697000000,
-    "title": "Morning Zee",
-    "desc": "The host presents a compilation of the latest updates and developments pertaining to politics, sports, social and economic news."
+    "title": "Subah Ka Superfast",
+    "desc": "Professional chefs prepare breakfast recipes in a simplified manner."
   },
   {
     "start": "02:30",
@@ -1009,7 +470,7 @@
     "startTs": 1796697000000,
     "stopTs": 1796698800000,
     "title": "Morning Zee",
-    "desc": "The host presents a compilation of the latest updates and developments pertaining to politics, sports, social and economic news."
+    "desc": "Presents quick updates about global sports, the weather, and international politics."
   },
   {
     "start": "03:00",
@@ -1020,7 +481,7 @@
     "startTs": 1796698800000,
     "stopTs": 1796700600000,
     "title": "Morning Zee",
-    "desc": "The host presents a compilation of the latest updates and developments pertaining to politics, sports, social and economic news."
+    "desc": "Presents quick updates about global sports, the weather, and international politics."
   },
   {
     "start": "03:30",
@@ -1031,7 +492,7 @@
     "startTs": 1796700600000,
     "stopTs": 1796702400000,
     "title": "9 Ki News",
-    "desc": "The host presents the latest news updates and developments of the day pertaining to politics, the economy, society, sports and more."
+    "desc": "Provides daily news updates on politics, the economy, society, and sports."
   },
   {
     "start": "04:00",
@@ -1042,7 +503,7 @@
     "startTs": 1796702400000,
     "stopTs": 1796704200000,
     "title": "9 Ki News",
-    "desc": "The host presents the latest news updates and developments of the day pertaining to politics, the economy, society, sports and more."
+    "desc": "Provides daily news updates on politics, the economy, society, and sports."
   },
   {
     "start": "04:30",
@@ -1053,7 +514,7 @@
     "startTs": 1796704200000,
     "stopTs": 1796706000000,
     "title": "To The Point",
-    "desc": "The host brings together experts from diverse fields to discuss and share their views on important current issues."
+    "desc": "The host analyses the latest developments and important updates."
   },
   {
     "start": "05:00",
@@ -1063,8 +524,8 @@
     "channelName": "Zee News",
     "startTs": 1796706000000,
     "stopTs": 1796707800000,
-    "title": "Din Ki Baat",
-    "desc": "Stay in the loop with the latest global and national news covering politics, sports, and more. Get all the info you need, right at your fingertips!"
+    "title": "To The Point",
+    "desc": "The host analyses the latest developments and important updates."
   },
   {
     "start": "05:30",
@@ -1074,8 +535,8 @@
     "channelName": "Zee News",
     "startTs": 1796707800000,
     "stopTs": 1796709600000,
-    "title": "News@11",
-    "desc": "The host presents the top news headlines and developments surrounding various socio-economic and political issues and provides updates on current events."
+    "title": "Battel Ground",
+    "desc": "Bringing the best in television."
   },
   {
     "start": "06:00",
@@ -1085,7 +546,535 @@
     "channelName": "Zee News",
     "startTs": 1796709600000,
     "stopTs": 1796711400000,
-    "title": "News 50",
-    "desc": "The host presents the top 50 news updates and developments pertaining to society, business, economics, sports and culture."
+    "title": "Battel Ground",
+    "desc": "Bringing the best in television."
+  },
+  {
+    "start": "06:30",
+    "stop": "07:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796711400000,
+    "stopTs": 1796713200000,
+    "title": "12 Ka Agenda",
+    "desc": "Presents the top news stories from across the world with in-depth analysis of important updates."
+  },
+  {
+    "start": "07:00",
+    "stop": "07:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796713200000,
+    "stopTs": 1796715000000,
+    "title": "Zee Special",
+    "desc": "Presenting the latest updates on pressing issues from around the world."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796715000000,
+    "stopTs": 1796716800000,
+    "title": "Ek Se Bhaskar Ek",
+    "desc": "The host collates and presents the most important news updates and developments."
+  },
+  {
+    "start": "08:00",
+    "stop": "08:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796716800000,
+    "stopTs": 1796718600000,
+    "title": "Mrityu Danav",
+    "desc": "The hosts cover the latest updates on crime cases and mysterious events in India."
+  },
+  {
+    "start": "08:30",
+    "stop": "09:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796718600000,
+    "stopTs": 1796720400000,
+    "title": "Rashtrahit",
+    "desc": "The host presents the latest updates pertaining to the upcoming elections."
+  },
+  {
+    "start": "09:00",
+    "stop": "09:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796720400000,
+    "stopTs": 1796722200000,
+    "title": "Rashtrahit",
+    "desc": "The host presents the latest updates pertaining to the upcoming elections."
+  },
+  {
+    "start": "09:30",
+    "stop": "10:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796722200000,
+    "stopTs": 1796724000000,
+    "title": "Bollywood Breaking",
+    "desc": "Presents the latest updates and developments on Bollywood and celebrities."
+  },
+  {
+    "start": "10:00",
+    "stop": "10:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796724000000,
+    "stopTs": 1796725800000,
+    "title": "Zee Special",
+    "desc": "Presenting the latest updates on pressing issues from around the world."
+  },
+  {
+    "start": "10:30",
+    "stop": "11:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796725800000,
+    "stopTs": 1796727600000,
+    "title": "Fast N Facts",
+    "desc": "Presents comprehensive and detailed insights into the developments that are making the headlines."
+  },
+  {
+    "start": "11:00",
+    "stop": "11:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796727600000,
+    "stopTs": 1796729400000,
+    "title": "Fast N Facts",
+    "desc": "Presents comprehensive and detailed insights into the developments that are making the headlines."
+  },
+  {
+    "start": "11:30",
+    "stop": "12:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796729400000,
+    "stopTs": 1796731200000,
+    "title": "Taal Thok Ke",
+    "desc": "An in-depth analysis of the latest updates and current events worldwide."
+  },
+  {
+    "start": "12:00",
+    "stop": "12:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796731200000,
+    "stopTs": 1796733000000,
+    "title": "Taal Thok Ke",
+    "desc": "An in-depth analysis of the latest updates and current events worldwide."
+  },
+  {
+    "start": "12:30",
+    "stop": "13:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796733000000,
+    "stopTs": 1796734800000,
+    "title": "Rajneeti",
+    "desc": "The host analyses the latest and most important political news from around the world."
+  },
+  {
+    "start": "13:00",
+    "stop": "13:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796734800000,
+    "stopTs": 1796736600000,
+    "title": "Rajneeti",
+    "desc": "The host analyses the latest and most important political news from around the world."
+  },
+  {
+    "start": "13:30",
+    "stop": "14:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796736600000,
+    "stopTs": 1796738400000,
+    "title": "Baat Pate Ki",
+    "desc": "Presents news updates and the latest developing stories from around the world."
+  },
+  {
+    "start": "14:00",
+    "stop": "14:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796738400000,
+    "stopTs": 1796740200000,
+    "title": "Baat Pate Ki",
+    "desc": "Presents news updates and the latest developing stories from around the world."
+  },
+  {
+    "start": "14:30",
+    "stop": "15:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796740200000,
+    "stopTs": 1796742000000,
+    "title": "Deshhit",
+    "desc": "The host presents the latest updates and key developments from around the nation."
+  },
+  {
+    "start": "15:00",
+    "stop": "15:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796742000000,
+    "stopTs": 1796743800000,
+    "title": "Deshhit",
+    "desc": "The host presents the latest updates and key developments from around the nation."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796743800000,
+    "stopTs": 1796745600000,
+    "title": "Daily News & Analysis",
+    "desc": "In-depth analysis of the latest news and current affairs around the world."
+  },
+  {
+    "start": "16:00",
+    "stop": "16:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796745600000,
+    "stopTs": 1796747400000,
+    "title": "Daily News & Analysis",
+    "desc": "In-depth analysis of the latest news and current affairs around the world."
+  },
+  {
+    "start": "16:30",
+    "stop": "17:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796747400000,
+    "stopTs": 1796749200000,
+    "title": "Badi Khabar",
+    "desc": "The hosts present a detailed analysis of the top stories of the day."
+  },
+  {
+    "start": "17:00",
+    "stop": "17:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796749200000,
+    "stopTs": 1796751000000,
+    "title": "Zee Special",
+    "desc": "Presenting the latest updates on pressing issues from around the world."
+  },
+  {
+    "start": "17:30",
+    "stop": "18:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796751000000,
+    "stopTs": 1796752800000,
+    "title": "Daily News & Analysis",
+    "desc": "In-depth analysis of the latest news and current affairs around the world."
+  },
+  {
+    "start": "18:00",
+    "stop": "18:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796752800000,
+    "stopTs": 1796754600000,
+    "title": "Zee Special",
+    "desc": "Presenting the latest updates on pressing issues from around the world."
+  },
+  {
+    "start": "18:30",
+    "stop": "19:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796754600000,
+    "stopTs": 1796756400000,
+    "title": "News Bulletin",
+    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+  },
+  {
+    "start": "19:00",
+    "stop": "19:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796756400000,
+    "stopTs": 1796758200000,
+    "title": "News Bulletin",
+    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+  },
+  {
+    "start": "19:30",
+    "stop": "20:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796758200000,
+    "stopTs": 1796760000000,
+    "title": "News Bulletin",
+    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+  },
+  {
+    "start": "20:00",
+    "stop": "20:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796760000000,
+    "stopTs": 1796761800000,
+    "title": "News Bulletin",
+    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+  },
+  {
+    "start": "20:30",
+    "stop": "21:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796761800000,
+    "stopTs": 1796763600000,
+    "title": "News Bulletin",
+    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+  },
+  {
+    "start": "21:00",
+    "stop": "21:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796763600000,
+    "stopTs": 1796765400000,
+    "title": "News Bulletin",
+    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+  },
+  {
+    "start": "21:30",
+    "stop": "22:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796765400000,
+    "stopTs": 1796767200000,
+    "title": "News Bulletin",
+    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+  },
+  {
+    "start": "22:00",
+    "stop": "22:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796767200000,
+    "stopTs": 1796769000000,
+    "title": "News Bulletin",
+    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+  },
+  {
+    "start": "22:30",
+    "stop": "23:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796769000000,
+    "stopTs": 1796770800000,
+    "title": "News Bulletin",
+    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+  },
+  {
+    "start": "23:00",
+    "stop": "23:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796770800000,
+    "stopTs": 1796772600000,
+    "title": "News Bulletin",
+    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+  },
+  {
+    "start": "23:30",
+    "stop": "00:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796772600000,
+    "stopTs": 1796774400000,
+    "title": "News Bulletin",
+    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+  },
+  {
+    "start": "00:00",
+    "stop": "00:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796774400000,
+    "stopTs": 1796776200000,
+    "title": "News Bulletin",
+    "desc": "The host talks about the latest and most important socio-economic and political news, updates and developments of the day."
+  },
+  {
+    "start": "00:30",
+    "stop": "01:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796776200000,
+    "stopTs": 1796778000000,
+    "title": "Good Morning Zee",
+    "desc": "Kickstart your morning with fresh national news, detailed weather forecasts, key political updates, and inspiring stories to keep you informed throughout the entire day."
+  },
+  {
+    "start": "01:00",
+    "stop": "01:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796778000000,
+    "stopTs": 1796779800000,
+    "title": "Subha Ka Shtak",
+    "desc": "A lightning-fast news broadcast delivering a hundred vital updates in a brisk format, perfect for busy viewers seeking maximum coverage in minimum time."
+  },
+  {
+    "start": "01:30",
+    "stop": "02:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796779800000,
+    "stopTs": 1796781600000,
+    "title": "Nakshatra",
+    "desc": "Nakshatra explores the lives, talents and journeys of notable personalities, bringing viewers engaging stories and conversations that reveal the people behind their public identities."
+  },
+  {
+    "start": "02:00",
+    "stop": "02:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796781600000,
+    "stopTs": 1796783400000,
+    "title": "Subah Ka Superfast",
+    "desc": "Rapid morning news updates presenting a hundred quick headlines to ensure you stay fully informed on breaking news before heading out for your day."
+  },
+  {
+    "start": "02:30",
+    "stop": "03:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796783400000,
+    "stopTs": 1796785200000,
+    "title": "Morning Zee",
+    "desc": "The host presents a compilation of the latest updates and developments pertaining to politics, sports, social and economic news."
+  },
+  {
+    "start": "03:00",
+    "stop": "03:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796785200000,
+    "stopTs": 1796787000000,
+    "title": "Morning Zee",
+    "desc": "The host presents a compilation of the latest updates and developments pertaining to politics, sports, social and economic news."
+  },
+  {
+    "start": "03:30",
+    "stop": "04:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796787000000,
+    "stopTs": 1796788800000,
+    "title": "9 Ki News",
+    "desc": "The host presents the latest news updates and developments of the day pertaining to politics, the economy, society, sports and more."
+  },
+  {
+    "start": "04:00",
+    "stop": "04:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796788800000,
+    "stopTs": 1796790600000,
+    "title": "9 Ki News",
+    "desc": "The host presents the latest news updates and developments of the day pertaining to politics, the economy, society, sports and more."
+  },
+  {
+    "start": "04:30",
+    "stop": "05:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796790600000,
+    "stopTs": 1796792400000,
+    "title": "To The Point",
+    "desc": "The host brings together experts from diverse fields to discuss and share their views on important current issues."
+  },
+  {
+    "start": "05:00",
+    "stop": "05:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796792400000,
+    "stopTs": 1796794200000,
+    "title": "To The Point",
+    "desc": "The host brings together experts from diverse fields to discuss and share their views on important current issues."
+  },
+  {
+    "start": "05:30",
+    "stop": "06:00",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796794200000,
+    "stopTs": 1796796000000,
+    "title": "Battleground",
+    "desc": "A concise roundup of current national and international news, covering politics, world events, entertainment, sports, finance, and weather for a broad audience."
+  },
+  {
+    "start": "06:00",
+    "stop": "06:30",
+    "channel": "ZeeNews.in",
+    "channelId": "ZeeNews.in",
+    "channelName": "Zee News",
+    "startTs": 1796796000000,
+    "stopTs": 1796797800000,
+    "title": "Battleground",
+    "desc": "A concise roundup of current national and international news, covering politics, world events, entertainment, sports, finance, and weather for a broad audience."
   }
 ]
