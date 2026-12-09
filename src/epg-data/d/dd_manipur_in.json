@@ -1,773 +1,25 @@
 [
   {
-    "start": "09:00",
-    "stop": "09:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796720400000,
-    "stopTs": 1796722200000,
-    "title": "Manipuri Matam Eshei",
-    "desc": "Talented singers and musicians perform a variety of songs to entertain the audience."
-  },
-  {
     "start": "09:30",
-    "stop": "09:45",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796722200000,
-    "stopTs": 1796723100000,
-    "title": "Afternoon Manipuri News Bulletin",
-    "desc": "The host presents the latest socioeconomic and political developments in Manipur."
-  },
-  {
-    "start": "09:45",
     "stop": "10:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796723100000,
-    "stopTs": 1796724000000,
-    "title": "Music Light Music",
-    "desc": "Several prominent music artists perform a compilation of iconic songs."
-  },
-  {
-    "start": "10:00",
-    "stop": "11:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796724000000,
-    "stopTs": 1796729400000,
-    "title": "Teleplay / Drama",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "10:30",
-    "stop": "11:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796725800000,
-    "stopTs": 1796727600000,
-    "title": "Our Artisan",
-    "desc": "Diverse talented children showcase songs, dance, skits, and more on stage, entertaining the audience."
-  },
-  {
-    "start": "11:00",
-    "stop": "11:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796727600000,
-    "stopTs": 1796729400000,
-    "title": "Legal Hints",
-    "desc": "The host interactgs with an advocate to discuss a wide variety of legal issues and present the laws and rights that protect citizens in such cases."
-  },
-  {
-    "start": "11:30",
-    "stop": "12:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796729400000,
-    "stopTs": 1796731200000,
-    "title": "Agricultural Programme",
-    "desc": "The host discusses issues pertaining to the agricultural landscape of Manipur."
-  },
-  {
-    "start": "12:00",
-    "stop": "12:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796731200000,
-    "stopTs": 1796733000000,
-    "title": "Rural Development / Panchayti Raj",
-    "desc": "The host explores local government structures across various districts."
-  },
-  {
-    "start": "12:30",
-    "stop": "13:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796733000000,
-    "stopTs": 1796734800000,
-    "title": "Programme On Eminent Personality",
-    "desc": "The host speaks with eminent personalities from various fields about their lives."
-  },
-  {
-    "start": "13:00",
-    "stop": "13:15",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796734800000,
-    "stopTs": 1796735700000,
-    "title": "Evening Manipuri News Bulletin",
-    "desc": "The host provides an overview of the latest information on key state and national issues."
-  },
-  {
-    "start": "13:15",
-    "stop": "13:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796735700000,
-    "stopTs": 1796736600000,
-    "title": "North-East English News",
-    "desc": "The host provides the latest information on various political, economic and social issues."
-  },
-  {
-    "start": "13:30",
-    "stop": "14:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796736600000,
-    "stopTs": 1796738400000,
-    "title": "Science Programme/ Commission Prog",
-    "desc": "The presenter sheds light on scientific concepts and science in Manipuri society."
-  },
-  {
-    "start": "14:00",
-    "stop": "14:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796738400000,
-    "stopTs": 1796740200000,
-    "title": "Spectrum",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "14:30",
-    "stop": "15:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796740200000,
-    "stopTs": 1796742000000,
-    "title": "Manipuri Music Album / Manipuri Matam Eshei",
-    "desc": "A compilation of popular Manipuri songs; various musicians perform popular songs."
-  },
-  {
-    "start": "15:00",
-    "stop": "15:15",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796742000000,
-    "stopTs": 1796742900000,
-    "title": "Devotional Songs",
-    "desc": "A religious leader and devotees sing songs to praise the teachings of the Almighty."
-  },
-  {
-    "start": "15:15",
-    "stop": "15:45",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796742900000,
-    "stopTs": 1796744700000,
-    "title": "Tribal Music",
-    "desc": "A comprehensive compilation of rhythmic tribal songs is played to entertain the listeners."
-  },
-  {
-    "start": "15:30",
-    "stop": "16:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796743800000,
-    "stopTs": 1796745600000,
-    "title": "Special Programme",
-    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
-  },
-  {
-    "start": "15:45",
-    "stop": "16:15",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796744700000,
-    "stopTs": 1796746500000,
-    "title": "Manipuri Cuisine",
-    "desc": "The host interacts with culinary experts as they cook hearty traditional Manipuri dishes."
-  },
-  {
-    "start": "16:00",
-    "stop": "16:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796745600000,
-    "stopTs": 1796747400000,
-    "title": "Special Programme",
-    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
-  },
-  {
-    "start": "16:15",
-    "stop": "16:45",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796746500000,
-    "stopTs": 1796748300000,
-    "title": "Sports Programme",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "16:30",
-    "stop": "17:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796747400000,
-    "stopTs": 1796749200000,
-    "title": "Special Programme",
-    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
-  },
-  {
-    "start": "16:45",
-    "stop": "17:15",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796748300000,
-    "stopTs": 1796750100000,
-    "title": "Manipur Classical Dance",
-    "desc": "Talented artists present spellbinding Manipuri dance performances."
-  },
-  {
-    "start": "17:00",
-    "stop": "17:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796749200000,
-    "stopTs": 1796751000000,
-    "title": "Special Programme",
-    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
-  },
-  {
-    "start": "17:15",
-    "stop": "17:45",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796750100000,
-    "stopTs": 1796751900000,
-    "title": "Manipuri Matam Eshei",
-    "desc": "Talented singers and musicians perform a variety of songs to entertain the audience."
-  },
-  {
-    "start": "17:30",
-    "stop": "18:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796751000000,
-    "stopTs": 1796752800000,
-    "title": "Special Programme",
-    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
-  },
-  {
-    "start": "17:45",
-    "stop": "18:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796751900000,
-    "stopTs": 1796752800000,
-    "title": "Afternoon Manipuri News Bulletin",
-    "desc": "The host presents the latest socioeconomic and political developments in Manipur."
-  },
-  {
-    "start": "18:00",
-    "stop": "18:15",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796752800000,
-    "stopTs": 1796753700000,
-    "title": "Music Light Music",
-    "desc": "Several prominent music artists perform a compilation of iconic songs."
-  },
-  {
-    "start": "18:15",
-    "stop": "18:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796753700000,
-    "stopTs": 1796754600000,
-    "title": "Teleplay / Drama",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "18:30",
-    "stop": "19:45",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796754600000,
-    "stopTs": 1796759100000,
-    "title": "Teleplay / Drama",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "19:00",
-    "stop": "19:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796756400000,
-    "stopTs": 1796758200000,
-    "title": "Special Programme",
-    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
-  },
-  {
-    "start": "19:30",
-    "stop": "20:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796758200000,
-    "stopTs": 1796760000000,
-    "title": "Special Programme",
-    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
-  },
-  {
-    "start": "19:45",
-    "stop": "20:15",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796759100000,
-    "stopTs": 1796760900000,
-    "title": "Agricultural Programme",
-    "desc": "The host discusses issues pertaining to the agricultural landscape of Manipur."
-  },
-  {
-    "start": "20:00",
-    "stop": "20:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796760000000,
-    "stopTs": 1796761800000,
-    "title": "Special Programme",
-    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
-  },
-  {
-    "start": "20:15",
-    "stop": "20:45",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796760900000,
-    "stopTs": 1796762700000,
-    "title": "Rural Development / Panchayti Raj",
-    "desc": "The host explores local government structures across various districts."
-  },
-  {
-    "start": "20:30",
-    "stop": "21:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796761800000,
-    "stopTs": 1796763600000,
-    "title": "Special Programme",
-    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
-  },
-  {
-    "start": "20:45",
-    "stop": "21:15",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796762700000,
-    "stopTs": 1796764500000,
-    "title": "Programme On Eminent Personality",
-    "desc": "The host speaks with eminent personalities from various fields about their lives."
-  },
-  {
-    "start": "21:00",
-    "stop": "21:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796763600000,
-    "stopTs": 1796765400000,
-    "title": "Special Programme",
-    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
-  },
-  {
-    "start": "21:15",
-    "stop": "21:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796764500000,
-    "stopTs": 1796765400000,
-    "title": "Evening Manipuri News Bulletin",
-    "desc": "The host provides an overview of the latest information on key state and national issues."
-  },
-  {
-    "start": "21:30",
-    "stop": "21:45",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796765400000,
-    "stopTs": 1796766300000,
-    "title": "North-East English News",
-    "desc": "The host provides the latest information on various political, economic and social issues."
-  },
-  {
-    "start": "21:45",
-    "stop": "22:15",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796766300000,
-    "stopTs": 1796768100000,
-    "title": "Science Programme/ Commission Prog",
-    "desc": "The presenter sheds light on scientific concepts and science in Manipuri society."
-  },
-  {
-    "start": "22:00",
-    "stop": "22:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796767200000,
-    "stopTs": 1796769000000,
-    "title": "Special Programme",
-    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
-  },
-  {
-    "start": "22:15",
-    "stop": "22:45",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796768100000,
-    "stopTs": 1796769900000,
-    "title": "Spectrum",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "22:30",
-    "stop": "23:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796769000000,
-    "stopTs": 1796770800000,
-    "title": "Special Programme",
-    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
-  },
-  {
-    "start": "22:45",
-    "stop": "23:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796769900000,
-    "stopTs": 1796772600000,
-    "title": "Manipuri Music Album / Manipuri Matam Eshei",
-    "desc": "A compilation of popular Manipuri songs; various musicians perform popular songs."
-  },
-  {
-    "start": "23:00",
-    "stop": "23:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796770800000,
-    "stopTs": 1796772600000,
-    "title": "Special Programme",
-    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
-  },
-  {
-    "start": "23:30",
-    "stop": "00:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796772600000,
-    "stopTs": 1796774400000,
-    "title": "Devotional Songs",
-    "desc": "A religious leader and devotees sing songs to praise the teachings of the Almighty."
-  },
-  {
-    "start": "00:00",
-    "stop": "00:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796774400000,
-    "stopTs": 1796776200000,
-    "title": "Tribal Music",
-    "desc": "A comprehensive compilation of rhythmic tribal songs is played to entertain the listeners."
-  },
-  {
-    "start": "00:30",
-    "stop": "01:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796776200000,
-    "stopTs": 1796778000000,
-    "title": "Manipuri Cuisine",
-    "desc": "The host interacts with culinary experts as they cook hearty traditional Manipuri dishes."
-  },
-  {
-    "start": "01:00",
-    "stop": "01:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796778000000,
-    "stopTs": 1796779800000,
-    "title": "Educational Programme",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "01:30",
-    "stop": "02:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796779800000,
-    "stopTs": 1796781600000,
-    "title": "Manipur Classical Dance",
-    "desc": "Talented artists present spellbinding Manipuri dance performances."
-  },
-  {
-    "start": "02:00",
-    "stop": "02:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796781600000,
-    "stopTs": 1796783400000,
-    "title": "Manipuri Modern Songs",
-    "desc": "A compilation of the greatest foot-tapping Manipuri hits is played back to back."
-  },
-  {
-    "start": "02:30",
-    "stop": "03:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796783400000,
-    "stopTs": 1796787000000,
-    "title": "Teleplay / Drama",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "03:00",
-    "stop": "03:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796785200000,
-    "stopTs": 1796787000000,
-    "title": "Special Programme",
-    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
-  },
-  {
-    "start": "03:30",
-    "stop": "03:45",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796787000000,
-    "stopTs": 1796787900000,
-    "title": "Morning Manipuri News Bulletin",
-    "desc": "The host presents a detailed report on the latest news and developments."
-  },
-  {
-    "start": "03:45",
-    "stop": "04:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796787900000,
-    "stopTs": 1796788800000,
-    "title": "Commissioned/ Sponsored Programme",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "04:00",
-    "stop": "04:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796788800000,
-    "stopTs": 1796790600000,
-    "title": "Composite Minority / Differently Able Programme",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "04:30",
-    "stop": "05:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796790600000,
-    "stopTs": 1796792400000,
-    "title": "Rural Development / Panchayti Raj",
-    "desc": "The host explores local government structures across various districts."
-  },
-  {
-    "start": "05:00",
-    "stop": "05:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796792400000,
-    "stopTs": 1796794200000,
-    "title": "Programme On Eminent Personality",
-    "desc": "The host speaks with eminent personalities from various fields about their lives."
-  },
-  {
-    "start": "05:30",
-    "stop": "06:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796794200000,
-    "stopTs": 1796796000000,
-    "title": "Science Programme/ Commission Prog",
-    "desc": "The presenter sheds light on scientific concepts and science in Manipuri society."
-  },
-  {
-    "start": "06:00",
-    "stop": "06:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796796000000,
-    "stopTs": 1796797800000,
-    "title": "Spectrum",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "06:30",
-    "stop": "06:45",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796797800000,
-    "stopTs": 1796798700000,
-    "title": "Mid-Day Manipuri News Bulletin",
-    "desc": "The host presents the latest updates on various pressing issues across Manipur."
-  },
-  {
-    "start": "06:45",
-    "stop": "07:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796798700000,
-    "stopTs": 1796799600000,
-    "title": "Devotional Songs",
-    "desc": "A religious leader and devotees sing songs to praise the teachings of the Almighty."
-  },
-  {
-    "start": "07:00",
-    "stop": "07:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796799600000,
-    "stopTs": 1796801400000,
-    "title": "Narrative Arts",
-    "desc": "The host sheds light on a series of artistic images that conveys various stories."
-  },
-  {
-    "start": "07:30",
-    "stop": "08:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796801400000,
-    "stopTs": 1796803200000,
-    "title": "Tribal Folk & Modern Dance",
-    "desc": "A comprehensive compilation of traditional tribal music and modern dance songs is played."
-  },
-  {
-    "start": "08:00",
-    "stop": "08:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796803200000,
-    "stopTs": 1796805000000,
-    "title": "From The Archives",
-    "desc": "The host invites prominent personalities to share their journeys and life stories."
-  },
-  {
-    "start": "08:30",
-    "stop": "09:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796805000000,
-    "stopTs": 1796806800000,
-    "title": "Programme On Govt. Schemes / EBSB",
-    "desc": "The host provides a report on the government&apos;s Ek Bharat Shreshtha Bharat programme."
-  },
-  {
-    "start": "09:00",
-    "stop": "09:30",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796806800000,
-    "stopTs": 1796808600000,
-    "title": "Manipuri Matam Eshei",
-    "desc": "Talented singers and musicians perform a variety of songs to entertain the audience."
-  },
-  {
-    "start": "09:30",
-    "stop": "09:45",
     "channel": "DDManipur.in",
     "channelId": "DDManipur.in",
     "channelName": "DD Manipur",
     "startTs": 1796808600000,
-    "stopTs": 1796809500000,
-    "title": "Afternoon Manipuri News Bulletin",
-    "desc": "The host presents the latest socioeconomic and political developments in Manipur."
-  },
-  {
-    "start": "09:45",
-    "stop": "10:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796809500000,
     "stopTs": 1796810400000,
-    "title": "Music Light Music",
-    "desc": "Several prominent music artists perform a compilation of iconic songs."
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
   },
   {
     "start": "10:00",
-    "stop": "11:30",
+    "stop": "10:30",
     "channel": "DDManipur.in",
     "channelId": "DDManipur.in",
     "channelName": "DD Manipur",
     "startTs": 1796810400000,
-    "stopTs": 1796815800000,
-    "title": "Play",
-    "desc": "Bringing the best in television."
+    "stopTs": 1796812200000,
+    "title": "Meitei Eshei",
+    "desc": "A comprehensive compilation of some of the most famous folk songs from the northeast of India."
   },
   {
     "start": "10:30",
@@ -799,8 +51,8 @@
     "channelName": "DD Manipur",
     "startTs": 1796815800000,
     "stopTs": 1796817600000,
-    "title": "Agricultural Programme",
-    "desc": "The host discusses issues pertaining to the agricultural landscape of Manipur."
+    "title": "Classical Dance",
+    "desc": "Indian classical dancers decked up in exotic costumes perform and entertain the audience while vividly demonstrating various styles of dance forms."
   },
   {
     "start": "12:00",
@@ -810,8 +62,8 @@
     "channelName": "DD Manipur",
     "startTs": 1796817600000,
     "stopTs": 1796819400000,
-    "title": "Financial Literacy / Consumer Affairs Programme",
-    "desc": "The host explains how financial literacy helps people; The host traces consumer issues."
+    "title": "Agriculture Narrowcasting Krishi Darshan",
+    "desc": "The host presents the latest updates related to agriculture from across the country and speaks about the new developments and technology in the field."
   },
   {
     "start": "12:30",
@@ -821,30 +73,19 @@
     "channelName": "DD Manipur",
     "startTs": 1796819400000,
     "stopTs": 1796821200000,
-    "title": "Eco-Manipur",
-    "desc": "The host sheds lights on the various environmental initiatives taken in Manipur."
+    "title": "Youth Programme",
+    "desc": "Educational program for the youth."
   },
   {
     "start": "13:00",
-    "stop": "13:15",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796821200000,
-    "stopTs": 1796822100000,
-    "title": "Evening Manipuri News Bulletin",
-    "desc": "The host provides an overview of the latest information on key state and national issues."
-  },
-  {
-    "start": "13:15",
     "stop": "13:30",
     "channel": "DDManipur.in",
     "channelId": "DDManipur.in",
     "channelName": "DD Manipur",
-    "startTs": 1796822100000,
+    "startTs": 1796821200000,
     "stopTs": 1796823000000,
-    "title": "North-East English News",
-    "desc": "The host provides the latest information on various political, economic and social issues."
+    "title": "News In Manipuri",
+    "desc": "The host sheds light on the details of the top stories and events of the day related to social, political, cultural and economic issues in Manipuri language."
   },
   {
     "start": "13:30",
@@ -854,8 +95,8 @@
     "channelName": "DD Manipur",
     "startTs": 1796823000000,
     "stopTs": 1796824800000,
-    "title": "Youth Variety",
-    "desc": "The youth of Manipur showcase their talent in various fields of entertainment."
+    "title": "Career Guidance",
+    "desc": "The host invites an expert who sheds light on employment opportunities in India and provides proper guidance to choose a career based on one&apos;s skills and interests."
   },
   {
     "start": "14:00",
@@ -865,8 +106,8 @@
     "channelName": "DD Manipur",
     "startTs": 1796824800000,
     "stopTs": 1796826600000,
-    "title": "Mamigee Khongthang",
-    "desc": "The host invites Manipuri film celebrities to talk about their artistic journey."
+    "title": "Open Class",
+    "desc": "A session where anyone can participate or observe, often in an educational or instructional context"
   },
   {
     "start": "14:30",
@@ -876,30 +117,19 @@
     "channelName": "DD Manipur",
     "startTs": 1796826600000,
     "stopTs": 1796828400000,
-    "title": "Manipuri Music Album / Manipuri Matam Eshei",
-    "desc": "A compilation of popular Manipuri songs; various musicians perform popular songs."
+    "title": "Sports Programme",
+    "desc": "A sports show covering top events, match previews, expert analysis, and highlights from across cricket, football, and more."
   },
   {
     "start": "15:00",
-    "stop": "15:15",
+    "stop": "15:30",
     "channel": "DDManipur.in",
     "channelId": "DDManipur.in",
     "channelName": "DD Manipur",
     "startTs": 1796828400000,
-    "stopTs": 1796829300000,
-    "title": "Devotional Songs",
-    "desc": "A religious leader and devotees sing songs to praise the teachings of the Almighty."
-  },
-  {
-    "start": "15:15",
-    "stop": "15:45",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796829300000,
-    "stopTs": 1796831100000,
-    "title": "Narrative Arts",
-    "desc": "The host sheds light on a series of artistic images that conveys various stories."
+    "stopTs": 1796830200000,
+    "title": "Quiz",
+    "desc": "The host virtually asks a series of general knowledge questions to contestants who compete against each other to emerge victorious."
   },
   {
     "start": "15:30",
@@ -913,17 +143,6 @@
     "desc": "A distinct program designed for a specific purpose, occasion, or audience."
   },
   {
-    "start": "15:45",
-    "stop": "16:15",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796831100000,
-    "stopTs": 1796832900000,
-    "title": "Tribal Folk & Modern Dance",
-    "desc": "A comprehensive compilation of traditional tribal music and modern dance songs is played."
-  },
-  {
     "start": "16:00",
     "stop": "16:30",
     "channel": "DDManipur.in",
@@ -933,17 +152,6 @@
     "stopTs": 1796833800000,
     "title": "Special Programme",
     "desc": "A distinct program designed for a specific purpose, occasion, or audience."
-  },
-  {
-    "start": "16:15",
-    "stop": "16:45",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796832900000,
-    "stopTs": 1796834700000,
-    "title": "From The Archives",
-    "desc": "The host invites prominent personalities to share their journeys and life stories."
   },
   {
     "start": "16:30",
@@ -957,17 +165,6 @@
     "desc": "A distinct program designed for a specific purpose, occasion, or audience."
   },
   {
-    "start": "16:45",
-    "stop": "17:15",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796834700000,
-    "stopTs": 1796836500000,
-    "title": "Programme On Govt. Schemes / EBSB",
-    "desc": "The host provides a report on the government&apos;s Ek Bharat Shreshtha Bharat programme."
-  },
-  {
     "start": "17:00",
     "stop": "17:30",
     "channel": "DDManipur.in",
@@ -977,17 +174,6 @@
     "stopTs": 1796837400000,
     "title": "Special Programme",
     "desc": "A distinct program designed for a specific purpose, occasion, or audience."
-  },
-  {
-    "start": "17:15",
-    "stop": "17:45",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796836500000,
-    "stopTs": 1796838300000,
-    "title": "Manipuri Matam Eshei",
-    "desc": "Talented singers and musicians perform a variety of songs to entertain the audience."
   },
   {
     "start": "17:30",
@@ -1001,37 +187,15 @@
     "desc": "A distinct program designed for a specific purpose, occasion, or audience."
   },
   {
-    "start": "17:45",
-    "stop": "18:00",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796838300000,
-    "stopTs": 1796839200000,
-    "title": "Afternoon Manipuri News Bulletin",
-    "desc": "The host presents the latest socioeconomic and political developments in Manipur."
-  },
-  {
     "start": "18:00",
-    "stop": "18:15",
-    "channel": "DDManipur.in",
-    "channelId": "DDManipur.in",
-    "channelName": "DD Manipur",
-    "startTs": 1796839200000,
-    "stopTs": 1796840100000,
-    "title": "Music Light Music",
-    "desc": "Several prominent music artists perform a compilation of iconic songs."
-  },
-  {
-    "start": "18:15",
     "stop": "18:30",
     "channel": "DDManipur.in",
     "channelId": "DDManipur.in",
     "channelName": "DD Manipur",
-    "startTs": 1796840100000,
+    "startTs": 1796839200000,
     "stopTs": 1796841000000,
-    "title": "Play",
-    "desc": "Bringing the best in television."
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
   },
   {
     "start": "18:30",
@@ -1384,5 +548,489 @@
     "stopTs": 1796898600000,
     "title": "Tribal Folk Dance",
     "desc": "A show comprising of spectacular folk dances."
+  },
+  {
+    "start": "10:30",
+    "stop": "11:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796898600000,
+    "stopTs": 1796900400000,
+    "title": "Folk Dance",
+    "desc": "A show comprising of spectacular folk dances."
+  },
+  {
+    "start": "11:00",
+    "stop": "11:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796900400000,
+    "stopTs": 1796902200000,
+    "title": "Bharat/TV Report/Centrally Sponsored Prog",
+    "desc": "Bharat/TV Report/Centrally Sponsored Prog."
+  },
+  {
+    "start": "11:30",
+    "stop": "12:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796902200000,
+    "stopTs": 1796904000000,
+    "title": "Consumer Awareness",
+    "desc": "The host strikes up a conversation with government officials who spread awareness on various topics and answer the queries of the viewers."
+  },
+  {
+    "start": "12:00",
+    "stop": "12:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796904000000,
+    "stopTs": 1796905800000,
+    "title": "Agriculture Narrowcasting Krishi Darshan",
+    "desc": "The host presents the latest updates related to agriculture from across the country and speaks about the new developments and technology in the field."
+  },
+  {
+    "start": "12:30",
+    "stop": "13:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796905800000,
+    "stopTs": 1796907600000,
+    "title": "Music Programme Modern Patriotic / Devotional Songs",
+    "desc": "Music Program/ Devotional Songs."
+  },
+  {
+    "start": "13:00",
+    "stop": "13:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796907600000,
+    "stopTs": 1796909400000,
+    "title": "News In Manipuri",
+    "desc": "The host sheds light on the details of the top stories and events of the day related to social, political, cultural and economic issues in Manipuri language."
+  },
+  {
+    "start": "13:30",
+    "stop": "15:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796909400000,
+    "stopTs": 1796916600000,
+    "title": "Jatra",
+    "desc": "An entertainment-based program."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796916600000,
+    "stopTs": 1796918400000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "16:00",
+    "stop": "16:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796918400000,
+    "stopTs": 1796920200000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "16:30",
+    "stop": "17:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796920200000,
+    "stopTs": 1796922000000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "17:00",
+    "stop": "17:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796922000000,
+    "stopTs": 1796923800000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "17:30",
+    "stop": "18:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796923800000,
+    "stopTs": 1796925600000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "18:00",
+    "stop": "18:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796925600000,
+    "stopTs": 1796927400000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "18:30",
+    "stop": "19:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796927400000,
+    "stopTs": 1796929200000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "19:00",
+    "stop": "19:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796929200000,
+    "stopTs": 1796931000000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "19:30",
+    "stop": "20:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796931000000,
+    "stopTs": 1796932800000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "20:00",
+    "stop": "20:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796932800000,
+    "stopTs": 1796934600000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "20:30",
+    "stop": "21:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796934600000,
+    "stopTs": 1796936400000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "21:00",
+    "stop": "21:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796936400000,
+    "stopTs": 1796938200000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "21:30",
+    "stop": "22:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796938200000,
+    "stopTs": 1796940000000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "22:00",
+    "stop": "22:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796940000000,
+    "stopTs": 1796941800000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "22:30",
+    "stop": "23:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796941800000,
+    "stopTs": 1796943600000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "23:00",
+    "stop": "23:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796943600000,
+    "stopTs": 1796945400000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "23:30",
+    "stop": "00:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796945400000,
+    "stopTs": 1796947200000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "00:00",
+    "stop": "00:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796947200000,
+    "stopTs": 1796949000000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "00:30",
+    "stop": "01:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796949000000,
+    "stopTs": 1796950800000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "01:00",
+    "stop": "01:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796950800000,
+    "stopTs": 1796952600000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "01:30",
+    "stop": "02:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796952600000,
+    "stopTs": 1796954400000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "02:00",
+    "stop": "02:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796954400000,
+    "stopTs": 1796956200000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "02:30",
+    "stop": "03:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796956200000,
+    "stopTs": 1796958000000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "03:00",
+    "stop": "03:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796958000000,
+    "stopTs": 1796959800000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "03:30",
+    "stop": "04:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796959800000,
+    "stopTs": 1796961600000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "04:00",
+    "stop": "04:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796961600000,
+    "stopTs": 1796963400000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "04:30",
+    "stop": "05:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796963400000,
+    "stopTs": 1796965200000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "05:00",
+    "stop": "05:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796965200000,
+    "stopTs": 1796967000000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "05:30",
+    "stop": "06:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796967000000,
+    "stopTs": 1796968800000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "06:00",
+    "stop": "06:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796968800000,
+    "stopTs": 1796970600000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "06:30",
+    "stop": "07:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796970600000,
+    "stopTs": 1796972400000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "07:00",
+    "stop": "07:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796972400000,
+    "stopTs": 1796974200000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796974200000,
+    "stopTs": 1796976000000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "08:00",
+    "stop": "08:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796976000000,
+    "stopTs": 1796977800000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "08:30",
+    "stop": "09:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796977800000,
+    "stopTs": 1796979600000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "09:00",
+    "stop": "09:30",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796979600000,
+    "stopTs": 1796981400000,
+    "title": "Special Programme",
+    "desc": "A distinct program designed for a specific purpose, occasion, or audience."
+  },
+  {
+    "start": "09:30",
+    "stop": "10:00",
+    "channel": "DDManipur.in",
+    "channelId": "DDManipur.in",
+    "channelName": "DD Manipur",
+    "startTs": 1796981400000,
+    "stopTs": 1796983200000,
+    "title": "Devotional / Patriotic",
+    "desc": "Devotional / Patriotic."
   }
 ]

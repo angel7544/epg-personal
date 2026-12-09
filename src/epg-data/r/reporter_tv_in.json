@@ -1,333 +1,113 @@
 [
   {
-    "start": "09:30",
-    "stop": "10:30",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796722200000,
-    "stopTs": 1796725800000,
-    "title": "News Buzz",
-    "desc": "&apos;News Buzz&apos; on Reporter Live delivers sharp, fast-paced coverage of trending stories, offering viewers a concise snapshot of the day&apos;s most talked-about headlines."
-  },
-  {
-    "start": "10:30",
-    "stop": "13:00",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796725800000,
-    "stopTs": 1796734800000,
-    "title": "Good Evening With Madhu Saji",
-    "desc": "Good Evening With Madhu Saji features engaging conversations, latest updates and insightful discussions on various topics, offering viewers an informative and entertaining evening experience."
-  },
-  {
-    "start": "13:00",
-    "stop": "13:30",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796734800000,
-    "stopTs": 1796736600000,
-    "title": "Top 30 News",
-    "desc": "The host examines key news updates and current affairs, discussing important developments, pressing issues and their impact on citizens and everyday life."
-  },
-  {
-    "start": "13:30",
-    "stop": "14:30",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796736600000,
-    "stopTs": 1796740200000,
-    "title": "Debate With Arun/Madhu/Smruthy",
-    "desc": "Debate With Arun, Madhu and Smruthy features engaging discussions on current issues, diverse viewpoints and expert opinions, offering viewers detailed analysis and perspectives on important topics."
-  },
-  {
-    "start": "14:30",
-    "stop": "15:30",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796740200000,
-    "stopTs": 1796743800000,
-    "title": "Meet The Editors",
-    "desc": "Meet the Editors brings together diverse editorial perspectives to examine current affairs, discuss pressing political issues and debate the latest developments shaping the political landscape."
-  },
-  {
-    "start": "15:30",
-    "stop": "16:30",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796743800000,
-    "stopTs": 1796747400000,
-    "title": "News Night With Arun/Madhu/Smruthy",
-    "desc": "News Night With Arun, Madhu and Smruthy brings the latest news updates, detailed discussions and expert views on important national and international events shaping the world."
-  },
-  {
-    "start": "16:30",
-    "stop": "17:30",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796747400000,
-    "stopTs": 1796751000000,
-    "title": "News Blast",
-    "desc": "News Blast delivers the latest headlines, breaking news and important updates from around the world, covering politics, entertainment, sports and current affairs with detailed analysis."
-  },
-  {
-    "start": "17:30",
-    "stop": "18:15",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796751000000,
-    "stopTs": 1796753700000,
-    "title": "Good Night Reporter",
-    "desc": "A nightly news program on Reporter Live channel, delivering the day&apos;s top stories, in-depth reports, and expert analysis to keep viewers informed before bedtime."
-  },
-  {
-    "start": "18:15",
-    "stop": "18:30",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796753700000,
-    "stopTs": 1796754600000,
-    "title": "Gulf Reporter",
-    "desc": "A news programme covering the latest developments across Gulf countries, featuring regional affairs, expatriate community updates, business news and important international events."
-  },
-  {
-    "start": "18:30",
-    "stop": "19:30",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796754600000,
-    "stopTs": 1796758200000,
-    "title": "Meet The Editors",
-    "desc": "Meet the Editors brings together diverse editorial perspectives to examine current affairs, discuss pressing political issues and debate the latest developments shaping the political landscape."
-  },
-  {
-    "start": "19:30",
-    "stop": "20:30",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796758200000,
-    "stopTs": 1796761800000,
-    "title": "News Night With Arun/Madhu/Smruthy",
-    "desc": "News Night With Arun, Madhu and Smruthy brings the latest news updates, detailed discussions and expert views on important national and international events shaping the world."
-  },
-  {
-    "start": "20:30",
-    "stop": "21:30",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796761800000,
-    "stopTs": 1796765400000,
-    "title": "Debate With Arun/Madhu/Smruthy",
-    "desc": "Debate With Arun, Madhu and Smruthy features engaging discussions on current issues, diverse viewpoints and expert opinions, offering viewers detailed analysis and perspectives on important topics."
-  },
-  {
-    "start": "21:30",
-    "stop": "23:00",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796765400000,
-    "stopTs": 1796770800000,
-    "title": "Good Evening With Madhu Saji",
-    "desc": "Good Evening With Madhu Saji features engaging conversations, latest updates and insightful discussions on various topics, offering viewers an informative and entertaining evening experience."
-  },
-  {
-    "start": "23:00",
-    "stop": "23:30",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796770800000,
-    "stopTs": 1796772600000,
-    "title": "Top 30 News",
-    "desc": "The host examines key news updates and current affairs, discussing important developments, pressing issues and their impact on citizens and everyday life."
-  },
-  {
-    "start": "23:30",
-    "stop": "00:30",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796772600000,
-    "stopTs": 1796776200000,
-    "title": "Meet The Editors",
-    "desc": "Meet the Editors brings together diverse editorial perspectives to examine current affairs, discuss pressing political issues and debate the latest developments shaping the political landscape."
-  },
-  {
-    "start": "00:30",
-    "stop": "01:30",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796776200000,
-    "stopTs": 1796779800000,
-    "title": "Good Morning Reporter",
-    "desc": "A morning news programme featuring the latest headlines, breaking updates, current affairs and important developments, keeping viewers informed about regional, national and international events."
-  },
-  {
-    "start": "01:30",
-    "stop": "05:30",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796779800000,
-    "stopTs": 1796794200000,
-    "title": "Coffee With Arun",
-    "desc": "Join Arun for exclusive interviews and engaging discussions on current affairs, exploring trending topics, sharing diverse perspectives and highlighting important issues."
-  },
-  {
-    "start": "05:30",
-    "stop": "07:30",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796794200000,
-    "stopTs": 1796801400000,
-    "title": "Breaking Hours",
-    "desc": "A live news programme delivering continuous coverage of breaking stories, major incidents and developing events, with real-time updates, ground reports and expert analysis."
-  },
-  {
-    "start": "07:30",
-    "stop": "08:00",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796801400000,
-    "stopTs": 1796803200000,
-    "title": "Round Up",
-    "desc": "The host presents an in-depth analysis of all the contemporary updates, developments and news about the social, political and economic issues from all over the country."
-  },
-  {
-    "start": "08:00",
-    "stop": "08:30",
-    "channel": "ReporterTV.in",
-    "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
-    "startTs": 1796803200000,
-    "stopTs": 1796805000000,
-    "title": "Top 30 News",
-    "desc": "The host examines key news updates and current affairs, discussing important developments, pressing issues and their impact on citizens and everyday life."
-  },
-  {
     "start": "08:30",
     "stop": "09:30",
     "channel": "ReporterTV.in",
     "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
+    "channelName": "Reporter TV",
     "startTs": 1796805000000,
     "stopTs": 1796808600000,
     "title": "News Blast",
-    "desc": "News Blast delivers the latest headlines, breaking news and important updates from around the world, covering politics, entertainment, sports and current affairs with detailed analysis."
+    "desc": "The host sheds light on the latest updates and developments regarding social issues."
   },
   {
     "start": "09:30",
     "stop": "10:30",
     "channel": "ReporterTV.in",
     "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
+    "channelName": "Reporter TV",
     "startTs": 1796808600000,
     "stopTs": 1796812200000,
     "title": "News Buzz",
-    "desc": "&apos;News Buzz&apos; on Reporter Live delivers sharp, fast-paced coverage of trending stories, offering viewers a concise snapshot of the day&apos;s most talked-about headlines."
+    "desc": "The host presents a detailed report on various issues prevalent in the society."
   },
   {
     "start": "10:30",
     "stop": "13:00",
     "channel": "ReporterTV.in",
     "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
+    "channelName": "Reporter TV",
     "startTs": 1796812200000,
     "stopTs": 1796821200000,
     "title": "Good Evening With Madhu Saji",
-    "desc": "Good Evening With Madhu Saji features engaging conversations, latest updates and insightful discussions on various topics, offering viewers an informative and entertaining evening experience."
+    "desc": "."
   },
   {
     "start": "13:00",
     "stop": "13:30",
     "channel": "ReporterTV.in",
     "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
+    "channelName": "Reporter TV",
     "startTs": 1796821200000,
     "stopTs": 1796823000000,
     "title": "Top 30 News",
-    "desc": "The host examines key news updates and current affairs, discussing important developments, pressing issues and their impact on citizens and everyday life."
+    "desc": "The host quickly covers 30 issues across the nation and gives brief updates on each."
   },
   {
     "start": "13:30",
     "stop": "14:30",
     "channel": "ReporterTV.in",
     "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
+    "channelName": "Reporter TV",
     "startTs": 1796823000000,
     "stopTs": 1796826600000,
     "title": "Debate With Arun/Madhu/Smruthy",
-    "desc": "Debate With Arun, Madhu and Smruthy features engaging discussions on current issues, diverse viewpoints and expert opinions, offering viewers detailed analysis and perspectives on important topics."
+    "desc": "The host conducts a debate on important topics with a panel of experts."
   },
   {
     "start": "14:30",
     "stop": "15:30",
     "channel": "ReporterTV.in",
     "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
+    "channelName": "Reporter TV",
     "startTs": 1796826600000,
     "stopTs": 1796830200000,
     "title": "Meet The Editors",
-    "desc": "Meet the Editors brings together diverse editorial perspectives to examine current affairs, discuss pressing political issues and debate the latest developments shaping the political landscape."
+    "desc": "The hosts engage editors in debates, analysing key political developments."
   },
   {
     "start": "15:30",
     "stop": "16:30",
     "channel": "ReporterTV.in",
     "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
+    "channelName": "Reporter TV",
     "startTs": 1796830200000,
     "stopTs": 1796833800000,
     "title": "News Night With Arun/Madhu/Smruthy",
-    "desc": "News Night With Arun, Madhu and Smruthy brings the latest news updates, detailed discussions and expert views on important national and international events shaping the world."
+    "desc": "The host sheds light on some of the latest news stories from around the country."
   },
   {
     "start": "16:30",
     "stop": "17:30",
     "channel": "ReporterTV.in",
     "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
+    "channelName": "Reporter TV",
     "startTs": 1796833800000,
     "stopTs": 1796837400000,
     "title": "News Blast",
-    "desc": "News Blast delivers the latest headlines, breaking news and important updates from around the world, covering politics, entertainment, sports and current affairs with detailed analysis."
+    "desc": "The host sheds light on the latest updates and developments regarding social issues."
   },
   {
     "start": "17:30",
     "stop": "18:15",
     "channel": "ReporterTV.in",
     "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
+    "channelName": "Reporter TV",
     "startTs": 1796837400000,
     "stopTs": 1796840100000,
     "title": "Good Night Reporter",
-    "desc": "A nightly news program on Reporter Live channel, delivering the day&apos;s top stories, in-depth reports, and expert analysis to keep viewers informed before bedtime."
+    "desc": "The host sheds light on the latest news and developments from across the region."
   },
   {
     "start": "18:15",
     "stop": "18:30",
     "channel": "ReporterTV.in",
     "channelId": "ReporterTV.in",
-    "channelName": "REPORTER TV",
+    "channelName": "Reporter TV",
     "startTs": 1796840100000,
     "stopTs": 1796841000000,
     "title": "Gulf Reporter",
-    "desc": "A news programme covering the latest developments across Gulf countries, featuring regional affairs, expatriate community updates, business news and important international events."
+    "desc": "The reporter presents the latest news updates from the Middle Eastern nations."
   },
   {
     "start": "18:30",
@@ -469,6 +249,237 @@
     "channelName": "REPORTER TV",
     "startTs": 1796895000000,
     "stopTs": 1796898600000,
+    "title": "News Buzz",
+    "desc": "&apos;News Buzz&apos; on Reporter Live delivers sharp, fast-paced coverage of trending stories, offering viewers a concise snapshot of the day&apos;s most talked-about headlines."
+  },
+  {
+    "start": "10:30",
+    "stop": "13:00",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796898600000,
+    "stopTs": 1796907600000,
+    "title": "Good Evening With Madhu Saji",
+    "desc": "Good Evening With Madhu Saji features engaging conversations, latest updates and insightful discussions on various topics, offering viewers an informative and entertaining evening experience."
+  },
+  {
+    "start": "13:00",
+    "stop": "13:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796907600000,
+    "stopTs": 1796909400000,
+    "title": "Top 30 News",
+    "desc": "The host examines key news updates and current affairs, discussing important developments, pressing issues and their impact on citizens and everyday life."
+  },
+  {
+    "start": "13:30",
+    "stop": "14:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796909400000,
+    "stopTs": 1796913000000,
+    "title": "Debate With Arun/Madhu/Smruthy",
+    "desc": "Debate With Arun, Madhu and Smruthy features engaging discussions on current issues, diverse viewpoints and expert opinions, offering viewers detailed analysis and perspectives on important topics."
+  },
+  {
+    "start": "14:30",
+    "stop": "15:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796913000000,
+    "stopTs": 1796916600000,
+    "title": "Meet The Editors",
+    "desc": "Meet the Editors brings together diverse editorial perspectives to examine current affairs, discuss pressing political issues and debate the latest developments shaping the political landscape."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796916600000,
+    "stopTs": 1796920200000,
+    "title": "News Night With Arun/Madhu/Smruthy",
+    "desc": "News Night With Arun, Madhu and Smruthy brings the latest news updates, detailed discussions and expert views on important national and international events shaping the world."
+  },
+  {
+    "start": "16:30",
+    "stop": "17:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796920200000,
+    "stopTs": 1796923800000,
+    "title": "News Blast",
+    "desc": "News Blast delivers the latest headlines, breaking news and important updates from around the world, covering politics, entertainment, sports and current affairs with detailed analysis."
+  },
+  {
+    "start": "17:30",
+    "stop": "18:15",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796923800000,
+    "stopTs": 1796926500000,
+    "title": "Good Night Reporter",
+    "desc": "A nightly news program on Reporter Live channel, delivering the day&apos;s top stories, in-depth reports, and expert analysis to keep viewers informed before bedtime."
+  },
+  {
+    "start": "18:15",
+    "stop": "18:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796926500000,
+    "stopTs": 1796927400000,
+    "title": "Gulf Reporter",
+    "desc": "A news programme covering the latest developments across Gulf countries, featuring regional affairs, expatriate community updates, business news and important international events."
+  },
+  {
+    "start": "18:30",
+    "stop": "19:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796927400000,
+    "stopTs": 1796931000000,
+    "title": "Meet The Editors",
+    "desc": "Meet the Editors brings together diverse editorial perspectives to examine current affairs, discuss pressing political issues and debate the latest developments shaping the political landscape."
+  },
+  {
+    "start": "19:30",
+    "stop": "20:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796931000000,
+    "stopTs": 1796934600000,
+    "title": "News Night With Arun/Madhu/Smruthy",
+    "desc": "News Night With Arun, Madhu and Smruthy brings the latest news updates, detailed discussions and expert views on important national and international events shaping the world."
+  },
+  {
+    "start": "20:30",
+    "stop": "21:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796934600000,
+    "stopTs": 1796938200000,
+    "title": "Debate With Arun/Madhu/Smruthy",
+    "desc": "Debate With Arun, Madhu and Smruthy features engaging discussions on current issues, diverse viewpoints and expert opinions, offering viewers detailed analysis and perspectives on important topics."
+  },
+  {
+    "start": "21:30",
+    "stop": "23:00",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796938200000,
+    "stopTs": 1796943600000,
+    "title": "Good Evening With Madhu Saji",
+    "desc": "Good Evening With Madhu Saji features engaging conversations, latest updates and insightful discussions on various topics, offering viewers an informative and entertaining evening experience."
+  },
+  {
+    "start": "23:00",
+    "stop": "23:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796943600000,
+    "stopTs": 1796945400000,
+    "title": "Top 30 News",
+    "desc": "The host examines key news updates and current affairs, discussing important developments, pressing issues and their impact on citizens and everyday life."
+  },
+  {
+    "start": "23:30",
+    "stop": "00:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796945400000,
+    "stopTs": 1796949000000,
+    "title": "Meet The Editors",
+    "desc": "Meet the Editors brings together diverse editorial perspectives to examine current affairs, discuss pressing political issues and debate the latest developments shaping the political landscape."
+  },
+  {
+    "start": "00:30",
+    "stop": "01:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796949000000,
+    "stopTs": 1796952600000,
+    "title": "Good Morning Reporter",
+    "desc": "A morning news programme featuring the latest headlines, breaking updates, current affairs and important developments, keeping viewers informed about regional, national and international events."
+  },
+  {
+    "start": "01:30",
+    "stop": "05:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796952600000,
+    "stopTs": 1796967000000,
+    "title": "Coffee With Arun",
+    "desc": "Join Arun for exclusive interviews and engaging discussions on current affairs, exploring trending topics, sharing diverse perspectives and highlighting important issues."
+  },
+  {
+    "start": "05:30",
+    "stop": "07:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796967000000,
+    "stopTs": 1796974200000,
+    "title": "Breaking Hours",
+    "desc": "A live news programme delivering continuous coverage of breaking stories, major incidents and developing events, with real-time updates, ground reports and expert analysis."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:00",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796974200000,
+    "stopTs": 1796976000000,
+    "title": "Round Up",
+    "desc": "The host presents an in-depth analysis of all the contemporary updates, developments and news about the social, political and economic issues from all over the country."
+  },
+  {
+    "start": "08:00",
+    "stop": "08:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796976000000,
+    "stopTs": 1796977800000,
+    "title": "Top 30 News",
+    "desc": "The host examines key news updates and current affairs, discussing important developments, pressing issues and their impact on citizens and everyday life."
+  },
+  {
+    "start": "08:30",
+    "stop": "09:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796977800000,
+    "stopTs": 1796981400000,
+    "title": "News Blast",
+    "desc": "News Blast delivers the latest headlines, breaking news and important updates from around the world, covering politics, entertainment, sports and current affairs with detailed analysis."
+  },
+  {
+    "start": "09:30",
+    "stop": "10:30",
+    "channel": "ReporterTV.in",
+    "channelId": "ReporterTV.in",
+    "channelName": "REPORTER TV",
+    "startTs": 1796981400000,
+    "stopTs": 1796985000000,
     "title": "News Buzz",
     "desc": "&apos;News Buzz&apos; on Reporter Live delivers sharp, fast-paced coverage of trending stories, offering viewers a concise snapshot of the day&apos;s most talked-about headlines."
   }
