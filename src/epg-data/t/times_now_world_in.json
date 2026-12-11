@@ -1,663 +1,124 @@
 [
   {
-    "start": "12:30",
-    "stop": "13:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796905800000,
-    "stopTs": 1796907600000,
-    "title": "Blueprint",
-    "desc": "Blueprint"
-  },
-  {
     "start": "13:00",
     "stop": "13:30",
     "channel": "TimesNowWorld.in",
     "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796907600000,
-    "stopTs": 1796909400000,
-    "title": "Blueprint",
-    "desc": "Blueprint"
-  },
-  {
-    "start": "13:30",
-    "stop": "14:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796909400000,
-    "stopTs": 1796911200000,
-    "title": "Nation Wants to Know",
-    "desc": "Nation Wants to Know"
-  },
-  {
-    "start": "14:00",
-    "stop": "14:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796911200000,
-    "stopTs": 1796913000000,
-    "title": "Nation Wants to Know",
-    "desc": "Nation Wants to Know"
-  },
-  {
-    "start": "14:30",
-    "stop": "15:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796913000000,
-    "stopTs": 1796914800000,
-    "title": "India Upfront",
-    "desc": "India Upfront"
-  },
-  {
-    "start": "15:00",
-    "stop": "15:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796914800000,
-    "stopTs": 1796916600000,
-    "title": "India Upfront",
-    "desc": "India Upfront"
-  },
-  {
-    "start": "15:30",
-    "stop": "16:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796916600000,
-    "stopTs": 1796918400000,
-    "title": "The Newshour @ 9",
-    "desc": "The Newshour @ 9"
-  },
-  {
-    "start": "16:00",
-    "stop": "16:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796918400000,
-    "stopTs": 1796920200000,
-    "title": "The Newshour @ 9",
-    "desc": "The Newshour @ 9"
-  },
-  {
-    "start": "16:30",
-    "stop": "17:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796920200000,
-    "stopTs": 1796922000000,
-    "title": "The Newshour 10 Agenda",
-    "desc": "The Newshour 10 Agenda"
-  },
-  {
-    "start": "17:00",
-    "stop": "17:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796922000000,
-    "stopTs": 1796923800000,
-    "title": "The Newshour 10 Agenda",
-    "desc": "The Newshour 10 Agenda"
-  },
-  {
-    "start": "17:30",
-    "stop": "18:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796923800000,
-    "stopTs": 1796925600000,
-    "title": "India Upfront",
-    "desc": "India Upfront"
-  },
-  {
-    "start": "18:00",
-    "stop": "18:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796925600000,
-    "stopTs": 1796927400000,
-    "title": "India Upfront",
-    "desc": "India Upfront"
-  },
-  {
-    "start": "18:30",
-    "stop": "19:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796927400000,
-    "stopTs": 1796929200000,
-    "title": "The Newshour First",
-    "desc": "The Newshour First"
-  },
-  {
-    "start": "19:00",
-    "stop": "19:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796929200000,
-    "stopTs": 1796931000000,
-    "title": "The Newshour First",
-    "desc": "The Newshour First"
-  },
-  {
-    "start": "19:30",
-    "stop": "20:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796931000000,
-    "stopTs": 1796932800000,
-    "title": "The Newshour First",
-    "desc": "The Newshour First"
-  },
-  {
-    "start": "20:00",
-    "stop": "20:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796932800000,
-    "stopTs": 1796934600000,
-    "title": "The Newshour First",
-    "desc": "The Newshour First"
-  },
-  {
-    "start": "20:30",
-    "stop": "21:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796934600000,
-    "stopTs": 1796936400000,
-    "title": "India Upfront",
-    "desc": "India Upfront"
-  },
-  {
-    "start": "21:00",
-    "stop": "21:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796936400000,
-    "stopTs": 1796938200000,
-    "title": "India Upfront",
-    "desc": "India Upfront"
-  },
-  {
-    "start": "21:30",
-    "stop": "22:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796938200000,
-    "stopTs": 1796940000000,
-    "title": "The Newshour First",
-    "desc": "The Newshour First"
-  },
-  {
-    "start": "22:00",
-    "stop": "22:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796940000000,
-    "stopTs": 1796941800000,
-    "title": "The Newshour First",
-    "desc": "The Newshour First"
-  },
-  {
-    "start": "22:30",
-    "stop": "23:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796941800000,
-    "stopTs": 1796943600000,
-    "title": "The Newshour First",
-    "desc": "The Newshour First"
-  },
-  {
-    "start": "23:00",
-    "stop": "23:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796943600000,
-    "stopTs": 1796945400000,
-    "title": "The Newshour First",
-    "desc": "The Newshour First"
-  },
-  {
-    "start": "23:30",
-    "stop": "00:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796945400000,
-    "stopTs": 1796947200000,
-    "title": "India Upfront",
-    "desc": "India Upfront"
-  },
-  {
-    "start": "00:00",
-    "stop": "00:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796947200000,
-    "stopTs": 1796949000000,
-    "title": "India Upfront",
-    "desc": "India Upfront"
-  },
-  {
-    "start": "00:30",
-    "stop": "01:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796949000000,
-    "stopTs": 1796950800000,
-    "title": "India Upfront",
-    "desc": "India Upfront"
-  },
-  {
-    "start": "01:00",
-    "stop": "01:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796950800000,
-    "stopTs": 1796952600000,
-    "title": "India Upfront",
-    "desc": "India Upfront"
-  },
-  {
-    "start": "01:30",
-    "stop": "02:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796952600000,
-    "stopTs": 1796954400000,
-    "title": "First Break",
-    "desc": "First Break"
-  },
-  {
-    "start": "02:00",
-    "stop": "02:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796954400000,
-    "stopTs": 1796956200000,
-    "title": "First Break",
-    "desc": "First Break"
-  },
-  {
-    "start": "02:30",
-    "stop": "03:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796956200000,
-    "stopTs": 1796958000000,
-    "title": "The Morning Newshour",
-    "desc": "The Morning Newshour"
-  },
-  {
-    "start": "03:00",
-    "stop": "03:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796958000000,
-    "stopTs": 1796959800000,
-    "title": "The Morning Newshour",
-    "desc": "The Morning Newshour"
-  },
-  {
-    "start": "03:30",
-    "stop": "04:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796959800000,
-    "stopTs": 1796961600000,
-    "title": "The Morning Newshour",
-    "desc": "The Morning Newshour"
-  },
-  {
-    "start": "04:00",
-    "stop": "04:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796961600000,
-    "stopTs": 1796963400000,
-    "title": "The Morning Newshour",
-    "desc": "The Morning Newshour"
-  },
-  {
-    "start": "04:30",
-    "stop": "05:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796963400000,
-    "stopTs": 1796965200000,
-    "title": "Times Now Live",
-    "desc": "Times Now Live"
-  },
-  {
-    "start": "05:00",
-    "stop": "05:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796965200000,
-    "stopTs": 1796967000000,
-    "title": "Times Now Live",
-    "desc": "Times Now Live"
-  },
-  {
-    "start": "05:30",
-    "stop": "06:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796967000000,
-    "stopTs": 1796968800000,
-    "title": "Times Now Live",
-    "desc": "Times Now Live"
-  },
-  {
-    "start": "06:00",
-    "stop": "06:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796968800000,
-    "stopTs": 1796970600000,
-    "title": "News Flash",
-    "desc": "News Flash"
-  },
-  {
-    "start": "06:30",
-    "stop": "07:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796970600000,
-    "stopTs": 1796972400000,
-    "title": "Times Now Live",
-    "desc": "Times Now Live"
-  },
-  {
-    "start": "07:00",
-    "stop": "07:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796972400000,
-    "stopTs": 1796974200000,
-    "title": "Times LIVE 30",
-    "desc": "Times LIVE 30"
-  },
-  {
-    "start": "07:30",
-    "stop": "08:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796974200000,
-    "stopTs": 1796976000000,
-    "title": "Newsroom 365",
-    "desc": "Newsroom 365"
-  },
-  {
-    "start": "08:00",
-    "stop": "08:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796976000000,
-    "stopTs": 1796977800000,
-    "title": "Times LIVE 30",
-    "desc": "Times LIVE 30"
-  },
-  {
-    "start": "08:30",
-    "stop": "09:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796977800000,
-    "stopTs": 1796979600000,
-    "title": "Breaking Ground",
-    "desc": "Breaking Ground"
-  },
-  {
-    "start": "09:00",
-    "stop": "09:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796979600000,
-    "stopTs": 1796981400000,
-    "title": "Breaking Ground",
-    "desc": "Breaking Ground"
-  },
-  {
-    "start": "09:30",
-    "stop": "10:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796981400000,
-    "stopTs": 1796983200000,
-    "title": "Times Now LiveWire",
-    "desc": "Times Now LiveWire"
-  },
-  {
-    "start": "10:00",
-    "stop": "10:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796983200000,
-    "stopTs": 1796985000000,
-    "title": "Times Now LiveWire",
-    "desc": "Times Now LiveWire"
-  },
-  {
-    "start": "10:30",
-    "stop": "11:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796985000000,
-    "stopTs": 1796986800000,
-    "title": "Times Now LiveWire",
-    "desc": "Times Now LiveWire"
-  },
-  {
-    "start": "11:00",
-    "stop": "11:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796986800000,
-    "stopTs": 1796988600000,
-    "title": "Times Now LiveWire",
-    "desc": "Times Now LiveWire"
-  },
-  {
-    "start": "11:30",
-    "stop": "12:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796988600000,
-    "stopTs": 1796990400000,
-    "title": "Breaking Ground",
-    "desc": "Breaking Ground"
-  },
-  {
-    "start": "12:00",
-    "stop": "12:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796990400000,
-    "stopTs": 1796992200000,
-    "title": "Breaking Ground",
-    "desc": "Breaking Ground"
-  },
-  {
-    "start": "12:30",
-    "stop": "13:00",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
-    "startTs": 1796992200000,
-    "stopTs": 1796994000000,
-    "title": "Blueprint",
-    "desc": "Blueprint"
-  },
-  {
-    "start": "13:00",
-    "stop": "13:30",
-    "channel": "TimesNowWorld.in",
-    "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
+    "channelName": "Times Now World HD",
     "startTs": 1796994000000,
     "stopTs": 1796995800000,
     "title": "Blueprint",
-    "desc": "Blueprint"
+    "desc": "The host provides an in-depth insight into the latest news, current affairs and developments on some of the most pressing issues of national and international importance."
   },
   {
     "start": "13:30",
-    "stop": "14:00",
+    "stop": "14:30",
     "channel": "TimesNowWorld.in",
     "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
+    "channelName": "Times Now World HD",
     "startTs": 1796995800000,
-    "stopTs": 1796997600000,
-    "title": "Nation Wants to Know",
-    "desc": "Nation Wants to Know"
+    "stopTs": 1796999400000,
+    "title": "Nation Wants To Know",
+    "desc": "The host examines major national and international issues with expert guests, providing insightful discussions, diverse perspectives, and analysis of current affairs shaping the world."
   },
   {
     "start": "14:00",
     "stop": "14:30",
     "channel": "TimesNowWorld.in",
     "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
+    "channelName": "Times Now World HD",
     "startTs": 1796997600000,
     "stopTs": 1796999400000,
     "title": "Nation Wants to Know",
-    "desc": "Nation Wants to Know"
+    "desc": "The host delves into pressing national issues, offering in-depth analyses, investigative reports and interviews to uncover the truth behind significant events and controversies."
   },
   {
     "start": "14:30",
-    "stop": "15:00",
+    "stop": "15:30",
     "channel": "TimesNowWorld.in",
     "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
+    "channelName": "Times Now World HD",
     "startTs": 1796999400000,
-    "stopTs": 1797001200000,
+    "stopTs": 1797003000000,
     "title": "India Upfront",
-    "desc": "India Upfront"
+    "desc": "A current affairs program offering in-depth analysis, exclusive interviews and expert perspectives on the biggest national and international stories shaping the day."
   },
   {
     "start": "15:00",
     "stop": "15:30",
     "channel": "TimesNowWorld.in",
     "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
+    "channelName": "Times Now World HD",
     "startTs": 1797001200000,
     "stopTs": 1797003000000,
     "title": "India Upfront",
-    "desc": "India Upfront"
+    "desc": "The host provides in-depth insights and factual analysis on the latest news, updates and developments on a range of issues relating to India."
   },
   {
     "start": "15:30",
-    "stop": "16:00",
+    "stop": "16:30",
     "channel": "TimesNowWorld.in",
     "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
+    "channelName": "Times Now World HD",
     "startTs": 1797003000000,
-    "stopTs": 1797004800000,
+    "stopTs": 1797006600000,
     "title": "The Newshour @ 9",
-    "desc": "The Newshour @ 9"
+    "desc": "A prime-time news debate programme covering major national and international developments, political issues and current affairs through expert discussions and in-depth analysis."
   },
   {
     "start": "16:00",
     "stop": "16:30",
     "channel": "TimesNowWorld.in",
     "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
+    "channelName": "Times Now World HD",
     "startTs": 1797004800000,
     "stopTs": 1797006600000,
-    "title": "The Newshour @ 9",
-    "desc": "The Newshour @ 9"
+    "title": "The Newshour 9",
+    "desc": "The host invites prominent personalities from various fields and holds a debate with them on several social and political issues."
   },
   {
     "start": "16:30",
-    "stop": "17:00",
+    "stop": "17:30",
     "channel": "TimesNowWorld.in",
     "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
+    "channelName": "Times Now World HD",
     "startTs": 1797006600000,
-    "stopTs": 1797008400000,
-    "title": "The Newshour 10 Agenda",
-    "desc": "The Newshour 10 Agenda"
+    "stopTs": 1797010200000,
+    "title": "Iec: Ricky Kej",
+    "desc": "India Economic Conclave 2023: Grammy Winner Ricky Kej captivates audience with soulful rendition of &apos;Mast Kalandar&apos;."
   },
   {
     "start": "17:00",
     "stop": "17:30",
     "channel": "TimesNowWorld.in",
     "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
+    "channelName": "Times Now World HD",
     "startTs": 1797008400000,
     "stopTs": 1797010200000,
     "title": "The Newshour 10 Agenda",
-    "desc": "The Newshour 10 Agenda"
+    "desc": "The host provides an in-depth analysis of the latest updates and developments on various national and international issues."
   },
   {
     "start": "17:30",
-    "stop": "18:00",
+    "stop": "18:30",
     "channel": "TimesNowWorld.in",
     "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
+    "channelName": "Times Now World HD",
     "startTs": 1797010200000,
-    "stopTs": 1797012000000,
-    "title": "India Upfront",
-    "desc": "India Upfront"
+    "stopTs": 1797013800000,
+    "title": "Speak Easy: Tom Holland, Amanda",
+    "desc": "An exclusive interview with Tom Holland and Amanda, discussing their careers, experiences and latest projects in the entertainment industry."
   },
   {
     "start": "18:00",
     "stop": "18:30",
     "channel": "TimesNowWorld.in",
     "channelId": "TimesNowWorld.in",
-    "channelName": "Times Now World",
+    "channelName": "Times Now World HD",
     "startTs": 1797012000000,
     "stopTs": 1797013800000,
     "title": "India Upfront",
-    "desc": "India Upfront"
+    "desc": "The host provides in-depth insights and factual analysis on the latest news, updates and developments on a range of issues relating to India."
   },
   {
     "start": "18:30",
@@ -671,6 +132,17 @@
     "desc": "A current affairs program offering in-depth analysis, exclusive interviews and expert perspectives on the biggest national and international stories shaping the day."
   },
   {
+    "start": "19:00",
+    "stop": "19:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797015600000,
+    "stopTs": 1797017400000,
+    "title": "The Newshour First",
+    "desc": "The hosts invite a panel of experts to engage in a debate and discuss various issues pertaining to the political, social and economic issues of the nation."
+  },
+  {
     "start": "19:30",
     "stop": "21:30",
     "channel": "TimesNowWorld.in",
@@ -680,6 +152,39 @@
     "stopTs": 1797024600000,
     "title": "The Newshour First",
     "desc": "A prime-time news discussion programme examining the day&apos;s major headlines, political developments and current affairs through expert opinions, debates and in-depth analysis."
+  },
+  {
+    "start": "20:00",
+    "stop": "20:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797019200000,
+    "stopTs": 1797021000000,
+    "title": "The Newshour First",
+    "desc": "The hosts invite a panel of experts to engage in a debate and discuss various issues pertaining to the political, social and economic issues of the nation."
+  },
+  {
+    "start": "20:30",
+    "stop": "21:00",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797021000000,
+    "stopTs": 1797022800000,
+    "title": "India Upfront",
+    "desc": "The host provides in-depth insights and factual analysis on the latest news, updates and developments on a range of issues relating to India."
+  },
+  {
+    "start": "21:00",
+    "stop": "21:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797022800000,
+    "stopTs": 1797024600000,
+    "title": "India Upfront",
+    "desc": "The host provides in-depth insights and factual analysis on the latest news, updates and developments on a range of issues relating to India."
   },
   {
     "start": "21:30",
@@ -693,6 +198,17 @@
     "desc": "A current affairs program offering in-depth analysis, exclusive interviews and expert perspectives on the biggest national and international stories shaping the day."
   },
   {
+    "start": "22:00",
+    "stop": "22:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797026400000,
+    "stopTs": 1797028200000,
+    "title": "The Newshour First",
+    "desc": "The hosts invite a panel of experts to engage in a debate and discuss various issues pertaining to the political, social and economic issues of the nation."
+  },
+  {
     "start": "22:30",
     "stop": "23:30",
     "channel": "TimesNowWorld.in",
@@ -702,6 +218,17 @@
     "stopTs": 1797031800000,
     "title": "News Hour First",
     "desc": "Stay ahead with breaking news, top headlines and live updates on key national and international events, bringing viewers the latest developments as they unfold."
+  },
+  {
+    "start": "23:00",
+    "stop": "23:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797030000000,
+    "stopTs": 1797031800000,
+    "title": "The Newshour First",
+    "desc": "The hosts invite a panel of experts to engage in a debate and discuss various issues pertaining to the political, social and economic issues of the nation."
   },
   {
     "start": "23:30",
@@ -715,6 +242,17 @@
     "desc": "A prime-time news discussion programme examining the day&apos;s major headlines, political developments and current affairs through expert opinions, debates and in-depth analysis."
   },
   {
+    "start": "00:00",
+    "stop": "00:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797033600000,
+    "stopTs": 1797035400000,
+    "title": "The Newshour First",
+    "desc": "The hosts invite a panel of experts to engage in a debate and discuss various issues pertaining to the political, social and economic issues of the nation."
+  },
+  {
     "start": "00:30",
     "stop": "01:30",
     "channel": "TimesNowWorld.in",
@@ -724,6 +262,17 @@
     "stopTs": 1797039000000,
     "title": "Iec: Amitabh Kant + Army Chief",
     "desc": "Indian Economic Conclave: Tune in as Amitabh Kant shares his insights and perspectives on national development."
+  },
+  {
+    "start": "01:00",
+    "stop": "01:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797037200000,
+    "stopTs": 1797039000000,
+    "title": "News Hour Debate",
+    "desc": "A prime-time show blends ground reports with sharp studio analysis, offering deep insights shaped by the anchor&apos;s experience as a seasoned field reporter."
   },
   {
     "start": "01:30",
@@ -737,6 +286,17 @@
     "desc": "Stay informed as our anchor brings the latest national and international news, delivering breaking developments, key events, and in-depth updates from around the world."
   },
   {
+    "start": "02:00",
+    "stop": "02:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797040800000,
+    "stopTs": 1797042600000,
+    "title": "First Break",
+    "desc": "The host presents the latest updates on the important national and international political and economic news stories from around the world."
+  },
+  {
     "start": "02:30",
     "stop": "03:30",
     "channel": "TimesNowWorld.in",
@@ -746,6 +306,17 @@
     "stopTs": 1797046200000,
     "title": "The Morning Newshour",
     "desc": "Start your day with breaking news, top headlines and comprehensive coverage of important events, keeping viewers informed on developments from India and around the world."
+  },
+  {
+    "start": "03:00",
+    "stop": "03:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797044400000,
+    "stopTs": 1797046200000,
+    "title": "Latitude",
+    "desc": "The host interviews prominent Asian leaders and entrepreneurs, exploring the continent&apos;s ascent through the eyes of its influential architects."
   },
   {
     "start": "03:30",
@@ -759,6 +330,17 @@
     "desc": "Start your day with breaking news, top headlines and comprehensive coverage of important events, keeping viewers informed on developments from India and around the world."
   },
   {
+    "start": "04:00",
+    "stop": "04:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797048000000,
+    "stopTs": 1797049800000,
+    "title": "Times Now Live",
+    "desc": "The host presents a comprehensive and detailed coverage of the latest news and developments, domestically and internationally."
+  },
+  {
     "start": "04:30",
     "stop": "06:00",
     "channel": "TimesNowWorld.in",
@@ -768,6 +350,28 @@
     "stopTs": 1797055200000,
     "title": "Iec: Piyush Goyal + Jyotiraditya Sc",
     "desc": "Indian Economic Conclave features key insights from leaders including Piyush Goyal and Jyotiraditya Scindia as they discuss India&apos;s economic growth and future."
+  },
+  {
+    "start": "05:00",
+    "stop": "05:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797051600000,
+    "stopTs": 1797053400000,
+    "title": "The Autocar Show",
+    "desc": "Experts feature reviews of expensive cars and motorbikes, providing detailed insights through reports, photos and videos."
+  },
+  {
+    "start": "05:30",
+    "stop": "06:00",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797053400000,
+    "stopTs": 1797055200000,
+    "title": "Times Now Live",
+    "desc": "The host presents a comprehensive and detailed coverage of the latest news and developments, domestically and internationally."
   },
   {
     "start": "06:00",
@@ -836,6 +440,17 @@
     "desc": "Indian Economic Conclave: Stay tuned for General VK Singh&apos;s insights on India&apos;s emergence as a geopolitical force."
   },
   {
+    "start": "09:00",
+    "stop": "09:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797066000000,
+    "stopTs": 1797067800000,
+    "title": "The Autocar Show",
+    "desc": "Experts feature reviews of expensive cars and motorbikes, providing detailed insights through reports, photos and videos."
+  },
+  {
     "start": "09:30",
     "stop": "10:00",
     "channel": "TimesNowWorld.in",
@@ -867,6 +482,17 @@
     "stopTs": 1797075000000,
     "title": "Iec: Mike Pompeo",
     "desc": "An exclusive interview featuring Mike Pompeo, discussing global politics, international relations, foreign policy and key geopolitical developments through expert insights and perspectives."
+  },
+  {
+    "start": "11:00",
+    "stop": "11:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797073200000,
+    "stopTs": 1797075000000,
+    "title": "Eye on Expo 2020 Dubai",
+    "desc": "The host presents a detailed report on Expo 2020, hosted by the UAE in Dubai in 2021, by discussing the countries and themes."
   },
   {
     "start": "11:30",
@@ -911,5 +537,467 @@
     "stopTs": 1797082200000,
     "title": "Iec: India Inc&apos;S Naari Shakti",
     "desc": "Indian Economic Conclave brings together industry leaders to discuss women&apos;s empowerment, workplace inclusion and the role of Naari Shakti in nation-building."
+  },
+  {
+    "start": "13:30",
+    "stop": "14:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797082200000,
+    "stopTs": 1797085800000,
+    "title": "Nation Wants To Know",
+    "desc": "The host examines major national and international issues with expert guests, providing insightful discussions, diverse perspectives, and analysis of current affairs shaping the world."
+  },
+  {
+    "start": "14:00",
+    "stop": "14:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797084000000,
+    "stopTs": 1797085800000,
+    "title": "Safer Homes",
+    "desc": "Bringing the best in television."
+  },
+  {
+    "start": "14:30",
+    "stop": "15:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797085800000,
+    "stopTs": 1797089400000,
+    "title": "India Upfront",
+    "desc": "A current affairs program offering in-depth analysis, exclusive interviews and expert perspectives on the biggest national and international stories shaping the day."
+  },
+  {
+    "start": "15:00",
+    "stop": "15:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797087600000,
+    "stopTs": 1797089400000,
+    "title": "Converse India",
+    "desc": "The host engages in discussion with prominent figures from diverse fields to learn their views on various topics."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797089400000,
+    "stopTs": 1797093000000,
+    "title": "The Newshour @ 9",
+    "desc": "A prime-time news debate programme covering major national and international developments, political issues and current affairs through expert discussions and in-depth analysis."
+  },
+  {
+    "start": "16:00",
+    "stop": "16:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797091200000,
+    "stopTs": 1797093000000,
+    "title": "Newshour Weekend Edition",
+    "desc": "The host sheds light on the political and socio-economic top stories and happenings from the country and around the world."
+  },
+  {
+    "start": "16:30",
+    "stop": "17:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797093000000,
+    "stopTs": 1797096600000,
+    "title": "Iec: Ricky Kej",
+    "desc": "India Economic Conclave 2023: Grammy Winner Ricky Kej captivates audience with soulful rendition of &apos;Mast Kalandar&apos;."
+  },
+  {
+    "start": "17:00",
+    "stop": "17:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797094800000,
+    "stopTs": 1797096600000,
+    "title": "Frankly Speaking",
+    "desc": "The host engages influential figures in candid discussions, delving into pressing issues and personal insights to provide viewers with an in-depth understanding of current affairs."
+  },
+  {
+    "start": "17:30",
+    "stop": "18:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797096600000,
+    "stopTs": 1797100200000,
+    "title": "Speak Easy: Tom Holland, Amanda",
+    "desc": "An exclusive interview with Tom Holland and Amanda, discussing their careers, experiences and latest projects in the entertainment industry."
+  },
+  {
+    "start": "18:00",
+    "stop": "18:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797098400000,
+    "stopTs": 1797100200000,
+    "title": "News",
+    "desc": "The hosts shed light on the latest and most important news, developments and current affairs taking place all around the world."
+  },
+  {
+    "start": "18:30",
+    "stop": "19:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797100200000,
+    "stopTs": 1797103800000,
+    "title": "The National Debate",
+    "desc": "India&apos;s performance at Paris 2024 sparks debate: highlights and areas for improvement are discussed in a national conversation about the country&apos;s sports achievements."
+  },
+  {
+    "start": "19:30",
+    "stop": "20:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797103800000,
+    "stopTs": 1797107400000,
+    "title": "Frankly Speaking With Navika Kumar",
+    "desc": "Ex-MP CM Kamal Nath opened up to Navika Kumar and revealed Congress&apos; strategy in a candid interview on Frankly Speaking."
+  },
+  {
+    "start": "20:30",
+    "stop": "21:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797107400000,
+    "stopTs": 1797111000000,
+    "title": "News Now Overnight",
+    "desc": "An overnight news bulletin covering the latest breaking headlines, major developments, current affairs and important national and international updates from across the world."
+  },
+  {
+    "start": "21:30",
+    "stop": "22:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797111000000,
+    "stopTs": 1797114600000,
+    "title": "The National Debate",
+    "desc": "India&apos;s performance at Paris 2024 sparks debate: highlights and areas for improvement are discussed in a national conversation about the country&apos;s sports achievements."
+  },
+  {
+    "start": "22:30",
+    "stop": "23:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797114600000,
+    "stopTs": 1797118200000,
+    "title": "Frankly Speaking With Navika Kumar",
+    "desc": "Ex-MP CM Kamal Nath opened up to Navika Kumar and revealed Congress&apos; strategy in a candid interview on Frankly Speaking."
+  },
+  {
+    "start": "23:30",
+    "stop": "00:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797118200000,
+    "stopTs": 1797121800000,
+    "title": "News Now Overnight",
+    "desc": "An overnight news bulletin covering the latest breaking headlines, major developments, current affairs and important national and international updates from across the world."
+  },
+  {
+    "start": "00:30",
+    "stop": "01:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797121800000,
+    "stopTs": 1797125400000,
+    "title": "First Break",
+    "desc": "Stay informed as our anchor brings the latest national and international news, delivering breaking developments, key events, and in-depth updates from around the world."
+  },
+  {
+    "start": "01:30",
+    "stop": "02:00",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797125400000,
+    "stopTs": 1797127200000,
+    "title": "First Break",
+    "desc": "Stay informed as our anchor brings the latest national and international news, delivering breaking developments, key events, and in-depth updates from around the world."
+  },
+  {
+    "start": "02:00",
+    "stop": "02:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797127200000,
+    "stopTs": 1797129000000,
+    "title": "First Break",
+    "desc": "Stay informed as our anchor brings the latest national and international news, delivering breaking developments, key events, and in-depth updates from around the world."
+  },
+  {
+    "start": "02:30",
+    "stop": "03:00",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797129000000,
+    "stopTs": 1797130800000,
+    "title": "The Morning Show",
+    "desc": "A morning news programme featuring the latest headlines, breaking updates, current affairs, business news and important national and international developments to start the day informed."
+  },
+  {
+    "start": "03:00",
+    "stop": "03:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797130800000,
+    "stopTs": 1797132600000,
+    "title": "The Morning Show",
+    "desc": "A morning news programme featuring the latest headlines, breaking updates, current affairs, business news and important national and international developments to start the day informed."
+  },
+  {
+    "start": "03:30",
+    "stop": "04:00",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797132600000,
+    "stopTs": 1797134400000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "04:00",
+    "stop": "04:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797134400000,
+    "stopTs": 1797136200000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "04:30",
+    "stop": "05:00",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797136200000,
+    "stopTs": 1797138000000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "05:00",
+    "stop": "05:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797138000000,
+    "stopTs": 1797139800000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "05:30",
+    "stop": "06:00",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797139800000,
+    "stopTs": 1797141600000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "06:00",
+    "stop": "06:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797141600000,
+    "stopTs": 1797143400000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "06:30",
+    "stop": "07:00",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797143400000,
+    "stopTs": 1797145200000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "07:00",
+    "stop": "07:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797145200000,
+    "stopTs": 1797147000000,
+    "title": "The Autocar Show",
+    "desc": "A definitive automobile program, offering detailed car reviews, expert opinions, and industry updates. It provides viewers with insights to make informed choices about their next vehicle."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:00",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797147000000,
+    "stopTs": 1797148800000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "08:00",
+    "stop": "08:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797148800000,
+    "stopTs": 1797150600000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "08:30",
+    "stop": "09:00",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797150600000,
+    "stopTs": 1797152400000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "09:00",
+    "stop": "09:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797152400000,
+    "stopTs": 1797154200000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "09:30",
+    "stop": "10:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797154200000,
+    "stopTs": 1797157800000,
+    "title": "The National Debate",
+    "desc": "India&apos;s performance at Paris 2024 sparks debate: highlights and areas for improvement are discussed in a national conversation about the country&apos;s sports achievements."
+  },
+  {
+    "start": "10:30",
+    "stop": "11:00",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797157800000,
+    "stopTs": 1797159600000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "11:00",
+    "stop": "11:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797159600000,
+    "stopTs": 1797161400000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "11:30",
+    "stop": "12:00",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797161400000,
+    "stopTs": 1797163200000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "12:00",
+    "stop": "12:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797163200000,
+    "stopTs": 1797165000000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "12:30",
+    "stop": "13:00",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797165000000,
+    "stopTs": 1797166800000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "13:00",
+    "stop": "13:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797166800000,
+    "stopTs": 1797168600000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "13:30",
+    "stop": "14:00",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797168600000,
+    "stopTs": 1797170400000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
+  },
+  {
+    "start": "14:00",
+    "stop": "14:30",
+    "channel": "TimesNowWorld.in",
+    "channelId": "TimesNowWorld.in",
+    "channelName": "Times Now World HD",
+    "startTs": 1797170400000,
+    "stopTs": 1797172200000,
+    "title": "Times Now Live",
+    "desc": "Live news coverage featuring breaking headlines, real-time updates, political developments and major national and international events, with expert analysis and on-ground reports."
   }
 ]
