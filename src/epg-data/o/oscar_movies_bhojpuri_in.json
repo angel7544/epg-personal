@@ -1,82 +1,5 @@
 [
   {
-    "start": "03:30",
-    "stop": "06:30",
-    "channel": "OscarMoviesBhojpuri.in",
-    "channelId": "OscarMoviesBhojpuri.in",
-    "channelName": "Oscar Movies Bhojpuri",
-    "startTs": 1797478200000,
-    "stopTs": 1797489000000,
-    "title": "Movie To Be Announced",
-    "desc": "Bringing the best in cinema."
-  },
-  {
-    "start": "06:30",
-    "stop": "09:30",
-    "channel": "OscarMoviesBhojpuri.in",
-    "channelId": "OscarMoviesBhojpuri.in",
-    "channelName": "Oscar Movies Bhojpuri",
-    "startTs": 1797489000000,
-    "stopTs": 1797499800000,
-    "title": "Movie To Be Announced",
-    "desc": "Bringing the best in cinema."
-  },
-  {
-    "start": "09:30",
-    "stop": "12:30",
-    "channel": "OscarMoviesBhojpuri.in",
-    "channelId": "OscarMoviesBhojpuri.in",
-    "channelName": "Oscar Movies Bhojpuri",
-    "startTs": 1797499800000,
-    "stopTs": 1797510600000,
-    "title": "Movie To Be Announced",
-    "desc": "Bringing the best in cinema."
-  },
-  {
-    "start": "12:30",
-    "stop": "15:30",
-    "channel": "OscarMoviesBhojpuri.in",
-    "channelId": "OscarMoviesBhojpuri.in",
-    "channelName": "Oscar Movies Bhojpuri",
-    "startTs": 1797510600000,
-    "stopTs": 1797521400000,
-    "title": "Movie To Be Announced",
-    "desc": "Bringing the best in cinema."
-  },
-  {
-    "start": "15:30",
-    "stop": "18:30",
-    "channel": "OscarMoviesBhojpuri.in",
-    "channelId": "OscarMoviesBhojpuri.in",
-    "channelName": "Oscar Movies Bhojpuri",
-    "startTs": 1797521400000,
-    "stopTs": 1797532200000,
-    "title": "Movie To Be Announced",
-    "desc": "Bringing the best in cinema."
-  },
-  {
-    "start": "18:30",
-    "stop": "21:30",
-    "channel": "OscarMoviesBhojpuri.in",
-    "channelId": "OscarMoviesBhojpuri.in",
-    "channelName": "Oscar Movies Bhojpuri",
-    "startTs": 1797532200000,
-    "stopTs": 1797543000000,
-    "title": "Movie To Be Announced",
-    "desc": "Bringing the best in cinema."
-  },
-  {
-    "start": "21:30",
-    "stop": "00:30",
-    "channel": "OscarMoviesBhojpuri.in",
-    "channelId": "OscarMoviesBhojpuri.in",
-    "channelName": "Oscar Movies Bhojpuri",
-    "startTs": 1797543000000,
-    "stopTs": 1797553800000,
-    "title": "Movie To Be Announced",
-    "desc": "Bringing the best in cinema."
-  },
-  {
     "start": "00:30",
     "stop": "03:30",
     "channel": "OscarMoviesBhojpuri.in",
@@ -84,7 +7,7 @@
     "channelName": "Oscar Movies Bhojpuri",
     "startTs": 1797553800000,
     "stopTs": 1797564600000,
-    "title": "Movie To Be Announced",
+    "title": "Movie",
     "desc": "Bringing the best in cinema."
   },
   {
@@ -95,7 +18,7 @@
     "channelName": "Oscar Movies Bhojpuri",
     "startTs": 1797564600000,
     "stopTs": 1797575400000,
-    "title": "Movie To Be Announced",
+    "title": "Movie",
     "desc": "Bringing the best in cinema."
   },
   {
@@ -106,7 +29,7 @@
     "channelName": "Oscar Movies Bhojpuri",
     "startTs": 1797575400000,
     "stopTs": 1797586200000,
-    "title": "Movie To Be Announced",
+    "title": "Movie",
     "desc": "Bringing the best in cinema."
   },
   {
@@ -117,7 +40,7 @@
     "channelName": "Oscar Movies Bhojpuri",
     "startTs": 1797586200000,
     "stopTs": 1797597000000,
-    "title": "Movie To Be Announced",
+    "title": "Movie",
     "desc": "Bringing the best in cinema."
   },
   {
@@ -128,7 +51,7 @@
     "channelName": "Oscar Movies Bhojpuri",
     "startTs": 1797597000000,
     "stopTs": 1797607800000,
-    "title": "Movie To Be Announced",
+    "title": "Movie",
     "desc": "Bringing the best in cinema."
   },
   {
@@ -139,7 +62,95 @@
     "channelName": "Oscar Movies Bhojpuri",
     "startTs": 1797607800000,
     "stopTs": 1797618600000,
-    "title": "Movie To Be Announced",
+    "title": "Movie",
+    "desc": "Bringing the best in cinema."
+  },
+  {
+    "start": "18:30",
+    "stop": "21:30",
+    "channel": "OscarMoviesBhojpuri.in",
+    "channelId": "OscarMoviesBhojpuri.in",
+    "channelName": "Oscar Movies Bhojpuri",
+    "startTs": 1797618600000,
+    "stopTs": 1797629400000,
+    "title": "Movie",
+    "desc": "Bringing the best in cinema."
+  },
+  {
+    "start": "21:30",
+    "stop": "00:30",
+    "channel": "OscarMoviesBhojpuri.in",
+    "channelId": "OscarMoviesBhojpuri.in",
+    "channelName": "Oscar Movies Bhojpuri",
+    "startTs": 1797629400000,
+    "stopTs": 1797640200000,
+    "title": "Movie",
+    "desc": "Bringing the best in cinema."
+  },
+  {
+    "start": "00:30",
+    "stop": "03:30",
+    "channel": "OscarMoviesBhojpuri.in",
+    "channelId": "OscarMoviesBhojpuri.in",
+    "channelName": "Oscar Movies Bhojpuri",
+    "startTs": 1797640200000,
+    "stopTs": 1797651000000,
+    "title": "Movie",
+    "desc": "Bringing the best in cinema."
+  },
+  {
+    "start": "03:30",
+    "stop": "06:30",
+    "channel": "OscarMoviesBhojpuri.in",
+    "channelId": "OscarMoviesBhojpuri.in",
+    "channelName": "Oscar Movies Bhojpuri",
+    "startTs": 1797651000000,
+    "stopTs": 1797661800000,
+    "title": "Movie",
+    "desc": "Bringing the best in cinema."
+  },
+  {
+    "start": "06:30",
+    "stop": "09:30",
+    "channel": "OscarMoviesBhojpuri.in",
+    "channelId": "OscarMoviesBhojpuri.in",
+    "channelName": "Oscar Movies Bhojpuri",
+    "startTs": 1797661800000,
+    "stopTs": 1797672600000,
+    "title": "Movie",
+    "desc": "Bringing the best in cinema."
+  },
+  {
+    "start": "09:30",
+    "stop": "12:30",
+    "channel": "OscarMoviesBhojpuri.in",
+    "channelId": "OscarMoviesBhojpuri.in",
+    "channelName": "Oscar Movies Bhojpuri",
+    "startTs": 1797672600000,
+    "stopTs": 1797683400000,
+    "title": "Movie",
+    "desc": "Bringing the best in cinema."
+  },
+  {
+    "start": "12:30",
+    "stop": "15:30",
+    "channel": "OscarMoviesBhojpuri.in",
+    "channelId": "OscarMoviesBhojpuri.in",
+    "channelName": "Oscar Movies Bhojpuri",
+    "startTs": 1797683400000,
+    "stopTs": 1797694200000,
+    "title": "Movie",
+    "desc": "Bringing the best in cinema."
+  },
+  {
+    "start": "15:30",
+    "stop": "18:30",
+    "channel": "OscarMoviesBhojpuri.in",
+    "channelId": "OscarMoviesBhojpuri.in",
+    "channelName": "Oscar Movies Bhojpuri",
+    "startTs": 1797694200000,
+    "stopTs": 1797705000000,
+    "title": "Movie",
     "desc": "Bringing the best in cinema."
   }
 ]
