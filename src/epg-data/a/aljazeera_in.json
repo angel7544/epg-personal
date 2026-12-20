@@ -1,12 +1,23 @@
 [
   {
+    "start": "02:00",
+    "stop": "03:00",
+    "channel": "ALJAZEERA.in",
+    "channelId": "ALJAZEERA.in",
+    "channelName": "ALJAZEERA",
+    "startTs": 1797732000000,
+    "stopTs": 1797735600000,
+    "title": "News Hour",
+    "desc": "Latest news and in-depth analysis from around the world."
+  },
+  {
     "start": "03:00",
     "stop": "03:30",
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797649200000,
-    "stopTs": 1797651000000,
+    "startTs": 1797735600000,
+    "stopTs": 1797737400000,
     "title": "News",
     "desc": "Up-to-date news and analysis from around the world."
   },
@@ -16,10 +27,10 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797651000000,
-    "stopTs": 1797652800000,
-    "title": "101 East",
-    "desc": "101 East explores India&apos;s thriving comedy scene where sometimes, humour is no laughing matter."
+    "startTs": 1797737400000,
+    "stopTs": 1797739200000,
+    "title": "UpFront",
+    "desc": "Frank, blunt and UpFront, Marc Lamont Hill cuts through the headlines to get to the heart of the matter with influential guests and newsmakers."
   },
   {
     "start": "04:00",
@@ -27,8 +38,8 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797652800000,
-    "stopTs": 1797654600000,
+    "startTs": 1797739200000,
+    "stopTs": 1797741000000,
     "title": "News",
     "desc": "Up-to-date news and analysis from around the world."
   },
@@ -38,10 +49,10 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797654600000,
-    "stopTs": 1797656400000,
-    "title": "Witness",
-    "desc": "In the Peruvian Amazon, a man in his 70s faces leaving the monkeys he&apos;s dedicated his life to protecting."
+    "startTs": 1797741000000,
+    "stopTs": 1797742800000,
+    "title": "Counting the Cost",
+    "desc": "Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people."
   },
   {
     "start": "05:00",
@@ -49,8 +60,8 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797656400000,
-    "stopTs": 1797658200000,
+    "startTs": 1797742800000,
+    "stopTs": 1797744600000,
     "title": "News",
     "desc": "Up-to-date news and analysis from around the world."
   },
@@ -60,8 +71,8 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797658200000,
-    "stopTs": 1797660000000,
+    "startTs": 1797744600000,
+    "stopTs": 1797746400000,
     "title": "Inside Story",
     "desc": "Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds."
   },
@@ -71,8 +82,8 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797660000000,
-    "stopTs": 1797661800000,
+    "startTs": 1797746400000,
+    "stopTs": 1797748200000,
     "title": "News",
     "desc": "Up-to-date news and analysis from around the world."
   },
@@ -82,10 +93,10 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797661800000,
-    "stopTs": 1797663600000,
-    "title": "Making Peace",
-    "desc": "Veteran mediator William Ury reflects on decades between enemies and the fragile art of diplomacy holding the world together."
+    "startTs": 1797748200000,
+    "stopTs": 1797750000000,
+    "title": "People and Power",
+    "desc": "Women exploited and parents defrauded. We investigate Georgia&apos;s surrogacy Wild West."
   },
   {
     "start": "07:00",
@@ -93,8 +104,8 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797663600000,
-    "stopTs": 1797667200000,
+    "startTs": 1797750000000,
+    "stopTs": 1797753600000,
     "title": "News Hour",
     "desc": "Latest news and in-depth analysis from around the world."
   },
@@ -104,8 +115,8 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797667200000,
-    "stopTs": 1797669000000,
+    "startTs": 1797753600000,
+    "stopTs": 1797755400000,
     "title": "News",
     "desc": "Up-to-date news and analysis from around the world."
   },
@@ -115,10 +126,10 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797669000000,
-    "stopTs": 1797670800000,
-    "title": "Counting the Cost",
-    "desc": "Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people."
+    "startTs": 1797755400000,
+    "stopTs": 1797757200000,
+    "title": "The Listening Post",
+    "desc": "A look at what is being reported by world media and how. Richard Gizbert guides the viewer through the global news maze."
   },
   {
     "start": "09:00",
@@ -126,8 +137,8 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797670800000,
-    "stopTs": 1797672600000,
+    "startTs": 1797757200000,
+    "stopTs": 1797759000000,
     "title": "News",
     "desc": "Up-to-date news and analysis from around the world."
   },
@@ -137,10 +148,10 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797672600000,
-    "stopTs": 1797674400000,
-    "title": "UpFront",
-    "desc": "Frank, blunt and UpFront, Marc Lamont Hill cuts through the headlines to get to the heart of the matter with influential guests and newsmakers."
+    "startTs": 1797759000000,
+    "stopTs": 1797760800000,
+    "title": "The Bottom Line",
+    "desc": "Discussions on US politics and policies."
   },
   {
     "start": "10:00",
@@ -148,8 +159,8 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797674400000,
-    "stopTs": 1797678000000,
+    "startTs": 1797760800000,
+    "stopTs": 1797764400000,
     "title": "News Hour",
     "desc": "Latest news and in-depth analysis from around the world."
   },
@@ -159,8 +170,8 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797678000000,
-    "stopTs": 1797679800000,
+    "startTs": 1797764400000,
+    "stopTs": 1797766200000,
     "title": "News",
     "desc": "Up-to-date news and analysis from around the world."
   },
@@ -170,8 +181,8 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797679800000,
-    "stopTs": 1797681600000,
+    "startTs": 1797766200000,
+    "stopTs": 1797768000000,
     "title": "Inside Story",
     "desc": "Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds."
   },
@@ -181,10 +192,10 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797681600000,
-    "stopTs": 1797685200000,
-    "title": "Al Jazeera World",
-    "desc": "A decade that reshaped the Arab world: war, political Islam and social change, as Gulf oil wealth combined with economic challenges, debt and unrest elsewhere."
+    "startTs": 1797768000000,
+    "stopTs": 1797771600000,
+    "title": "Witness",
+    "desc": "Inspirational and provocative stories providing a fresh and informative insight into the world&apos;s key events as they impact on the lives of ordinary people."
   },
   {
     "start": "13:00",
@@ -192,8 +203,8 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797685200000,
-    "stopTs": 1797688800000,
+    "startTs": 1797771600000,
+    "stopTs": 1797775200000,
     "title": "News Hour",
     "desc": "Latest news and in-depth analysis from around the world."
   },
@@ -203,8 +214,8 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797688800000,
-    "stopTs": 1797690600000,
+    "startTs": 1797775200000,
+    "stopTs": 1797777000000,
     "title": "News",
     "desc": "Up-to-date news and analysis from around the world."
   },
@@ -214,10 +225,10 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797690600000,
-    "stopTs": 1797692400000,
-    "title": "101 East",
-    "desc": "101 East reports on the people and events shaping the Asia Pacific region."
+    "startTs": 1797777000000,
+    "stopTs": 1797778800000,
+    "title": "Making Peace",
+    "desc": "Veteran mediator William Ury reflects on decades between enemies and the fragile art of diplomacy holding the world together."
   },
   {
     "start": "15:00",
@@ -225,8 +236,8 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797692400000,
-    "stopTs": 1797696000000,
+    "startTs": 1797778800000,
+    "stopTs": 1797782400000,
     "title": "News Hour",
     "desc": "Latest news and in-depth analysis from around the world."
   },
@@ -236,8 +247,8 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797696000000,
-    "stopTs": 1797697800000,
+    "startTs": 1797782400000,
+    "stopTs": 1797784200000,
     "title": "News",
     "desc": "Up-to-date news and analysis from around the world."
   },
@@ -247,9 +258,9 @@
     "channel": "ALJAZEERA.in",
     "channelId": "ALJAZEERA.in",
     "channelName": "ALJAZEERA",
-    "startTs": 1797697800000,
-    "stopTs": 1797699600000,
-    "title": "People and Power",
-    "desc": "Women exploited and parents defrauded. We investigate Georgia&apos;s surrogacy Wild West."
+    "startTs": 1797784200000,
+    "stopTs": 1797786000000,
+    "title": "101 East",
+    "desc": "101 East reports on the people and events shaping the Asia Pacific region."
   }
 ]
