@@ -1,379 +1,5 @@
 [
   {
-    "start": "05:00",
-    "stop": "05:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797915600000,
-    "stopTs": 1797917400000,
-    "title": "Morning Prime",
-    "desc": "The host sheds light on various current socio-economic and political issues."
-  },
-  {
-    "start": "05:30",
-    "stop": "06:00",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797917400000,
-    "stopTs": 1797919200000,
-    "title": "The Agenda",
-    "desc": "The host invites guests to discuss matters of national and international significance."
-  },
-  {
-    "start": "06:00",
-    "stop": "06:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797919200000,
-    "stopTs": 1797921000000,
-    "title": "Is Waqt",
-    "desc": "The host offers viewers a comprehensive look at emerging trends and latest developments."
-  },
-  {
-    "start": "06:30",
-    "stop": "07:00",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797921000000,
-    "stopTs": 1797922800000,
-    "title": "Top @ Noon",
-    "desc": "The host provides the latest updates on various political, economic and social issues."
-  },
-  {
-    "start": "07:00",
-    "stop": "07:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797922800000,
-    "stopTs": 1797924600000,
-    "title": "Afternoon Headlines",
-    "desc": "The host presents some of the latest top stories and major updates in quick succession."
-  },
-  {
-    "start": "07:30",
-    "stop": "08:00",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797924600000,
-    "stopTs": 1797926400000,
-    "title": "Khabar Dopahar",
-    "desc": "The host presents the latest news updates and developments from across the nation."
-  },
-  {
-    "start": "08:00",
-    "stop": "08:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797926400000,
-    "stopTs": 1797928200000,
-    "title": "Northeast Abtak",
-    "desc": "The host presents the latest updates from the North Eastern Region of India."
-  },
-  {
-    "start": "08:30",
-    "stop": "09:00",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797928200000,
-    "stopTs": 1797930000000,
-    "title": "Nation Now",
-    "desc": "The host presents the latest news, updates and developments from across the country."
-  },
-  {
-    "start": "09:00",
-    "stop": "09:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797930000000,
-    "stopTs": 1797931800000,
-    "title": "Northeast Abtak",
-    "desc": "The host presents the latest updates from the North Eastern Region of India."
-  },
-  {
-    "start": "09:30",
-    "stop": "10:00",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797931800000,
-    "stopTs": 1797933600000,
-    "title": "News @ 3",
-    "desc": "The host presents the latest news updates and developments of the day."
-  },
-  {
-    "start": "10:00",
-    "stop": "10:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797933600000,
-    "stopTs": 1797935400000,
-    "title": "Khabar Din Bhar",
-    "desc": "The host presents information on various social, economic and political issues."
-  },
-  {
-    "start": "10:30",
-    "stop": "11:00",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797935400000,
-    "stopTs": 1797937200000,
-    "title": "Evening Newsbreak",
-    "desc": "The host presents the latest news and updates from different parts of the country."
-  },
-  {
-    "start": "11:00",
-    "stop": "11:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797937200000,
-    "stopTs": 1797939000000,
-    "title": "Assam Live",
-    "desc": "The host presents news updates and developments on various topics about Assam, live."
-  },
-  {
-    "start": "11:30",
-    "stop": "12:00",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797939000000,
-    "stopTs": 1797940800000,
-    "title": "News @ 5",
-    "desc": "The host presents information about the social, economic and political issues of the day."
-  },
-  {
-    "start": "12:00",
-    "stop": "12:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797940800000,
-    "stopTs": 1797942600000,
-    "title": "Reporters Live",
-    "desc": "The host presents an insightful report, detailing various socio-political issues, live."
-  },
-  {
-    "start": "12:30",
-    "stop": "13:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797942600000,
-    "stopTs": 1797946200000,
-    "title": "Samachar Northeast",
-    "desc": "The host provides the latest updates on various political, economic and social issues."
-  },
-  {
-    "start": "13:30",
-    "stop": "14:00",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797946200000,
-    "stopTs": 1797948000000,
-    "title": "Evening Prime",
-    "desc": "The host presents prime news stories, updates and developments on current affairs."
-  },
-  {
-    "start": "14:00",
-    "stop": "14:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797948000000,
-    "stopTs": 1797949800000,
-    "title": "Debate On Evening Prime",
-    "desc": "Experts discuss politics and current affairs, sharing insights and knowledge."
-  },
-  {
-    "start": "14:30",
-    "stop": "15:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797949800000,
-    "stopTs": 1797953400000,
-    "title": "8 Ki Baat",
-    "desc": "The host provides a detailed report on the major news updates of the day."
-  },
-  {
-    "start": "15:30",
-    "stop": "16:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797953400000,
-    "stopTs": 1797957000000,
-    "title": "Super Prime",
-    "desc": "The host presents important issues and provides updates on current events."
-  },
-  {
-    "start": "16:30",
-    "stop": "17:00",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797957000000,
-    "stopTs": 1797958800000,
-    "title": "Khabar 10 Tak",
-    "desc": "The host offers fresh insights into recent developments and emerging trends."
-  },
-  {
-    "start": "17:00",
-    "stop": "17:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797958800000,
-    "stopTs": 1797960600000,
-    "title": "Super Prime",
-    "desc": "The host presents important issues and provides updates on current events."
-  },
-  {
-    "start": "17:30",
-    "stop": "18:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797960600000,
-    "stopTs": 1797964200000,
-    "title": "Super Prime",
-    "desc": "The host presents important issues and provides updates on current events."
-  },
-  {
-    "start": "18:30",
-    "stop": "01:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797964200000,
-    "stopTs": 1797989400000,
-    "title": "Special Programs",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "19:30",
-    "stop": "20:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797967800000,
-    "stopTs": 1797971400000,
-    "title": "Evening Prime",
-    "desc": "The host shares fun entertainment news, juicy Bollywood celebrity gossip, exclusive film trailer launches, red carpet fashion trends, and behind-the-scenes stories from the film industry."
-  },
-  {
-    "start": "20:30",
-    "stop": "21:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797971400000,
-    "stopTs": 1797975000000,
-    "title": "Samachar North East",
-    "desc": "The host shares fun entertainment news, covering trending web series releases, candid celebrity interviews, viral social media moments, and exciting upcoming cinema projects nationwide."
-  },
-  {
-    "start": "21:30",
-    "stop": "22:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797975000000,
-    "stopTs": 1797978600000,
-    "title": "Northeast Tonight",
-    "desc": "The host chats with financial experts about today&apos;s stock performance and tomorrow&apos;s strategies."
-  },
-  {
-    "start": "22:30",
-    "stop": "23:00",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797978600000,
-    "stopTs": 1797980400000,
-    "title": "Good Life Live",
-    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
-  },
-  {
-    "start": "23:00",
-    "stop": "23:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797980400000,
-    "stopTs": 1797982200000,
-    "title": "Regoin Diary",
-    "desc": "The host chats with experts about stock performance and tomorrow&apos;s strategies."
-  },
-  {
-    "start": "23:30",
-    "stop": "00:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797982200000,
-    "stopTs": 1797985800000,
-    "title": "Mudda",
-    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
-  },
-  {
-    "start": "00:30",
-    "stop": "01:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797985800000,
-    "stopTs": 1797989400000,
-    "title": "Assamese Melody B2B",
-    "desc": "The host chats with financial experts about today&apos;s stock performance and tomorrow&apos;s strategies."
-  },
-  {
-    "start": "01:30",
-    "stop": "02:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797989400000,
-    "stopTs": 1797993000000,
-    "title": "Morning Melodies",
-    "desc": "A compilation of melodious songs recorded by renowned musicians is played back-to-back."
-  },
-  {
-    "start": "02:30",
-    "stop": "03:00",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797993000000,
-    "stopTs": 1797994800000,
-    "title": "Headlines @ 8",
-    "desc": "The host discusses the latest socio-economic and political news making headlines."
-  },
-  {
-    "start": "03:00",
-    "stop": "03:30",
-    "channel": "NortheastLive.in",
-    "channelId": "NortheastLive.in",
-    "channelName": "North East Live",
-    "startTs": 1797994800000,
-    "stopTs": 1797996600000,
-    "title": "Morning Prime",
-    "desc": "The host sheds light on various current socio-economic and political issues."
-  },
-  {
     "start": "03:30",
     "stop": "04:30",
     "channel": "NortheastLive.in",
@@ -639,14 +265,14 @@
   },
   {
     "start": "18:30",
-    "stop": "19:30",
+    "stop": "01:30",
     "channel": "NortheastLive.in",
     "channelId": "NortheastLive.in",
     "channelName": "North East Live",
     "startTs": 1798050600000,
-    "stopTs": 1798054200000,
-    "title": "Assamese Melody B2B",
-    "desc": "The host chats with financial experts about today&apos;s stock performance and tomorrow&apos;s strategies."
+    "stopTs": 1798075800000,
+    "title": "Special Programs",
+    "desc": "Bringing the best in television."
   },
   {
     "start": "19:30",
@@ -734,7 +360,7 @@
     "startTs": 1798075800000,
     "stopTs": 1798079400000,
     "title": "Morning Melodies",
-    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+    "desc": "A compilation of melodious songs recorded by renowned musicians is played back-to-back."
   },
   {
     "start": "02:30",
@@ -745,7 +371,7 @@
     "startTs": 1798079400000,
     "stopTs": 1798081200000,
     "title": "Headlines @ 8",
-    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+    "desc": "The host discusses the latest socio-economic and political news making headlines."
   },
   {
     "start": "03:00",
@@ -756,7 +382,7 @@
     "startTs": 1798081200000,
     "stopTs": 1798083000000,
     "title": "Morning Prime",
-    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+    "desc": "The host sheds light on various current socio-economic and political issues."
   },
   {
     "start": "03:30",
@@ -767,7 +393,7 @@
     "startTs": 1798083000000,
     "stopTs": 1798086600000,
     "title": "Morning Prime",
-    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+    "desc": "The host sheds light on various current socio-economic and political issues."
   },
   {
     "start": "04:30",
@@ -778,7 +404,7 @@
     "startTs": 1798086600000,
     "stopTs": 1798088400000,
     "title": "Morning Prime",
-    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+    "desc": "The host sheds light on various current socio-economic and political issues."
   },
   {
     "start": "05:00",
@@ -789,7 +415,7 @@
     "startTs": 1798088400000,
     "stopTs": 1798090200000,
     "title": "Morning Prime",
-    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+    "desc": "The host sheds light on various current socio-economic and political issues."
   },
   {
     "start": "05:30",
@@ -799,7 +425,392 @@
     "channelName": "North East Live",
     "startTs": 1798090200000,
     "stopTs": 1798092000000,
-    "title": "Agenda",
+    "title": "The Agenda",
+    "desc": "The host invites guests to discuss matters of national and international significance."
+  },
+  {
+    "start": "06:00",
+    "stop": "06:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798092000000,
+    "stopTs": 1798093800000,
+    "title": "Is Waqt",
+    "desc": "The host offers viewers a comprehensive look at emerging trends and latest developments."
+  },
+  {
+    "start": "06:30",
+    "stop": "07:00",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798093800000,
+    "stopTs": 1798095600000,
+    "title": "Top @ Noon",
+    "desc": "The host provides the latest updates on various political, economic and social issues."
+  },
+  {
+    "start": "07:00",
+    "stop": "07:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798095600000,
+    "stopTs": 1798097400000,
+    "title": "Afternoon Headlines",
+    "desc": "The host presents some of the latest top stories and major updates in quick succession."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:00",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798097400000,
+    "stopTs": 1798099200000,
+    "title": "Khabar Dopahar",
+    "desc": "The host presents the latest news updates and developments from across the nation."
+  },
+  {
+    "start": "08:00",
+    "stop": "08:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798099200000,
+    "stopTs": 1798101000000,
+    "title": "Northeast Abtak",
+    "desc": "The host presents the latest updates from the North Eastern Region of India."
+  },
+  {
+    "start": "08:30",
+    "stop": "09:00",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798101000000,
+    "stopTs": 1798102800000,
+    "title": "Nation Now",
+    "desc": "The host presents the latest news, updates and developments from across the country."
+  },
+  {
+    "start": "09:00",
+    "stop": "09:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798102800000,
+    "stopTs": 1798104600000,
+    "title": "Northeast Abtak",
+    "desc": "The host presents the latest updates from the North Eastern Region of India."
+  },
+  {
+    "start": "09:30",
+    "stop": "10:00",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798104600000,
+    "stopTs": 1798106400000,
+    "title": "News @ 3",
+    "desc": "The host presents the latest news updates and developments of the day."
+  },
+  {
+    "start": "10:00",
+    "stop": "10:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798106400000,
+    "stopTs": 1798108200000,
+    "title": "Khabar Din Bhar",
+    "desc": "The host presents information on various social, economic and political issues."
+  },
+  {
+    "start": "10:30",
+    "stop": "11:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798108200000,
+    "stopTs": 1798111800000,
+    "title": "North East Tonight",
+    "desc": "The host sheds light on the recent news updates and developments from Northeast India."
+  },
+  {
+    "start": "11:00",
+    "stop": "11:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798110000000,
+    "stopTs": 1798111800000,
+    "title": "Assam Live",
+    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+  },
+  {
+    "start": "11:30",
+    "stop": "12:00",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798111800000,
+    "stopTs": 1798113600000,
+    "title": "News @ 5",
+    "desc": "The host presents information about the social, economic and political issues of the day."
+  },
+  {
+    "start": "12:00",
+    "stop": "12:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798113600000,
+    "stopTs": 1798115400000,
+    "title": "Reporters Live",
+    "desc": "The host presents an insightful report, detailing various socio-political issues, live."
+  },
+  {
+    "start": "12:30",
+    "stop": "13:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798115400000,
+    "stopTs": 1798119000000,
+    "title": "Samachar Northeast",
+    "desc": "The host provides the latest updates on various political, economic and social issues."
+  },
+  {
+    "start": "13:30",
+    "stop": "14:00",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798119000000,
+    "stopTs": 1798120800000,
+    "title": "Evening Prime",
+    "desc": "The host presents prime news stories, updates and developments on current affairs."
+  },
+  {
+    "start": "14:00",
+    "stop": "14:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798120800000,
+    "stopTs": 1798122600000,
+    "title": "Debate On Evening Prime",
+    "desc": "Experts discuss politics and current affairs, sharing insights and knowledge."
+  },
+  {
+    "start": "14:30",
+    "stop": "15:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798122600000,
+    "stopTs": 1798126200000,
+    "title": "8 Ki Baat",
+    "desc": "The host provides a detailed report on the major news updates of the day."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798126200000,
+    "stopTs": 1798129800000,
+    "title": "Super Prime",
+    "desc": "The host presents important issues and provides updates on current events."
+  },
+  {
+    "start": "16:30",
+    "stop": "17:00",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798129800000,
+    "stopTs": 1798131600000,
+    "title": "Khabar 10 Tak",
+    "desc": "The host offers fresh insights into recent developments and emerging trends."
+  },
+  {
+    "start": "17:00",
+    "stop": "17:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798131600000,
+    "stopTs": 1798133400000,
+    "title": "Super Prime",
+    "desc": "The host presents important issues and provides updates on current events."
+  },
+  {
+    "start": "17:30",
+    "stop": "01:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798133400000,
+    "stopTs": 1798162200000,
+    "title": "Super Prime",
+    "desc": "The host presents important issues and provides updates on current events."
+  },
+  {
+    "start": "18:30",
+    "stop": "19:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798137000000,
+    "stopTs": 1798140600000,
+    "title": "Assamese Melody B2B",
+    "desc": "The host chats with financial experts about today&apos;s stock performance and tomorrow&apos;s strategies."
+  },
+  {
+    "start": "19:30",
+    "stop": "20:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798140600000,
+    "stopTs": 1798144200000,
+    "title": "Evening Prime",
+    "desc": "The host shares fun entertainment news, juicy Bollywood celebrity gossip, exclusive film trailer launches, red carpet fashion trends, and behind-the-scenes stories from the film industry."
+  },
+  {
+    "start": "20:30",
+    "stop": "21:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798144200000,
+    "stopTs": 1798147800000,
+    "title": "Samachar North East",
+    "desc": "The host shares fun entertainment news, covering trending web series releases, candid celebrity interviews, viral social media moments, and exciting upcoming cinema projects nationwide."
+  },
+  {
+    "start": "21:30",
+    "stop": "22:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798147800000,
+    "stopTs": 1798151400000,
+    "title": "Northeast Tonight",
+    "desc": "The host chats with financial experts about today&apos;s stock performance and tomorrow&apos;s strategies."
+  },
+  {
+    "start": "22:30",
+    "stop": "23:00",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798151400000,
+    "stopTs": 1798153200000,
+    "title": "Good Life Live",
+    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+  },
+  {
+    "start": "23:00",
+    "stop": "23:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798153200000,
+    "stopTs": 1798155000000,
+    "title": "Regoin Diary",
+    "desc": "The host chats with experts about stock performance and tomorrow&apos;s strategies."
+  },
+  {
+    "start": "23:30",
+    "stop": "00:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798155000000,
+    "stopTs": 1798158600000,
+    "title": "Mudda",
+    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+  },
+  {
+    "start": "00:30",
+    "stop": "01:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798158600000,
+    "stopTs": 1798162200000,
+    "title": "Assamese Melody B2B",
+    "desc": "The host chats with financial experts about today&apos;s stock performance and tomorrow&apos;s strategies."
+  },
+  {
+    "start": "01:30",
+    "stop": "02:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798162200000,
+    "stopTs": 1798165800000,
+    "title": "Morning Melodies",
+    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+  },
+  {
+    "start": "02:30",
+    "stop": "03:00",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798165800000,
+    "stopTs": 1798167600000,
+    "title": "Headlines @ 8",
+    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+  },
+  {
+    "start": "03:00",
+    "stop": "03:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798167600000,
+    "stopTs": 1798169400000,
+    "title": "Morning Prime",
+    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+  },
+  {
+    "start": "03:30",
+    "stop": "04:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798169400000,
+    "stopTs": 1798173000000,
+    "title": "Morning Prime",
+    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+  },
+  {
+    "start": "04:30",
+    "stop": "05:00",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798173000000,
+    "stopTs": 1798174800000,
+    "title": "Morning Prime",
+    "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
+  },
+  {
+    "start": "05:00",
+    "stop": "05:30",
+    "channel": "NortheastLive.in",
+    "channelId": "NortheastLive.in",
+    "channelName": "North East Live",
+    "startTs": 1798174800000,
+    "stopTs": 1798176600000,
+    "title": "Morning Prime",
     "desc": "Catch the latest live updates on politics, economics, and social stories nationwide!"
   }
 ]
