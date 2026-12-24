@@ -2,387 +2,79 @@
   {
     "start": "03:30",
     "stop": "04:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1797996600000,
-    "stopTs": 1798000200000,
-    "title": "Pitmasters",
-    "desc": "The teams transform either a hog, goat or lamb into two main dishes and two sides."
-  },
-  {
-    "start": "04:30",
-    "stop": "05:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798000200000,
-    "stopTs": 1798003800000,
-    "title": "Say Yes To The Dress",
-    "desc": "After a flood damages the wedding plans, Randy steps in to help Kelli recover what she can and bring the celebration back together before the big day."
-  },
-  {
-    "start": "05:30",
-    "stop": "06:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798003800000,
-    "stopTs": 1798007400000,
-    "title": "Harry Potter: Wizards Of Baking",
-    "desc": "Professional bakers create edible showpieces on the sets where Harry Potter&apos;s journey was filmed."
-  },
-  {
-    "start": "06:30",
-    "stop": "07:29",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798007400000,
-    "stopTs": 1798010940000,
-    "title": "For the Love of Kitchens",
-    "desc": "Talented professionals showcase exquisite English craftsmanship, transforming historical kitchens and homes into breathtaking, functional spaces filled with timeless architectural beauty and style."
-  },
-  {
-    "start": "07:29",
-    "stop": "08:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798010940000,
-    "stopTs": 1798014600000,
-    "title": "Restaurant: Impossible",
-    "desc": "Robert Irvine heads to T. Phillip&apos;s Alehouse and Grill in Glendora, CA, and finds a restaurant that looks more like a dive bar."
-  },
-  {
-    "start": "07:30",
-    "stop": "08:30",
     "channel": "TLCHD.in",
     "channelId": "TLCHD.in",
     "channelName": "TLC HD",
-    "startTs": 1798011000000,
-    "stopTs": 1798014600000,
-    "title": "Restaurant: Impossible",
-    "desc": "Robert Irvine and his team race against time to rescue struggling restaurants, using skill, grit, and compassion to help owners rebuild their businesses and regain hope."
-  },
-  {
-    "start": "08:30",
-    "stop": "09:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798014600000,
-    "stopTs": 1798018200000,
-    "title": "Food Paradise",
-    "desc": "America&apos;s top elevated comfort-food spots offer modern takes on familiar dishes, delivering indulgent, crave-worthy flavors that feel both nostalgic and novel."
-  },
-  {
-    "start": "09:30",
-    "stop": "10:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798018200000,
-    "stopTs": 1798021800000,
-    "title": "Say Yes To The Dress",
-    "desc": "After a flood damages the wedding plans, Randy steps in to help Kelli recover what she can and bring the celebration back together before the big day."
-  },
-  {
-    "start": "10:30",
-    "stop": "11:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798021800000,
-    "stopTs": 1798025400000,
-    "title": "Harry Potter: Wizards Of Baking",
-    "desc": "Professional bakers create edible showpieces on the sets where Harry Potter&apos;s journey was filmed."
-  },
-  {
-    "start": "11:30",
-    "stop": "12:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798025400000,
-    "stopTs": 1798029000000,
-    "title": "For the Love of Kitchens",
-    "desc": "Talented professionals showcase exquisite English craftsmanship, transforming historical kitchens and homes into breathtaking, functional spaces filled with timeless architectural beauty and style."
-  },
-  {
-    "start": "12:30",
-    "stop": "13:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798029000000,
-    "stopTs": 1798032600000,
-    "title": "Say Yes To The Dress",
-    "desc": "After a flood damages the wedding plans, Randy steps in to help Kelli recover what she can and bring the celebration back together before the big day."
-  },
-  {
-    "start": "13:30",
-    "stop": "14:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798032600000,
-    "stopTs": 1798036200000,
-    "title": "Harry Potter: Wizards Of Baking",
-    "desc": "Professional bakers create edible showpieces on the sets where Harry Potter&apos;s journey was filmed."
-  },
-  {
-    "start": "14:30",
-    "stop": "15:59",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798036200000,
-    "stopTs": 1798041540000,
-    "title": "Restaurant: Impossible",
-    "desc": "Robert Irvine heads to T. Phillip&apos;s Alehouse and Grill in Glendora, CA, and finds a restaurant that looks more like a dive bar."
-  },
-  {
-    "start": "15:59",
-    "stop": "16:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798041540000,
-    "stopTs": 1798043400000,
-    "title": "Say Yes To The Dress UK",
-    "desc": "Bride Amy&apos;s got a secret to keep from her father - an entire arm of tattoos! She&apos;s afraid revealing her ink will ruin the wedding"
-  },
-  {
-    "start": "16:00",
-    "stop": "16:30",
-    "channel": "TLCHD.in",
-    "channelId": "TLCHD.in",
-    "channelName": "TLC HD",
-    "startTs": 1798041600000,
-    "stopTs": 1798043400000,
-    "title": "Say Yes To The Dress UK",
-    "desc": "Sophia searches for a beaded dress reflecting her Pakistani and Cypriot heritage, while Chengetai wants a two-in-one gown with a detachable skirt. Will her picky mother approve?"
-  },
-  {
-    "start": "16:30",
-    "stop": "17:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798043400000,
-    "stopTs": 1798047000000,
-    "title": "Battle On The Beach",
-    "desc": "The teams arrive in Alabama, where they meet their mentors, get assigned their houses, and hit the ground running with their first challenge in the kitchen."
-  },
-  {
-    "start": "17:30",
-    "stop": "18:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798047000000,
-    "stopTs": 1798050600000,
-    "title": "You, Me & My Ex",
-    "desc": "Jerry&apos;s new girlfriend moves into the house he shares with his ex-wife. Lisa isn&apos;t over her divorce. Caroline&apos;s gay best friend is now her boyfriend."
-  },
-  {
-    "start": "18:30",
-    "stop": "19:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798050600000,
-    "stopTs": 1798054200000,
-    "title": "Say Yes: Wedding SOS",
-    "desc": "Sweatpant fans Kayla and Cody fell in love playing softball. With no budget for their wedding, can George Kotsiopoulos glam them up in under five days?"
-  },
-  {
-    "start": "19:30",
-    "stop": "20:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798054200000,
-    "stopTs": 1798057800000,
-    "title": "Big Time Bake",
-    "desc": "Four bakers have only six hours to conjure spellbinding cookies, cupcakes and a showpiece cake inspired by magic. Which competitor will win a holiday?"
-  },
-  {
-    "start": "20:30",
-    "stop": "21:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798057800000,
-    "stopTs": 1798061400000,
-    "title": "Restaurant Impossible: Last Call",
-    "desc": "Aaron Sanchez and Jen Agg lead the charge to rescue struggling restaurants across North America."
-  },
-  {
-    "start": "21:30",
-    "stop": "22:00",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798061400000,
-    "stopTs": 1798063200000,
-    "title": "Beat Bobby Flay",
-    "desc": "Eddie and Anne challenge Bobby. Talented chefs compete, aiming to outcook Bobby Flay. Can they beat him? Watch the Food Network to find out!"
-  },
-  {
-    "start": "22:00",
-    "stop": "22:29",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798063200000,
-    "stopTs": 1798064940000,
-    "title": "Beat Bobby Flay",
-    "desc": "Eddie and Anne challenge Bobby. Talented chefs compete, aiming to outcook Bobby Flay. Can they beat him? Watch the Food Network to find out!"
-  },
-  {
-    "start": "22:29",
-    "stop": "23:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798064940000,
-    "stopTs": 1798068600000,
-    "title": "Celebrity IOU",
-    "desc": "LeAnn Rimes&apos; friend Roger saved her life by intervening during a dark time, and now she&apos;s calling on Jonathan and Drew to help give back in a big way."
-  },
-  {
-    "start": "22:30",
-    "stop": "23:30",
-    "channel": "TLCHD.in",
-    "channelId": "TLCHD.in",
-    "channelName": "TLC HD",
-    "startTs": 1798065000000,
-    "stopTs": 1798068600000,
-    "title": "Celebrity IOU",
-    "desc": "Actor and superstar Terry Crews teams up with Jonathan and Drew to deliver his close friend and driver a stunning upgrade to his home&apos;s backyard. Terry pulls out all the stops with a stylish outdoor k"
-  },
-  {
-    "start": "23:30",
-    "stop": "00:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798068600000,
-    "stopTs": 1798072200000,
-    "title": "Big Time Bake",
-    "desc": "Four bakers have only six hours to conjure spellbinding cookies, cupcakes and a showpiece cake inspired by magic. Which competitor will win a holiday?"
-  },
-  {
-    "start": "00:30",
-    "stop": "01:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798072200000,
-    "stopTs": 1798075800000,
-    "title": "Restaurant: Impossible",
-    "desc": "Robert Irvine heads to T. Phillip&apos;s Alehouse and Grill in Glendora, CA, and finds a restaurant that looks more like a dive bar."
-  },
-  {
-    "start": "01:30",
-    "stop": "02:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798075800000,
-    "stopTs": 1798079400000,
-    "title": "Say Yes To The Dress",
-    "desc": "After a flood damages the wedding plans, Randy steps in to help Kelli recover what she can and bring the celebration back together before the big day."
-  },
-  {
-    "start": "02:30",
-    "stop": "03:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
-    "startTs": 1798079400000,
-    "stopTs": 1798083000000,
-    "title": "Harry Potter: Wizards Of Baking",
-    "desc": "Professional bakers create edible showpieces on the sets where Harry Potter&apos;s journey was filmed."
-  },
-  {
-    "start": "03:30",
-    "stop": "04:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
     "startTs": 1798083000000,
     "stopTs": 1798086600000,
     "title": "For the Love of Kitchens",
-    "desc": "Talented professionals showcase exquisite English craftsmanship, transforming historical kitchens and homes into breathtaking, functional spaces filled with timeless architectural beauty and style."
+    "desc": "Paul and Helen create a kitchen in the basement of a Georgian town house. S02 E05."
   },
   {
     "start": "04:30",
     "stop": "05:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
     "startTs": 1798086600000,
     "stopTs": 1798090200000,
-    "title": "Say Yes To The Dress",
-    "desc": "After a flood damages the wedding plans, Randy steps in to help Kelli recover what she can and bring the celebration back together before the big day."
+    "title": "Say Yes to the Dress",
+    "desc": "Amanda has been obsessing over a Randy Fenoli dress. Kindra&apos;s pastor mum wants a modest dress. S20 E06."
   },
   {
     "start": "05:30",
     "stop": "06:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
     "startTs": 1798090200000,
     "stopTs": 1798093800000,
-    "title": "Harry Potter: Wizards Of Baking",
-    "desc": "Professional bakers create edible showpieces on the sets where Harry Potter&apos;s journey was filmed."
+    "title": "Harry Potter: Wizards of Baking",
+    "desc": "The teams create showpieces that bring a Harry Potter creature to life. S02 E05."
   },
   {
     "start": "06:30",
     "stop": "07:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
     "startTs": 1798093800000,
     "stopTs": 1798097400000,
     "title": "For the Love of Kitchens",
-    "desc": "Talented professionals showcase exquisite English craftsmanship, transforming historical kitchens and homes into breathtaking, functional spaces filled with timeless architectural beauty and style."
+    "desc": "Paul and Helen create a kitchen inspired by an old Victorian haberdashery. S02 E01."
   },
   {
     "start": "07:30",
     "stop": "08:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
     "startTs": 1798097400000,
     "stopTs": 1798101000000,
     "title": "Restaurant: Impossible",
-    "desc": "Robert Irvine heads to T. Phillip&apos;s Alehouse and Grill in Glendora, CA, and finds a restaurant that looks more like a dive bar."
+    "desc": "In Plains, Montana, chef Robert Irvine meets the clueless owner of Heather&apos;s Country Kitchen. S07 E10."
   },
   {
     "start": "08:30",
     "stop": "09:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
     "startTs": 1798101000000,
     "stopTs": 1798104600000,
     "title": "Food Paradise",
-    "desc": "America&apos;s top elevated comfort-food spots offer modern takes on familiar dishes, delivering indulgent, crave-worthy flavors that feel both nostalgic and novel."
+    "desc": "A 15-pound bloody Mary, a palatial pizza made of chicken Parmesan and more. S14 E40."
   },
   {
     "start": "09:30",
-    "stop": "10:43",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
+    "stop": "10:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
     "startTs": 1798104600000,
-    "stopTs": 1798108980000,
-    "title": "Say Yes To The Dress",
-    "desc": "After a flood damages the wedding plans, Randy steps in to help Kelli recover what she can and bring the celebration back together before the big day."
+    "stopTs": 1798108200000,
+    "title": "Say Yes to the Dress",
+    "desc": "Chef Huda looks for a mermaid gown; Valerie seeks a black dress she can fit her bust into. S20 E04."
   },
   {
     "start": "10:30",
@@ -392,8 +84,8 @@
     "channelName": "TLC HD",
     "startTs": 1798108200000,
     "stopTs": 1798111800000,
-    "title": "Harry Potter: Wizards Of Baking",
-    "desc": "Professional bakers create edible showpieces on the sets where Harry Potter&apos;s journey was filmed."
+    "title": "Harry Potter: Wizards of Baking",
+    "desc": "James and Oliver Phelps ask the bakers to create showpieces celebrating the Goblet of Fire. S02 E06."
   },
   {
     "start": "10:43",
@@ -408,14 +100,14 @@
   },
   {
     "start": "11:30",
-    "stop": "11:56",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
+    "stop": "12:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
     "startTs": 1798111800000,
-    "stopTs": 1798113360000,
-    "title": "Kalyan Karnataka: Legacy To Transformation",
-    "desc": "Kalyana Karnataka sees real progress as KKRDB pushes fresh development work that improves daily life, supports local communities, and builds a fairer, brighter future across the whole region."
+    "stopTs": 1798115400000,
+    "title": "Restaurant: Impossible",
+    "desc": "Robert Irvine heads to Smith&apos;s Soul Food Bistro in Gastonia, North Carolina. S21 E01."
   },
   {
     "start": "11:56",
@@ -431,24 +123,24 @@
   {
     "start": "12:30",
     "stop": "13:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
     "startTs": 1798115400000,
     "stopTs": 1798119000000,
-    "title": "Say Yes To The Dress",
-    "desc": "After a flood damages the wedding plans, Randy steps in to help Kelli recover what she can and bring the celebration back together before the big day."
+    "title": "Say Yes to the Dress",
+    "desc": "LaQuesha wants two blingy dresses fit for her royal highness. Jessica is convinced she&apos;s too picky. S20 E08."
   },
   {
     "start": "13:30",
-    "stop": "15:29",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
+    "stop": "15:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
     "startTs": 1798119000000,
-    "stopTs": 1798126140000,
-    "title": "Harry Potter: Wizards Of Baking",
-    "desc": "Professional bakers create edible showpieces on the sets where Harry Potter&apos;s journey was filmed."
+    "stopTs": 1798126200000,
+    "title": "Harry Potter: Wizards of Baking",
+    "desc": "James and Oliver challenge the teams to create cakes inspired by their favourite spells. S03 E01."
   },
   {
     "start": "15:29",
@@ -469,52 +161,52 @@
     "channelName": "TLC HD",
     "startTs": 1798126200000,
     "stopTs": 1798128000000,
-    "title": "Say Yes To The Dress UK",
-    "desc": "Katie Sharp, torn between Princess Diana and Kate Middleton dresses, seeks fashion guidance from David Emanuel."
+    "title": "Say Yes to the Dress UK",
+    "desc": "Tensions rise when Bethany and her brother, who is paying for her gown, can&apos;t decide on style. S03 E05."
   },
   {
     "start": "16:00",
     "stop": "16:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
     "startTs": 1798128000000,
     "stopTs": 1798129800000,
-    "title": "Say Yes To The Dress UK",
-    "desc": "Bride Amy&apos;s got a secret to keep from her father - an entire arm of tattoos! She&apos;s afraid revealing her ink will ruin the wedding"
+    "title": "Say Yes to the Dress UK",
+    "desc": "Debbie&apos;s twins prove hard to please, and can Kirstie convince her mum to blow the budget on a dress?. S03 E06."
   },
   {
     "start": "16:30",
     "stop": "17:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
     "startTs": 1798129800000,
     "stopTs": 1798133400000,
-    "title": "Battle On The Beach",
-    "desc": "The teams arrive in Alabama, where they meet their mentors, get assigned their houses, and hit the ground running with their first challenge in the kitchen."
+    "title": "Battle on the Beach",
+    "desc": "With three challenges left, the teams are eager to increase the value of their respective homes. S02 E04."
   },
   {
     "start": "17:30",
     "stop": "19:00",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
     "startTs": 1798133400000,
     "stopTs": 1798138800000,
     "title": "Love & Translation",
-    "desc": "American men pursue love on an island with women from around the world-none of whom speak English. Misunderstandings, chemistry, and creative communication fuel this global dating adventure."
+    "desc": "Three American men who only speak English look for love in a villa with twelve international women."
   },
   {
     "start": "19:00",
-    "stop": "19:59",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
+    "stop": "20:00",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
     "startTs": 1798138800000,
-    "stopTs": 1798142340000,
+    "stopTs": 1798142400000,
     "title": "Say Yes: Wedding SOS",
-    "desc": "Sweatpant fans Kayla and Cody fell in love playing softball. With no budget for their wedding, can George Kotsiopoulos glam them up in under five days?"
+    "desc": "Stephanie and Adel have been together for six years, enough time to develop unhealthy habits."
   },
   {
     "start": "19:59",
@@ -536,7 +228,7 @@
     "startTs": 1798142400000,
     "stopTs": 1798146000000,
     "title": "Big Time Bake",
-    "desc": "Four bakers create cookies, cupcakes and a showpiece cake inspired by their travels. After six hours of intense competition, the top baker wins the trip of a lifetime."
+    "desc": "Four bakers create cookies, cupcakes and a showpiece cake inspired by their travels. S01 E06."
   },
   {
     "start": "20:59",
@@ -558,18 +250,18 @@
     "startTs": 1798146000000,
     "stopTs": 1798149600000,
     "title": "Restaurant Impossible: Last Call",
-    "desc": "Aaron Sanchez and Jen Agg travel across North America to help struggling restaurants overcome challenges, revive operations, and rediscover the path to success."
+    "desc": "Chef Aarón and Jen Agg bring expertise to the rescue of struggling restaurants facing collapse. S01 E01."
   },
   {
     "start": "22:00",
-    "stop": "22:29",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
+    "stop": "22:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
     "startTs": 1798149600000,
-    "stopTs": 1798151340000,
+    "stopTs": 1798151400000,
     "title": "Beat Bobby Flay",
-    "desc": "Eddie and Anne challenge Bobby. Talented chefs compete, aiming to outcook Bobby Flay. Can they beat him? Watch the Food Network to find out!"
+    "desc": "Comedian Samantha Bee and Michael Symon go all out to derail Bobby Flay. S34 E06."
   },
   {
     "start": "22:29",
@@ -591,7 +283,7 @@
     "startTs": 1798151400000,
     "stopTs": 1798153200000,
     "title": "Beat Bobby Flay",
-    "desc": "Two contestants compete in a culinary challenge, showcasing their cooking skills and signature dishes to earn the chance to face Chef Bobby Flay in the ultimate showdown."
+    "desc": "The dynamic duo of Alex Guarnaschelli and Anne Burrell use all their powers to beat Bobby Flay. S33 E01."
   },
   {
     "start": "22:59",
@@ -613,18 +305,315 @@
     "startTs": 1798153200000,
     "stopTs": 1798156800000,
     "title": "Celebrity IOU",
-    "desc": "Michael Buble pays tribute to his grandfather by fulfilling his final wish: to provide his caretaker with a place to live"
+    "desc": "Emmy-nominated actress Cheryl Hines gifts a renovation to a close friend. S05 E06."
   },
   {
     "start": "00:00",
     "stop": "00:30",
-    "channel": "TLC.in",
-    "channelId": "TLC.in",
-    "channelName": "TLC",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
     "startTs": 1798156800000,
     "stopTs": 1798158600000,
     "title": "Artfully Designed",
+    "desc": "Transforming a newly constructed cabana with plain white walls into a Palm Springs-inspired oasis. S02 E02."
+  },
+  {
+    "start": "00:30",
+    "stop": "01:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798158600000,
+    "stopTs": 1798162200000,
+    "title": "Restaurant: Impossible",
+    "desc": "Allyson is busy teaching art full-time. Robert must convince her to empower her staff. S21 E08."
+  },
+  {
+    "start": "01:30",
+    "stop": "02:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798162200000,
+    "stopTs": 1798165800000,
+    "title": "Say Yes to the Dress",
+    "desc": "Amanda has been obsessing over a Randy Fenoli dress. Kindra&apos;s pastor mum wants a modest dress. S20 E06."
+  },
+  {
+    "start": "02:30",
+    "stop": "03:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798165800000,
+    "stopTs": 1798169400000,
+    "title": "Harry Potter: Wizards of Baking",
+    "desc": "The teams create showpieces that bring a Harry Potter creature to life. S02 E05."
+  },
+  {
+    "start": "03:30",
+    "stop": "04:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798169400000,
+    "stopTs": 1798173000000,
+    "title": "For the Love of Kitchens",
+    "desc": "Paul and Helen create a kitchen inspired by an old Victorian haberdashery. S02 E01."
+  },
+  {
+    "start": "04:30",
+    "stop": "05:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798173000000,
+    "stopTs": 1798176600000,
+    "title": "Say Yes to the Dress",
+    "desc": "Chef Huda looks for a mermaid gown; Valerie seeks a black dress she can fit her bust into. S20 E04."
+  },
+  {
+    "start": "05:30",
+    "stop": "06:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798176600000,
+    "stopTs": 1798180200000,
+    "title": "Harry Potter: Wizards of Baking",
+    "desc": "James and Oliver Phelps ask the bakers to create showpieces celebrating the Goblet of Fire. S02 E06."
+  },
+  {
+    "start": "06:30",
+    "stop": "07:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798180200000,
+    "stopTs": 1798183800000,
+    "title": "Growing Floret",
+    "desc": "Erin and Chris Benzakein take a bold approach to growing their family business. S02 E01."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798183800000,
+    "stopTs": 1798187400000,
+    "title": "Restaurant: Impossible",
+    "desc": "Allyson is busy teaching art full-time. Robert must convince her to empower her staff. S21 E08."
+  },
+  {
+    "start": "08:30",
+    "stop": "09:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798187400000,
+    "stopTs": 1798191000000,
+    "title": "Food Paradise",
+    "desc": "All the must-stop food spots across the country that offer a one-of-a-kind dining experience. S14 E41."
+  },
+  {
+    "start": "09:30",
+    "stop": "10:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798191000000,
+    "stopTs": 1798194600000,
+    "title": "Say Yes to the Dress",
+    "desc": "LaQuesha wants two blingy dresses fit for her royal highness. Jessica is convinced she&apos;s too picky. S20 E08."
+  },
+  {
+    "start": "10:30",
+    "stop": "12:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798194600000,
+    "stopTs": 1798201800000,
+    "title": "Harry Potter: Wizards of Baking",
+    "desc": "James and Oliver challenge the teams to create cakes inspired by their favourite spells. S03 E01."
+  },
+  {
+    "start": "12:30",
+    "stop": "13:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798201800000,
+    "stopTs": 1798205400000,
+    "title": "Say Yes to the Dress",
+    "desc": "Christie&apos;s mum doesn&apos;t like plunging necklines or the energy of certain dresses. S20 E09."
+  },
+  {
+    "start": "13:30",
+    "stop": "14:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798205400000,
+    "stopTs": 1798209000000,
+    "title": "Harry Potter: Wizards of Baking",
+    "desc": "James asks the baking teams to bring the Basilisk and Moaning Myrtle to life in their cakes. S03 E02."
+  },
+  {
+    "start": "14:30",
+    "stop": "15:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798209000000,
+    "stopTs": 1798212600000,
+    "title": "Growing Floret",
+    "desc": "Erin and Chris Benzakein take a bold approach to growing their family business. S02 E02."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:00",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798212600000,
+    "stopTs": 1798214400000,
+    "title": "Say Yes to the Dress UK",
+    "desc": "Emotions run high when Joma can&apos;t find a dress. An insecure bride wants a gown to boost confidence. S03 E07."
+  },
+  {
+    "start": "16:00",
+    "stop": "16:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798214400000,
+    "stopTs": 1798216200000,
+    "title": "Say Yes to the Dress UK",
+    "desc": "Reality TV star Vicky Pattison wants to look hot at her wedding but is it possible to look too sexy?. S03 E09."
+  },
+  {
+    "start": "16:30",
+    "stop": "17:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798216200000,
+    "stopTs": 1798219800000,
+    "title": "Battle on the Beach",
+    "desc": "The three teams face a dual challenge as they tackle the guest bedroom and bathroom in a final push. S02 E05."
+  },
+  {
+    "start": "17:30",
+    "stop": "18:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798219800000,
+    "stopTs": 1798223400000,
+    "title": "Love & Translation",
+    "desc": "The men and three special women test out their connections on an adrenaline-packed date."
+  },
+  {
+    "start": "18:30",
+    "stop": "19:29",
+    "channel": "TLC.in",
+    "channelId": "TLC.in",
+    "channelName": "TLC",
+    "startTs": 1798223400000,
+    "stopTs": 1798226940000,
+    "title": "Say Yes: Wedding SOS",
+    "desc": "Sweatpant fans Kayla and Cody fell in love playing softball. With no budget for their wedding, can George Kotsiopoulos glam them up in under five days?"
+  },
+  {
+    "start": "19:29",
+    "stop": "20:29",
+    "channel": "TLC.in",
+    "channelId": "TLC.in",
+    "channelName": "TLC",
+    "startTs": 1798226940000,
+    "stopTs": 1798230540000,
+    "title": "Big Time Bake",
+    "desc": "Four bakers have only six hours to conjure spellbinding cookies, cupcakes and a showpiece cake inspired by magic. Which competitor will win a holiday?"
+  },
+  {
+    "start": "19:30",
+    "stop": "20:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798227000000,
+    "stopTs": 1798230600000,
+    "title": "Big Time Bake",
+    "desc": "Four bakers have only six hours to conjure spellbinding cookies, cupcakes and a showpiece cake inspired by magic. Which competitor will win a holiday?"
+  },
+  {
+    "start": "20:29",
+    "stop": "21:30",
+    "channel": "TLC.in",
+    "channelId": "TLC.in",
+    "channelName": "TLC",
+    "startTs": 1798230540000,
+    "stopTs": 1798234200000,
+    "title": "For the Love of Kitchens",
+    "desc": "Talented professionals showcase exquisite English craftsmanship, transforming historical kitchens and homes into breathtaking, functional spaces filled with timeless architectural beauty and style."
+  },
+  {
+    "start": "20:30",
+    "stop": "21:30",
+    "channel": "TLCHD.in",
+    "channelId": "TLCHD.in",
+    "channelName": "TLC HD",
+    "startTs": 1798230600000,
+    "stopTs": 1798234200000,
+    "title": "For the Love of Kitchens",
+    "desc": "A talented team of artisans creates beautiful bespoke kitchens and traditional furnishings for clients from its historic 16th-century watermill workshop in the English countryside."
+  },
+  {
+    "start": "21:30",
+    "stop": "22:30",
+    "channel": "TLC.in",
+    "channelId": "TLC.in",
+    "channelName": "TLC",
+    "startTs": 1798234200000,
+    "stopTs": 1798237800000,
+    "title": "Say Yes To The Dress",
+    "desc": "After a flood damages the wedding plans, Randy steps in to help Kelli recover what she can and bring the celebration back together before the big day."
+  },
+  {
+    "start": "22:30",
+    "stop": "23:00",
+    "channel": "TLC.in",
+    "channelId": "TLC.in",
+    "channelName": "TLC",
+    "startTs": 1798237800000,
+    "stopTs": 1798239600000,
+    "title": "Artfully Designed",
     "desc": "Three artists take an art-forward approach to creating beautifully curated spaces for their clients."
+  },
+  {
+    "start": "23:00",
+    "stop": "23:30",
+    "channel": "TLC.in",
+    "channelId": "TLC.in",
+    "channelName": "TLC",
+    "startTs": 1798239600000,
+    "stopTs": 1798241400000,
+    "title": "Artfully Designed",
+    "desc": "Three artists take an art-forward approach to creating beautifully curated spaces for their clients."
+  },
+  {
+    "start": "23:30",
+    "stop": "00:30",
+    "channel": "TLC.in",
+    "channelId": "TLC.in",
+    "channelName": "TLC",
+    "startTs": 1798241400000,
+    "stopTs": 1798245000000,
+    "title": "Big Time Bake",
+    "desc": "Four bakers have only six hours to conjure spellbinding cookies, cupcakes and a showpiece cake inspired by magic. Which competitor will win a holiday?"
   },
   {
     "start": "00:30",
@@ -632,8 +621,8 @@
     "channel": "TLC.in",
     "channelId": "TLC.in",
     "channelName": "TLC",
-    "startTs": 1798158600000,
-    "stopTs": 1798162200000,
+    "startTs": 1798245000000,
+    "stopTs": 1798248600000,
     "title": "Restaurant: Impossible",
     "desc": "Robert Irvine heads to T. Phillip&apos;s Alehouse and Grill in Glendora, CA, and finds a restaurant that looks more like a dive bar."
   },
@@ -643,8 +632,8 @@
     "channel": "TLC.in",
     "channelId": "TLC.in",
     "channelName": "TLC",
-    "startTs": 1798162200000,
-    "stopTs": 1798165800000,
+    "startTs": 1798248600000,
+    "stopTs": 1798252200000,
     "title": "Say Yes To The Dress",
     "desc": "After a flood damages the wedding plans, Randy steps in to help Kelli recover what she can and bring the celebration back together before the big day."
   },
@@ -654,8 +643,8 @@
     "channel": "TLC.in",
     "channelId": "TLC.in",
     "channelName": "TLC",
-    "startTs": 1798165800000,
-    "stopTs": 1798169400000,
+    "startTs": 1798252200000,
+    "stopTs": 1798255800000,
     "title": "Harry Potter: Wizards Of Baking",
     "desc": "Professional bakers create edible showpieces on the sets where Harry Potter&apos;s journey was filmed."
   },
@@ -665,8 +654,8 @@
     "channel": "TLC.in",
     "channelId": "TLC.in",
     "channelName": "TLC",
-    "startTs": 1798169400000,
-    "stopTs": 1798173000000,
+    "startTs": 1798255800000,
+    "stopTs": 1798259400000,
     "title": "For the Love of Kitchens",
     "desc": "Talented professionals showcase exquisite English craftsmanship, transforming historical kitchens and homes into breathtaking, functional spaces filled with timeless architectural beauty and style."
   },
@@ -676,8 +665,8 @@
     "channel": "TLC.in",
     "channelId": "TLC.in",
     "channelName": "TLC",
-    "startTs": 1798173000000,
-    "stopTs": 1798176600000,
+    "startTs": 1798259400000,
+    "stopTs": 1798263000000,
     "title": "Say Yes To The Dress",
     "desc": "After a flood damages the wedding plans, Randy steps in to help Kelli recover what she can and bring the celebration back together before the big day."
   }
