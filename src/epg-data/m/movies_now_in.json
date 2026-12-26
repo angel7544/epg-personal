@@ -1,267 +1,157 @@
 [
   {
-    "start": "03:04",
-    "stop": "04:34",
+    "start": "02:33",
+    "stop": "04:22",
     "channel": "MoviesNow.in",
     "channelId": "MoviesNow.in",
     "channelName": "Movies Now HD",
-    "startTs": 1798167840000,
-    "stopTs": 1798173240000,
-    "title": "Shrek the Third",
-    "desc": "After King Harold&apos;s death, Shrek looks for Arthur, but Prince Charming plots to take over."
-  },
-  {
-    "start": "04:34",
-    "stop": "06:15",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "Movies Now HD",
-    "startTs": 1798173240000,
-    "stopTs": 1798179300000,
-    "title": "Ted",
-    "desc": "A man has to decide whether he wants to live with his living teddy bear or his girlfriend."
-  },
-  {
-    "start": "04:40",
-    "stop": "06:20",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "MOVIES NOW",
-    "startTs": 1798173600000,
-    "stopTs": 1798179600000,
-    "title": "Ted",
-    "desc": "A boy,s favorite toy becomes the man,s biggest liability."
-  },
-  {
-    "start": "06:15",
-    "stop": "07:51",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "Movies Now HD",
-    "startTs": 1798179300000,
-    "stopTs": 1798185060000,
-    "title": "The Angry Birds Movie 2",
-    "desc": "After years of fighting, the birds and the pigs work together against a common enemy."
-  },
-  {
-    "start": "06:20",
-    "stop": "07:55",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "MOVIES NOW",
-    "startTs": 1798179600000,
-    "stopTs": 1798185300000,
-    "title": "The Angry Birds Movie 2",
-    "desc": "The flightless birds and scheming green pigs take their feud to the next level."
-  },
-  {
-    "start": "07:51",
-    "stop": "09:24",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "Movies Now HD",
-    "startTs": 1798185060000,
-    "stopTs": 1798190640000,
-    "title": "Despicable Me",
-    "desc": "A supervillain&apos;s plan to steal the moon is upended by three young orphans."
-  },
-  {
-    "start": "07:55",
-    "stop": "09:25",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "MOVIES NOW",
-    "startTs": 1798185300000,
-    "stopTs": 1798190700000,
-    "title": "Despicable Me",
-    "desc": "When a criminal mastermind uses a trio of orphan girls as pawns for a grand scheme, he finds their love is profoundly changing him for the better."
-  },
-  {
-    "start": "09:24",
-    "stop": "10:53",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "Movies Now HD",
-    "startTs": 1798190640000,
-    "stopTs": 1798195980000,
-    "title": "Kung Fu Panda",
-    "desc": "Po and the Furious Five fight against the inimical forces in the Valley of Peace."
-  },
-  {
-    "start": "09:25",
-    "stop": "10:55",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "MOVIES NOW",
-    "startTs": 1798190700000,
-    "stopTs": 1798196100000,
-    "title": "Kung Fu Panda",
-    "desc": "The Dragon Warrior has to clash against the savage Tai Lung as China&apos;s fate hangs in the balance. However, the Dragon Warrior mantle is supposedly mistaken to be bestowed upon an obese panda who is a"
-  },
-  {
-    "start": "10:53",
-    "stop": "13:00",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "Movies Now HD",
-    "startTs": 1798195980000,
-    "stopTs": 1798203600000,
-    "title": "Top Gun: Maverick",
-    "desc": "Maverick strives to mentor a group of Top Gun graduates while battling his demons."
-  },
-  {
-    "start": "10:55",
-    "stop": "13:00",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "MOVIES NOW",
-    "startTs": 1798196100000,
-    "stopTs": 1798203600000,
-    "title": "Top Gun: Maverick",
-    "desc": "Maverick, a top naval aviator, faces past ghosts as he guides TOP GUN&apos;s elite graduates on a mission requiring ultimate sacrifice."
-  },
-  {
-    "start": "13:00",
-    "stop": "15:15",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "Movies Now HD",
-    "startTs": 1798203600000,
-    "stopTs": 1798211700000,
-    "title": "The Amazing Spider-Man 2",
-    "desc": "Peter Parker battles new enemies and reunites with his childhood friend, Harry Osborn."
-  },
-  {
-    "start": "15:15",
-    "stop": "17:20",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "Movies Now HD",
-    "startTs": 1798211700000,
-    "stopTs": 1798219200000,
-    "title": "Godzilla: King of the Monsters",
-    "desc": "The almighty Godzilla is called upon to defeat a monster bent on destroying the world."
-  },
-  {
-    "start": "17:20",
-    "stop": "18:58",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "Movies Now HD",
-    "startTs": 1798219200000,
-    "stopTs": 1798225080000,
-    "title": "Tom & Jerry",
-    "desc": "Tom goes after his rival Jerry, who has taken refuge in a fancy hotel hosting a wedding."
-  },
-  {
-    "start": "18:55",
-    "stop": "22:30",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "MOVIES NOW",
-    "startTs": 1798224900000,
-    "stopTs": 1798237800000,
-    "title": "The Dyatlov Pass Incident",
-    "desc": "A group of students go to the location of the infamous Dyatlov pass incident to make a documentary, but things take a turn for the worse as the secret of what happened there is revealed."
-  },
-  {
-    "start": "18:58",
-    "stop": "21:30",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "Movies Now HD",
-    "startTs": 1798225080000,
-    "stopTs": 1798234200000,
-    "title": "The Dyatlov Pass Incident",
-    "desc": "Five students go to site of the infamous Dyatlov pass incident to make a documentary."
-  },
-  {
-    "start": "21:30",
-    "stop": "00:30",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "Movies Now HD",
-    "startTs": 1798234200000,
-    "stopTs": 1798245000000,
-    "title": "Movie",
-    "desc": "Bringing the best in cinema."
-  },
-  {
-    "start": "22:30",
-    "stop": "00:30",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "MOVIES NOW",
-    "startTs": 1798237800000,
-    "stopTs": 1798245000000,
-    "title": "Movie",
-    "desc": "The name of the movie is yet to be announced by the channel."
-  },
-  {
-    "start": "00:30",
-    "stop": "03:30",
-    "channel": "MoviesNow.in",
-    "channelId": "MoviesNow.in",
-    "channelName": "Movies Now HD",
-    "startTs": 1798245000000,
-    "stopTs": 1798255800000,
-    "title": "Movie",
-    "desc": "Bringing the best in cinema."
+    "startTs": 1798252380000,
+    "stopTs": 1798258920000,
+    "title": "The Lost City",
+    "desc": "Loretta Sage, a novelist, faces real-life peril when abducted by a billionaire."
   },
   {
     "start": "03:30",
     "stop": "06:30",
     "channel": "MoviesNow.in",
     "channelId": "MoviesNow.in",
-    "channelName": "Movies Now HD",
+    "channelName": "MOVIES NOW",
     "startTs": 1798255800000,
     "stopTs": 1798266600000,
     "title": "Movie",
-    "desc": "Bringing the best in cinema."
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "04:22",
+    "stop": "06:08",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798258920000,
+    "stopTs": 1798265280000,
+    "title": "My Soul to Take",
+    "desc": "On the night a serial killer dies, seven babies are born. Seventeen years later, as they die one by one, they race to discover if the killer&apos;s soul has returned."
+  },
+  {
+    "start": "06:08",
+    "stop": "07:37",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798265280000,
+    "stopTs": 1798270620000,
+    "title": "Minions 3D",
+    "desc": "Three minions embark on an adventure to find a new master. Chaos erupt when they decide to serve Scarlett Overkill, a super-villain who ploys to rule the world."
   },
   {
     "start": "06:30",
     "stop": "09:30",
     "channel": "MoviesNow.in",
     "channelId": "MoviesNow.in",
-    "channelName": "Movies Now HD",
+    "channelName": "MOVIES NOW",
     "startTs": 1798266600000,
     "stopTs": 1798277400000,
     "title": "Movie",
-    "desc": "Bringing the best in cinema."
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "07:37",
+    "stop": "09:40",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798270620000,
+    "stopTs": 1798278000000,
+    "title": "How to Train Your Dragon: The IMAX 2D Experience",
+    "desc": "In a world where Vikings and dragons are sworn enemies, a young Viking, Hiccup, saves and befriends a dragon, Toothless, defying generations of hatred between their species."
   },
   {
     "start": "09:30",
     "stop": "12:30",
     "channel": "MoviesNow.in",
     "channelId": "MoviesNow.in",
-    "channelName": "Movies Now HD",
+    "channelName": "MOVIES NOW",
     "startTs": 1798277400000,
     "stopTs": 1798288200000,
     "title": "Movie",
-    "desc": "Bringing the best in cinema."
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "09:40",
+    "stop": "11:28",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798278000000,
+    "stopTs": 1798284480000,
+    "title": "Godzilla vs. Kong",
+    "desc": "King Kong is transported out of his containment zone after Godzilla resurfaces and creates mayhem. Humans need his help to reach Hollow Earth and find a way to subdue the king of the monsters."
+  },
+  {
+    "start": "11:28",
+    "stop": "13:12",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798284480000,
+    "stopTs": 1798290720000,
+    "title": "The Mummy",
+    "desc": "An ancient princess is awakened from her crypt beneath the desert, bringing with her malevolence grown over millennia and terrors that defy human comprehension."
   },
   {
     "start": "12:30",
     "stop": "15:30",
     "channel": "MoviesNow.in",
     "channelId": "MoviesNow.in",
-    "channelName": "Movies Now HD",
+    "channelName": "MOVIES NOW",
     "startTs": 1798288200000,
     "stopTs": 1798299000000,
     "title": "Movie",
-    "desc": "Bringing the best in cinema."
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "13:12",
+    "stop": "15:15",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798290720000,
+    "stopTs": 1798298100000,
+    "title": "Now You See Me: The Second Act",
+    "desc": "Dylan secretly guides the Horsemen as they reappear with a bold plan, only to be drawn into a tech billionaire&apos;s twisted scheme involving a powerful data chip."
+  },
+  {
+    "start": "15:15",
+    "stop": "16:52",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798298100000,
+    "stopTs": 1798303920000,
+    "title": "Doom",
+    "desc": "Space Marines travel to Mars to inspect a remote research base. Consequently, lethal killing machines launch a devastating ambush."
   },
   {
     "start": "15:30",
     "stop": "18:30",
     "channel": "MoviesNow.in",
     "channelId": "MoviesNow.in",
-    "channelName": "Movies Now HD",
+    "channelName": "MOVIES NOW",
     "startTs": 1798299000000,
     "stopTs": 1798309800000,
     "title": "Movie",
-    "desc": "Bringing the best in cinema."
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "16:52",
+    "stop": "19:08",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798303920000,
+    "stopTs": 1798312080000,
+    "title": "Hunger Games 2",
+    "desc": "After their victory in the 74th Hunger Games, Katniss and Peeta must participate in the 75th Annual Hunger Games, featuring all its previous winners."
   },
   {
     "start": "18:30",
@@ -275,6 +165,28 @@
     "desc": "The name of the movie is yet to be announced by the channel."
   },
   {
+    "start": "19:08",
+    "stop": "20:38",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798312080000,
+    "stopTs": 1798317480000,
+    "title": "Force of Execution",
+    "desc": "A gangster, who seeks to retire from the life of crime, faces a threat when an upcoming rival challenges his authority. He then decides to take help from a trustworthy former apprentice."
+  },
+  {
+    "start": "20:38",
+    "stop": "22:10",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798317480000,
+    "stopTs": 1798323000000,
+    "title": "Recoil",
+    "desc": "When his family is killed by a notorious gang, Ryan Varett, a former police officer, suits up to seek revenge against the perpetrators."
+  },
+  {
     "start": "21:30",
     "stop": "00:30",
     "channel": "MoviesNow.in",
@@ -284,6 +196,50 @@
     "stopTs": 1798331400000,
     "title": "Movie",
     "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "22:10",
+    "stop": "22:17",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798323000000,
+    "stopTs": 1798323420000,
+    "title": "Yashraj Mukhate; The Love Laugh Live Show",
+    "desc": "The host invites prominent personalities and engages them in candid conversations about their personal and professional lives."
+  },
+  {
+    "start": "22:17",
+    "stop": "22:27",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798323420000,
+    "stopTs": 1798324020000,
+    "title": "Zakir Khan; The Love Laugh Live Show",
+    "desc": "The host invites prominent personalities and engages them in candid conversations about their personal and professional lives."
+  },
+  {
+    "start": "22:27",
+    "stop": "00:01",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798324020000,
+    "stopTs": 1798329660000,
+    "title": "Hours",
+    "desc": "Nolan Hayes faces challenges to keep Abigail, his newborn daughter who is on a ventilator, alive when Hurricane Katrina impacts the functionality and electricity of the hospital."
+  },
+  {
+    "start": "00:01",
+    "stop": "01:32",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798329660000,
+    "stopTs": 1798335120000,
+    "title": "Lady Bloodfight",
+    "desc": "Jane, an American girl travelling in Hong Kong, gets into a physical altercation with three robbers where she defends herself. A martial artist, who observes the event, trains her for a competition."
   },
   {
     "start": "00:30",
@@ -297,6 +253,17 @@
     "desc": "The name of the movie is yet to be announced by the channel."
   },
   {
+    "start": "01:32",
+    "stop": "04:04",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798335120000,
+    "stopTs": 1798344240000,
+    "title": "Dune: The IMAX 2D Experience",
+    "desc": "Paul, the young scion of House Atreides, faces troubling visions of the future. Meanwhile, his family fights to gain control over Arrakis, the only source of the valuable spice melange."
+  },
+  {
     "start": "03:30",
     "stop": "06:30",
     "channel": "MoviesNow.in",
@@ -304,6 +271,215 @@
     "channelName": "MOVIES NOW",
     "startTs": 1798342200000,
     "stopTs": 1798353000000,
+    "title": "Movie",
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "04:04",
+    "stop": "05:42",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798344240000,
+    "stopTs": 1798350120000,
+    "title": "Despicable Me 2",
+    "desc": "When a new criminal comes to town, the Anti-Villain League seeks out Gru in order to fight him off. Despite his initial refusal, Gru eventually agrees after his aide goes back to his evil ways."
+  },
+  {
+    "start": "05:42",
+    "stop": "07:46",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798350120000,
+    "stopTs": 1798357560000,
+    "title": "Spider-Man 2",
+    "desc": "After losing his job, lover and his powers, Peter Parker feels dissatisfied with his life. Soon, amidst all this chaos, he also has to fight Doctor Octavius who poses a threat to the New York."
+  },
+  {
+    "start": "06:30",
+    "stop": "09:30",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "MOVIES NOW",
+    "startTs": 1798353000000,
+    "stopTs": 1798363800000,
+    "title": "Movie",
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "07:46",
+    "stop": "09:42",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798357560000,
+    "stopTs": 1798364520000,
+    "title": "Jumanji: Welcome to the Jungle: With Gag Reel",
+    "desc": "Four teens are transported into a magical jungle game, becoming adult avatars and must navigate challenges to return home safely."
+  },
+  {
+    "start": "09:30",
+    "stop": "12:30",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "MOVIES NOW",
+    "startTs": 1798363800000,
+    "stopTs": 1798374600000,
+    "title": "Movie",
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "09:42",
+    "stop": "11:47",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798364520000,
+    "stopTs": 1798372020000,
+    "title": "The Mummy Returns",
+    "desc": "An Egyptologist is caught in the crossfire when a sinister cult resurrects the mummified body of an evil priest. The group then aims to use his ancient power to defeat a legendary warrior."
+  },
+  {
+    "start": "11:47",
+    "stop": "13:28",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798372020000,
+    "stopTs": 1798378080000,
+    "title": "Rambo III: Ultimate Edition",
+    "desc": "When his former superior, Colonel Samuel, asks him to join him on a special mission in Afghanistan, Rambo declines. However, when he is held hostage and tortured, Rambo decides to step in."
+  },
+  {
+    "start": "12:30",
+    "stop": "15:30",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "MOVIES NOW",
+    "startTs": 1798374600000,
+    "stopTs": 1798385400000,
+    "title": "Movie",
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "13:28",
+    "stop": "15:15",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798378080000,
+    "stopTs": 1798384500000,
+    "title": "Godzilla vs. Kong",
+    "desc": "King Kong is transported out of his containment zone after Godzilla resurfaces and creates mayhem. Humans need his help to reach Hollow Earth and find a way to subdue the king of the monsters."
+  },
+  {
+    "start": "15:15",
+    "stop": "17:00",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798384500000,
+    "stopTs": 1798390800000,
+    "title": "The Ice Road",
+    "desc": "A rescue team embarks on a perilous journey across treacherous thawing ice to save survivors trapped in a collapsed northern diamond mine."
+  },
+  {
+    "start": "15:30",
+    "stop": "18:49",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "MOVIES NOW",
+    "startTs": 1798385400000,
+    "stopTs": 1798397340000,
+    "title": "Movie",
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "17:00",
+    "stop": "18:50",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "Movies Now HD",
+    "startTs": 1798390800000,
+    "stopTs": 1798397400000,
+    "title": "The Lost City",
+    "desc": "Loretta Sage, a novelist, faces real-life peril when abducted by a billionaire."
+  },
+  {
+    "start": "18:49",
+    "stop": "20:22",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "MOVIES NOW",
+    "startTs": 1798397340000,
+    "stopTs": 1798402920000,
+    "title": "Movie",
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "20:22",
+    "stop": "22:15",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "MOVIES NOW",
+    "startTs": 1798402920000,
+    "stopTs": 1798409700000,
+    "title": "Movie",
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "22:15",
+    "stop": "23:34",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "MOVIES NOW",
+    "startTs": 1798409700000,
+    "stopTs": 1798414440000,
+    "title": "Movie",
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "23:34",
+    "stop": "01:06",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "MOVIES NOW",
+    "startTs": 1798414440000,
+    "stopTs": 1798419960000,
+    "title": "Movie",
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "01:06",
+    "stop": "02:20",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "MOVIES NOW",
+    "startTs": 1798419960000,
+    "stopTs": 1798424400000,
+    "title": "Movie",
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "02:20",
+    "stop": "03:48",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "MOVIES NOW",
+    "startTs": 1798424400000,
+    "stopTs": 1798429680000,
+    "title": "Movie",
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "03:48",
+    "stop": "05:21",
+    "channel": "MoviesNow.in",
+    "channelId": "MoviesNow.in",
+    "channelName": "MOVIES NOW",
+    "startTs": 1798429680000,
+    "stopTs": 1798435260000,
     "title": "Movie",
     "desc": "The name of the movie is yet to be announced by the channel."
   }
