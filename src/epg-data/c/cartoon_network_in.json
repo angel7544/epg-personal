@@ -1,597 +1,25 @@
 [
   {
-    "start": "04:00",
-    "stop": "05:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798430400000,
-    "stopTs": 1798434000000,
-    "title": "Teen Titans Go! Spl 1 - Dc Superheroes Vs Teen Titans Go",
-    "desc": "Robin, Cyborg, Starfire, Raven, and Beast Boy quit crime-fighting, but things don&apos;t go as planned."
-  },
-  {
-    "start": "04:30",
-    "stop": "05:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
-    "startTs": 1798432200000,
-    "stopTs": 1798435800000,
-    "title": "Teen Titans Go",
-    "desc": "This series hilariously explores the everyday lives of teen superheroes, revealing the challenges and laughs that come when they hang up their capes and navigate life as ordinary kids."
-  },
-  {
-    "start": "05:00",
-    "stop": "05:15",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798434000000,
-    "stopTs": 1798434900000,
-    "title": "Larva In Mars",
-    "desc": "After landing on Mars following a humorous misadventure, the friendly Red and Yellow encounter curious extraterrestrial Martians and uncover a deeply disturbing secret."
-  },
-  {
     "start": "05:15",
     "stop": "05:45",
     "channel": "CartoonNetwork.in",
     "channelId": "CartoonNetwork.in",
     "channelName": "Cartoon Network",
-    "startTs": 1798434900000,
-    "stopTs": 1798436700000,
-    "title": "Larva Family",
-    "desc": "The growing caterpillar family faces a hilarious crash course in parenting and gross-out situations after Red and Yellow welcome a new baby caterpillar into their home."
-  },
-  {
-    "start": "05:30",
-    "stop": "06:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
-    "startTs": 1798435800000,
-    "stopTs": 1798439400000,
-    "title": "Teen Titans Go",
-    "desc": "This series hilariously explores the everyday lives of teen superheroes, revealing the challenges and laughs that come when they hang up their capes and navigate life as ordinary kids."
-  },
-  {
-    "start": "05:45",
-    "stop": "06:10",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798436700000,
-    "stopTs": 1798438200000,
-    "title": "Larva",
-    "desc": "Follow Yellow and Red, two best-friend larvae, as they embark on fun adventures together. Through playful mischief, silly squabbles and laughter, they turn everyday moments into exciting experiences."
-  },
-  {
-    "start": "06:10",
-    "stop": "06:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798438200000,
-    "stopTs": 1798439400000,
-    "title": "Larva",
-    "desc": "Follow Yellow and Red, two best-friend larvae, as they embark on fun adventures together. Through playful mischief, silly squabbles and laughter, they turn everyday moments into exciting experiences."
-  },
-  {
-    "start": "06:30",
-    "stop": "06:50",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798439400000,
-    "stopTs": 1798440600000,
-    "title": "Larva",
-    "desc": "Follow Yellow and Red, two best-friend larvae, as they embark on fun adventures together. Through playful mischief, silly squabbles and laughter, they turn everyday moments into exciting experiences."
-  },
-  {
-    "start": "06:50",
-    "stop": "07:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798440600000,
-    "stopTs": 1798441200000,
-    "title": "Larva",
-    "desc": "Follow Yellow and Red, two best-friend larvae, as they embark on fun adventures together. Through playful mischief, silly squabbles and laughter, they turn everyday moments into exciting experiences."
-  },
-  {
-    "start": "07:00",
-    "stop": "09:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798441200000,
-    "stopTs": 1798448400000,
-    "title": "The Jungle Book",
-    "desc": "Raised in the jungle by wolves, a young boy named Mowgli relies on a protective panther and bear to escape the clutches of a threatening tiger named Shere Khan."
-  },
-  {
-    "start": "07:30",
-    "stop": "08:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
-    "startTs": 1798443000000,
-    "stopTs": 1798446600000,
-    "title": "We Bare Bears",
-    "desc": "Grizz, Panda, and Ice Bear embark on a wild adventure from a train track mishap to chaos in San Francisco, ultimately escaping danger and finding community as heroes."
-  },
-  {
-    "start": "08:30",
-    "stop": "09:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
-    "startTs": 1798446600000,
-    "stopTs": 1798450200000,
-    "title": "We Bare Bears",
-    "desc": "Grizz, Panda, and Ice Bear embark on a wild adventure from a train track mishap to chaos in San Francisco, ultimately escaping danger and finding community as heroes."
-  },
-  {
-    "start": "09:00",
-    "stop": "09:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798448400000,
-    "stopTs": 1798450200000,
-    "title": "Teen Titans Go",
-    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
-  },
-  {
-    "start": "09:30",
-    "stop": "10:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798450200000,
-    "stopTs": 1798452000000,
-    "title": "Teen Titans Go",
-    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
-  },
-  {
-    "start": "10:00",
-    "stop": "11:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798452000000,
-    "stopTs": 1798455600000,
-    "title": "Teen Titans Go",
-    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
-  },
-  {
-    "start": "10:30",
-    "stop": "11:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
-    "startTs": 1798453800000,
-    "stopTs": 1798457400000,
-    "title": "Regular Show",
-    "desc": "A blue jay named Mordecai and a raccoon named Rigby work as groundskeepers at a local park and get into surreal misadventures."
-  },
-  {
-    "start": "11:00",
-    "stop": "12:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798455600000,
-    "stopTs": 1798459200000,
-    "title": "Teen Titans Go",
-    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
-  },
-  {
-    "start": "11:30",
-    "stop": "12:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
-    "startTs": 1798457400000,
-    "stopTs": 1798461000000,
-    "title": "Teen Titans Go",
-    "desc": "This series hilariously explores the everyday lives of teen superheroes, revealing the challenges and laughs that come when they hang up their capes and navigate life as ordinary kids."
-  },
-  {
-    "start": "12:00",
-    "stop": "12:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798459200000,
-    "stopTs": 1798461000000,
-    "title": "Teen Titans Go",
-    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
-  },
-  {
-    "start": "12:30",
-    "stop": "13:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798461000000,
-    "stopTs": 1798462800000,
-    "title": "Teen Titans Go",
-    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
-  },
-  {
-    "start": "13:00",
-    "stop": "13:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798462800000,
-    "stopTs": 1798464600000,
-    "title": "Teen Titans Go",
-    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
-  },
-  {
-    "start": "13:30",
-    "stop": "14:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798464600000,
-    "stopTs": 1798466400000,
-    "title": "Teen Titans Go",
-    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
-  },
-  {
-    "start": "14:00",
-    "stop": "15:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798466400000,
-    "stopTs": 1798470000000,
-    "title": "Teen Titans Go",
-    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
-  },
-  {
-    "start": "14:30",
-    "stop": "16:00",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
-    "startTs": 1798468200000,
-    "stopTs": 1798473600000,
-    "title": "We Bare Bears",
-    "desc": "Grizz, Panda, and Ice Bear embark on a wild adventure from a train track mishap to chaos in San Francisco, ultimately escaping danger and finding community as heroes."
-  },
-  {
-    "start": "15:00",
-    "stop": "15:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798470000000,
-    "stopTs": 1798471800000,
-    "title": "Teen Titans Go",
-    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
-  },
-  {
-    "start": "15:30",
-    "stop": "16:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798471800000,
-    "stopTs": 1798473600000,
-    "title": "Looney Tunes Cartoons",
-    "desc": "A compilation of the misadventures of the various classic Looney Tunes characters such as Bugs Bunny, Daffy Duck, Porky Pig and more."
-  },
-  {
-    "start": "16:00",
-    "stop": "16:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798473600000,
-    "stopTs": 1798475400000,
-    "title": "Looney Tunes Cartoons",
-    "desc": "A compilation of the misadventures of the various classic Looney Tunes characters such as Bugs Bunny, Daffy Duck, Porky Pig and more."
-  },
-  {
-    "start": "16:30",
-    "stop": "17:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798475400000,
-    "stopTs": 1798477200000,
-    "title": "Looney Tunes Cartoons",
-    "desc": "A compilation of the misadventures of the various classic Looney Tunes characters such as Bugs Bunny, Daffy Duck, Porky Pig and more."
-  },
-  {
-    "start": "16:45",
-    "stop": "17:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
-    "startTs": 1798476300000,
-    "stopTs": 1798479000000,
-    "title": "Dragon Ball Super",
-    "desc": "The Red Ribbon Army is back, and they&apos;re not alone! Goku faces off against two new androids, bringing old rivalries and epic battles back to life. Let the showdown begin!"
-  },
-  {
-    "start": "17:00",
-    "stop": "17:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798477200000,
-    "stopTs": 1798479000000,
-    "title": "New Looney Tunes",
-    "desc": "Bugs Bunny returns with other beloved Looney Tunes characters in a collection of hilarious new comedy shorts, featuring their iconic personalities, playful antics and entertaining adventures."
-  },
-  {
-    "start": "17:30",
-    "stop": "18:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798479000000,
-    "stopTs": 1798480800000,
-    "title": "New Looney Tunes",
-    "desc": "Bugs Bunny returns with other beloved Looney Tunes characters in a collection of hilarious new comedy shorts, featuring their iconic personalities, playful antics and entertaining adventures."
-  },
-  {
-    "start": "18:00",
-    "stop": "19:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798480800000,
-    "stopTs": 1798484400000,
-    "title": "We Bare Bears",
-    "desc": "Three bear brothers do whatever they can to be a part of human society by doing what everyone around them does."
-  },
-  {
-    "start": "18:30",
-    "stop": "19:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
-    "startTs": 1798482600000,
-    "stopTs": 1798486200000,
-    "title": "Ben 10",
-    "desc": "Ten-year-old Ben discovers a device named the Omnitrix. The device allows him to transform into 10 different alien forms replete with superpowers."
-  },
-  {
-    "start": "19:00",
-    "stop": "20:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798484400000,
-    "stopTs": 1798489800000,
-    "title": "We Bare Bears",
-    "desc": "Three bear brothers do whatever they can to be a part of human society by doing what everyone around them does."
-  },
-  {
-    "start": "19:30",
-    "stop": "20:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
-    "startTs": 1798486200000,
-    "stopTs": 1798489800000,
-    "title": "Ben 10",
-    "desc": "Ten-year-old Ben discovers a device named the Omnitrix. The device allows him to transform into 10 different alien forms replete with superpowers."
-  },
-  {
-    "start": "20:30",
-    "stop": "21:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798489800000,
-    "stopTs": 1798493400000,
-    "title": "Mechamato",
-    "desc": "After a mysterious spaceship crash landed on Earth, Amato comes across a powerful robot, MechaBot. He can now utilize its unique ability to Mechanize everyday objects into high-tech devices."
-  },
-  {
-    "start": "21:30",
-    "stop": "22:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798493400000,
-    "stopTs": 1798497000000,
-    "title": "Mechamato",
-    "desc": "After a mysterious spaceship crash landed on Earth, Amato comes across a powerful robot, MechaBot. He can now utilize its unique ability to Mechanize everyday objects into high-tech devices."
-  },
-  {
-    "start": "22:30",
-    "stop": "23:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798497000000,
-    "stopTs": 1798500600000,
-    "title": "Mechamato",
-    "desc": "After a mysterious spaceship crash landed on Earth, Amato comes across a powerful robot, MechaBot. He can now utilize its unique ability to Mechanize everyday objects into high-tech devices."
-  },
-  {
-    "start": "23:30",
-    "stop": "00:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798500600000,
-    "stopTs": 1798504200000,
-    "title": "We Bare Bears",
-    "desc": "Three bear brothers do whatever they can to be a part of human society by doing what everyone around them does."
-  },
-  {
-    "start": "00:30",
-    "stop": "01:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798504200000,
-    "stopTs": 1798507800000,
-    "title": "We Bare Bears",
-    "desc": "Three bear brothers do whatever they can to be a part of human society by doing what everyone around them does."
-  },
-  {
-    "start": "01:30",
-    "stop": "02:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798507800000,
-    "stopTs": 1798509600000,
-    "title": "Lamput",
-    "desc": "A clever orange nutcase, Lamput, escapes from a hidden laboratory, thus sending scientists Slim Doc and Fat Doc in a frenzy as they try hard to capture him. However, Lamput always manages to escape."
-  },
-  {
-    "start": "02:00",
-    "stop": "02:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798509600000,
-    "stopTs": 1798511400000,
-    "title": "Lamput",
-    "desc": "A clever orange nutcase, Lamput, escapes from a hidden laboratory, thus sending scientists Slim Doc and Fat Doc in a frenzy as they try hard to capture him. However, Lamput always manages to escape."
-  },
-  {
-    "start": "02:30",
-    "stop": "03:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798511400000,
-    "stopTs": 1798513200000,
-    "title": "Lamput",
-    "desc": "A clever orange nutcase, Lamput, escapes from a hidden laboratory, thus sending scientists Slim Doc and Fat Doc in a frenzy as they try hard to capture him. However, Lamput always manages to escape."
-  },
-  {
-    "start": "03:00",
-    "stop": "03:15",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798513200000,
-    "stopTs": 1798514100000,
-    "title": "Larva",
-    "desc": "Follow Yellow and Red, two best-friend larvae, as they embark on fun adventures together. Through playful mischief, silly squabbles and laughter, they turn everyday moments into exciting experiences."
-  },
-  {
-    "start": "03:15",
-    "stop": "03:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798514100000,
-    "stopTs": 1798515000000,
-    "title": "Larva",
-    "desc": "Follow Yellow and Red, two best-friend larvae, as they embark on fun adventures together. Through playful mischief, silly squabbles and laughter, they turn everyday moments into exciting experiences."
-  },
-  {
-    "start": "03:30",
-    "stop": "03:50",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798515000000,
-    "stopTs": 1798516200000,
-    "title": "Larva Island",
-    "desc": "Two mischievous larva living on a tropical island stumble into hilarious adventures, facing food battles, quirky friends and wild survival challenges at every turn."
-  },
-  {
-    "start": "03:50",
-    "stop": "04:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798516200000,
-    "stopTs": 1798516800000,
-    "title": "Larva",
-    "desc": "Follow Yellow and Red, two best-friend larvae, as they embark on fun adventures together. Through playful mischief, silly squabbles and laughter, they turn everyday moments into exciting experiences."
-  },
-  {
-    "start": "04:00",
-    "stop": "04:10",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798516800000,
-    "stopTs": 1798517400000,
-    "title": "Larva",
-    "desc": "Follow Yellow and Red, two best-friend larvae, as they embark on fun adventures together. Through playful mischief, silly squabbles and laughter, they turn everyday moments into exciting experiences."
-  },
-  {
-    "start": "04:10",
-    "stop": "04:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798517400000,
-    "stopTs": 1798518600000,
-    "title": "Om Nom Shorts",
-    "desc": "Om Nom, the candy-loving monster from Cut the Rope, mysteriously appears at a boy&apos;s doorstep, sparking the beginning of countless fun-filled adventures together."
-  },
-  {
-    "start": "04:30",
-    "stop": "04:50",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798518600000,
-    "stopTs": 1798519800000,
-    "title": "Om Nom Shorts",
-    "desc": "Om Nom, the candy-loving monster from Cut the Rope, mysteriously appears at a boy&apos;s doorstep, sparking the beginning of countless fun-filled adventures together."
-  },
-  {
-    "start": "04:50",
-    "stop": "05:15",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798519800000,
-    "stopTs": 1798521300000,
-    "title": "Om Nom Shorts",
-    "desc": "Om Nom, the candy-loving monster from Cut the Rope, mysteriously appears at a boy&apos;s doorstep, sparking the beginning of countless fun-filled adventures together."
-  },
-  {
-    "start": "05:00",
-    "stop": "05:15",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798520400000,
-    "stopTs": 1798521300000,
-    "title": "Lava in Mars",
-    "desc": ""
-  },
-  {
-    "start": "05:15",
-    "stop": "06:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
     "startTs": 1798521300000,
-    "stopTs": 1798524000000,
-    "title": "Maca & Roni",
-    "desc": "In this CGI 3D animated short film, Maca and Roni encounter unexpected adventures with a remarkable refrigerator, leading to fun, laughter and creative surprises."
+    "stopTs": 1798523100000,
+    "title": "Larva Family",
+    "desc": "Red and Yellow get a crash course in parenting when they take in a newborn caterpillar. They must learn to care for it."
   },
   {
     "start": "05:30",
     "stop": "06:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
     "startTs": 1798522200000,
     "stopTs": 1798525800000,
-    "title": "Teen Titans Go",
-    "desc": "This series hilariously explores the everyday lives of teen superheroes, revealing the challenges and laughs that come when they hang up their capes and navigate life as ordinary kids."
+    "title": "The Tom And Jerry Show",
+    "desc": "Tom, a house cat, embarks on his adventure of persistently pursuing his never-ending quest of laying his hands on the notorious mouse Jerry."
   },
   {
     "start": "05:45",
@@ -603,17 +31,6 @@
     "stopTs": 1798524600000,
     "title": "Larva",
     "desc": "Two curious little worms explore the objects that they daily come across in their world which is located under the ground."
-  },
-  {
-    "start": "06:00",
-    "stop": "06:30",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798524000000,
-    "stopTs": 1798525800000,
-    "title": "Movie",
-    "desc": "The name of the movie is yet to be announced by the channel."
   },
   {
     "start": "06:10",
@@ -628,14 +45,14 @@
   },
   {
     "start": "06:30",
-    "stop": "07:00",
+    "stop": "07:30",
     "channel": "CartoonNetwork.in",
     "channelId": "CartoonNetwork.in",
     "channelName": "Cartoon Network",
     "startTs": 1798525800000,
-    "stopTs": 1798527600000,
-    "title": "Movie",
-    "desc": "The name of the movie is yet to be announced by the channel."
+    "stopTs": 1798529400000,
+    "title": "Ekans - Snakes Awake",
+    "desc": "It&apos;s a story based in Metro, where a Superhero takes on the baddest villains using snake powers gifted to him by God of Snakes! More shows like this."
   },
   {
     "start": "06:50",
@@ -650,47 +67,36 @@
   },
   {
     "start": "07:00",
-    "stop": "08:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798527600000,
-    "stopTs": 1798531200000,
-    "title": "Movie",
-    "desc": "The name of the movie is yet to be announced by the channel."
-  },
-  {
-    "start": "07:30",
-    "stop": "08:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
-    "startTs": 1798529400000,
-    "stopTs": 1798533000000,
-    "title": "We Bare Bears",
-    "desc": "Grizz, Panda, and Ice Bear embark on a wild adventure from a train track mishap to chaos in San Francisco, ultimately escaping danger and finding community as heroes."
-  },
-  {
-    "start": "08:00",
     "stop": "09:00",
     "channel": "CartoonNetwork.in",
     "channelId": "CartoonNetwork.in",
     "channelName": "Cartoon Network",
-    "startTs": 1798531200000,
+    "startTs": 1798527600000,
     "stopTs": 1798534800000,
-    "title": "Movie",
-    "desc": "The name of the movie is yet to be announced by the channel."
+    "title": "The Jungle Book",
+    "desc": "Mowgli, who is raised by Akela&apos;s wolf pack, goes on daily adventures with his friends, Baloo and Bagheera. He tries to help many animals who are in danger."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798529400000,
+    "stopTs": 1798533000000,
+    "title": "Teen Titans Go!",
+    "desc": "The superheroes Robin, Cyborg, Starfire, Raven and Beast Boy love saving the world. But after they decide to stop fighting crime, things do not go as planned."
   },
   {
     "start": "08:30",
     "stop": "09:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
     "startTs": 1798533000000,
     "stopTs": 1798536600000,
-    "title": "We Bare Bears",
-    "desc": "Grizz, Panda, and Ice Bear embark on a wild adventure from a train track mishap to chaos in San Francisco, ultimately escaping danger and finding community as heroes."
+    "title": "Regular Show",
+    "desc": "Mordecai and Rigby get distracted while setting up chairs for a kids birthday party and unleash a monster that terrorizes the entire park."
   },
   {
     "start": "09:00",
@@ -700,41 +106,41 @@
     "channelName": "Cartoon Network",
     "startTs": 1798534800000,
     "stopTs": 1798536600000,
-    "title": "Teen Titans Go",
-    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
+    "title": "Teen Titans GO!",
+    "desc": "A group of quirky young heroes balance crime-fighting with everyday antics, facing silly challenges, unexpected adventures and humorous situations in their unconventional world."
   },
   {
     "start": "09:30",
-    "stop": "10:00",
+    "stop": "10:30",
     "channel": "CartoonNetwork.in",
     "channelId": "CartoonNetwork.in",
     "channelName": "Cartoon Network",
     "startTs": 1798536600000,
-    "stopTs": 1798538400000,
-    "title": "Teen Titans Go",
-    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
+    "stopTs": 1798540200000,
+    "title": "Adventure Time",
+    "desc": "A series of short stories all centered around the five senses, hosted by Pen Ward."
   },
   {
     "start": "10:00",
-    "stop": "12:00",
+    "stop": "11:00",
     "channel": "CartoonNetwork.in",
     "channelId": "CartoonNetwork.in",
     "channelName": "Cartoon Network",
     "startTs": 1798538400000,
-    "stopTs": 1798545600000,
-    "title": "Teen Titans Go",
-    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
+    "stopTs": 1798542000000,
+    "title": "Teen Titans GO!",
+    "desc": "A group of quirky young heroes balance crime-fighting with everyday antics, facing silly challenges, unexpected adventures and humorous situations in their unconventional world."
   },
   {
     "start": "10:30",
     "stop": "11:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
     "startTs": 1798540200000,
     "stopTs": 1798543800000,
-    "title": "Regular Show",
-    "desc": "A blue jay named Mordecai and a raccoon named Rigby work as groundskeepers at a local park and get into surreal misadventures."
+    "title": "We Bare Bears",
+    "desc": "Three bear brothers do whatever they can to be a part of human society by doing what everyone around them does."
   },
   {
     "start": "11:00",
@@ -750,13 +156,13 @@
   {
     "start": "11:30",
     "stop": "12:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
     "startTs": 1798543800000,
     "stopTs": 1798547400000,
-    "title": "Teen Titans Go",
-    "desc": "This series hilariously explores the everyday lives of teen superheroes, revealing the challenges and laughs that come when they hang up their capes and navigate life as ordinary kids."
+    "title": "Ben 10",
+    "desc": "Ten year old Ben, grandpa and cousin&apos;s summer of adventure takes an odd turn when Ben discovers a watch-like object."
   },
   {
     "start": "12:00",
@@ -766,19 +172,19 @@
     "channelName": "Cartoon Network",
     "startTs": 1798545600000,
     "stopTs": 1798547400000,
-    "title": "Teen Titans Go",
-    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
+    "title": "Teen Titans GO!",
+    "desc": "A group of quirky young heroes balance crime-fighting with everyday antics, facing silly challenges, unexpected adventures and humorous situations in their unconventional world."
   },
   {
     "start": "12:30",
-    "stop": "13:00",
+    "stop": "13:30",
     "channel": "CartoonNetwork.in",
     "channelId": "CartoonNetwork.in",
     "channelName": "Cartoon Network",
     "startTs": 1798547400000,
-    "stopTs": 1798549200000,
-    "title": "Teen Titans Go",
-    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
+    "stopTs": 1798551000000,
+    "title": "Roll No 21",
+    "desc": "Kansa returns as Kanishk to conquer and reign. Masking his cruel intentions under the disguise of being a principal of a school for orphans."
   },
   {
     "start": "13:00",
@@ -788,85 +194,85 @@
     "channelName": "Cartoon Network",
     "startTs": 1798549200000,
     "stopTs": 1798552800000,
-    "title": "Teen Titans Go",
-    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
+    "title": "Teen Titans GO!",
+    "desc": "A group of quirky young heroes balance crime-fighting with everyday antics, facing silly challenges, unexpected adventures and humorous situations in their unconventional world."
   },
   {
     "start": "13:30",
     "stop": "14:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
-    "startTs": 1798551000000,
-    "stopTs": 1798554600000,
-    "title": "We Bare Bears",
-    "desc": "Grizz, Panda, and Ice Bear embark on a wild adventure from a train track mishap to chaos in San Francisco, ultimately escaping danger and finding community as heroes."
-  },
-  {
-    "start": "14:00",
-    "stop": "14:30",
     "channel": "CartoonNetwork.in",
     "channelId": "CartoonNetwork.in",
     "channelName": "Cartoon Network",
-    "startTs": 1798552800000,
+    "startTs": 1798551000000,
     "stopTs": 1798554600000,
-    "title": "Teen Titans",
-    "desc": "An animated superhero series follows a team of young heroes juggling thrilling missions with humor and friendship, battling villains while learning teamwork, loyalty, and self-belief."
+    "title": "The Powerpuff Girls",
+    "desc": "The adventures of Blossom, Bubbles and Buttercup who with the help of their special powers protect the world from mad scientists, bank robbers and aliens."
   },
   {
-    "start": "14:30",
+    "start": "14:00",
     "stop": "15:00",
     "channel": "CartoonNetwork.in",
     "channelId": "CartoonNetwork.in",
     "channelName": "Cartoon Network",
-    "startTs": 1798554600000,
+    "startTs": 1798552800000,
     "stopTs": 1798556400000,
-    "title": "Teen Titans",
-    "desc": "An animated superhero series follows a team of young heroes juggling thrilling missions with humor and friendship, battling villains while learning teamwork, loyalty, and self-belief."
+    "title": "Teen Titans GO!",
+    "desc": "A group of quirky young heroes balance crime-fighting with everyday antics, facing silly challenges, unexpected adventures and humorous situations in their unconventional world."
+  },
+  {
+    "start": "14:30",
+    "stop": "15:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798554600000,
+    "stopTs": 1798558200000,
+    "title": "Ekans - Snakes Awake",
+    "desc": "It&apos;s a story based in Metro, where a Superhero takes on the baddest villains using snake powers gifted to him by God of Snakes! More shows like this."
   },
   {
     "start": "15:00",
-    "stop": "16:00",
+    "stop": "15:30",
     "channel": "CartoonNetwork.in",
     "channelId": "CartoonNetwork.in",
     "channelName": "Cartoon Network",
     "startTs": 1798556400000,
-    "stopTs": 1798560000000,
-    "title": "Teen Titans",
-    "desc": "An animated superhero series follows a team of young heroes juggling thrilling missions with humor and friendship, battling villains while learning teamwork, loyalty, and self-belief."
+    "stopTs": 1798558200000,
+    "title": "Teen Titans GO!",
+    "desc": "A group of quirky young heroes balance crime-fighting with everyday antics, facing silly challenges, unexpected adventures and humorous situations in their unconventional world."
   },
   {
     "start": "15:30",
-    "stop": "16:00",
-    "channel": "CartoonNetwork.in",
-    "channelId": "CartoonNetwork.in",
-    "channelName": "Cartoon Network",
-    "startTs": 1798558200000,
-    "stopTs": 1798560000000,
-    "title": "Looney Tunes Cartoons",
-    "desc": "Bugs Bunny, Daffy Duck, Porky Pig, Sylvester, Tweety, Road Runner and many others go through a series of funny misadventures."
-  },
-  {
-    "start": "16:00",
     "stop": "16:30",
     "channel": "CartoonNetwork.in",
     "channelId": "CartoonNetwork.in",
     "channelName": "Cartoon Network",
-    "startTs": 1798560000000,
+    "startTs": 1798558200000,
     "stopTs": 1798561800000,
-    "title": "Dragon Ball Super",
-    "desc": "Goku faces off against the God of Destruction, a powerful supernatural being, who is very eager to defeat him to fulfil a prophecy."
+    "title": "Gumball Ki Atrangi Duniya",
+    "desc": "At the heart of an ordinary suburban family is Gumball, an optimistic blue cat with a flair for misadventure."
+  },
+  {
+    "start": "16:00",
+    "stop": "16:45",
+    "channel": "CartoonNetworkHDPlus.in",
+    "channelId": "CartoonNetworkHDPlus.in",
+    "channelName": "CARTOON NETWORK HD+",
+    "startTs": 1798560000000,
+    "stopTs": 1798562700000,
+    "title": "Mechamato",
+    "desc": "An army of robots wreak havoc on the city after their prison spaceship crashes into Earth. Amato discovers MechaBot, a special automaton with unique abilities, and uses it to save humanity."
   },
   {
     "start": "16:30",
-    "stop": "17:00",
+    "stop": "17:30",
     "channel": "CartoonNetwork.in",
     "channelId": "CartoonNetwork.in",
     "channelName": "Cartoon Network",
     "startTs": 1798561800000,
-    "stopTs": 1798563600000,
-    "title": "Dragon Ball Super",
-    "desc": "Goku faces off against the God of Destruction, a powerful supernatural being, who is very eager to defeat him to fulfil a prophecy."
+    "stopTs": 1798565400000,
+    "title": "Ben 10",
+    "desc": "Ten year old Ben, grandpa and cousin&apos;s summer of adventure takes an odd turn when Ben discovers a watch-like object."
   },
   {
     "start": "16:45",
@@ -887,41 +293,52 @@
     "channelName": "Cartoon Network",
     "startTs": 1798563600000,
     "stopTs": 1798565400000,
-    "title": "Dragon Ball Super",
-    "desc": "Goku faces off against the God of Destruction, a powerful supernatural being, who is very eager to defeat him to fulfil a prophecy."
+    "title": "Bugs! A Looney Tunes Prod",
+    "desc": "ఐకానిక్ పాత్రలతో కొత్త హాస్య లఘు చిత్రాల్లో బగ్స్ బనీ, ఇతర క్లాసిక్ లూనీ టూన్స్ అభిమాన పాత్రలు తిరిగి వస్తాయి."
   },
   {
     "start": "17:30",
-    "stop": "18:00",
+    "stop": "18:30",
     "channel": "CartoonNetwork.in",
     "channelId": "CartoonNetwork.in",
     "channelName": "Cartoon Network",
     "startTs": 1798565400000,
-    "stopTs": 1798567200000,
-    "title": "Dragon Ball Super",
-    "desc": "Goku faces off against the God of Destruction, a powerful supernatural being, who is very eager to defeat him to fulfil a prophecy."
+    "stopTs": 1798569000000,
+    "title": "The Tom And Jerry Show",
+    "desc": "Tom, a house cat, embarks on his adventure of persistently pursuing his never-ending quest of laying his hands on the notorious mouse Jerry."
   },
   {
     "start": "18:00",
-    "stop": "19:30",
+    "stop": "19:00",
     "channel": "CartoonNetwork.in",
     "channelId": "CartoonNetwork.in",
     "channelName": "Cartoon Network",
     "startTs": 1798567200000,
-    "stopTs": 1798572600000,
-    "title": "Courage The Cowardly Dog",
-    "desc": "Join Courage, the cowardly dog, as he hilariously battles bizarre monsters to protect his clueless farmer owners. It&apos;s a wild ride filled with laughs, chills, and unexpected twists!"
+    "stopTs": 1798570800000,
+    "title": "We Bare Bears",
+    "desc": "Three brother bears, Grizzly, Panda, and Ice, awkwardly navigate life in the San Francisco Bay Area as they try to fit into modern human society."
   },
   {
     "start": "18:30",
     "stop": "19:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
     "startTs": 1798569000000,
     "stopTs": 1798572600000,
-    "title": "Ben 10",
-    "desc": "Ten-year-old Ben discovers a device named the Omnitrix. The device allows him to transform into 10 different alien forms replete with superpowers."
+    "title": "Ekans - Snakes Awake",
+    "desc": "It&apos;s a story based in Metro, where a Superhero takes on the baddest villains using snake powers gifted to him by God of Snakes! More shows like this."
+  },
+  {
+    "start": "19:00",
+    "stop": "20:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798570800000,
+    "stopTs": 1798576200000,
+    "title": "We Bare Bears",
+    "desc": "Three brother bears, Grizzly, Panda, and Ice, awkwardly navigate life in the San Francisco Bay Area as they try to fit into modern human society."
   },
   {
     "start": "19:30",
@@ -931,30 +348,30 @@
     "channelName": "Cartoon Network",
     "startTs": 1798572600000,
     "stopTs": 1798576200000,
-    "title": "Hunter X Hunter",
-    "desc": "A boy embarks on a journey to become a Hunter, facing fierce trials, dangerous enemies, loyal friends, and the search for his father in a thrilling adventure world."
+    "title": "Teen Titans Go!",
+    "desc": "The superheroes Robin, Cyborg, Starfire, Raven and Beast Boy love saving the world. But after they decide to stop fighting crime, things do not go as planned."
   },
   {
     "start": "20:30",
-    "stop": "22:30",
+    "stop": "21:30",
     "channel": "CartoonNetwork.in",
     "channelId": "CartoonNetwork.in",
     "channelName": "Cartoon Network",
     "startTs": 1798576200000,
-    "stopTs": 1798583400000,
-    "title": "One Piece",
-    "desc": "It is following the journey of Monkey D. Luffy and his pirate crew searching for the legendary treasure One Piece."
+    "stopTs": 1798579800000,
+    "title": "Regular Show",
+    "desc": "Mordecai and Rigby get distracted while setting up chairs for a kids birthday party and unleash a monster that terrorizes the entire park."
   },
   {
     "start": "21:30",
     "stop": "22:30",
-    "channel": "CartoonNetworkHDPlus.in",
-    "channelId": "CartoonNetworkHDPlus.in",
-    "channelName": "CARTOON NETWORK HD+",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
     "startTs": 1798579800000,
     "stopTs": 1798583400000,
-    "title": "Ben 10",
-    "desc": "Ten-year-old Ben discovers a device named the Omnitrix. The device allows him to transform into 10 different alien forms replete with superpowers."
+    "title": "Adventure Time",
+    "desc": "A series of short stories all centered around the five senses, hosted by Pen Ward."
   },
   {
     "start": "22:30",
@@ -964,8 +381,8 @@
     "channelName": "Cartoon Network",
     "startTs": 1798583400000,
     "stopTs": 1798587000000,
-    "title": "Kiteretsu",
-    "desc": "Kiteretsu follows boy genius Eiichi Kite inventing gadgets with robot Korosuke, leading to hilarious mishaps and adventures with friends."
+    "title": "We Bare Bears",
+    "desc": "Three bear brothers do whatever they can to be a part of human society by doing what everyone around them does."
   },
   {
     "start": "23:30",
@@ -975,8 +392,8 @@
     "channelName": "Cartoon Network",
     "startTs": 1798587000000,
     "stopTs": 1798590600000,
-    "title": "We Bare Bears",
-    "desc": "Three bear brothers do whatever they can to be a part of human society by doing what everyone around them does."
+    "title": "Ben 10",
+    "desc": "Ten year old Ben, grandpa and cousin&apos;s summer of adventure takes an odd turn when Ben discovers a watch-like object."
   },
   {
     "start": "00:30",
@@ -1109,5 +526,588 @@
     "stopTs": 1798607700000,
     "title": "Om Nom Shorts",
     "desc": "Om Nom, the candy-loving monster from Cut the Rope, mysteriously appears at a boy&apos;s doorstep, sparking the beginning of countless fun-filled adventures together."
+  },
+  {
+    "start": "05:00",
+    "stop": "05:15",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798606800000,
+    "stopTs": 1798607700000,
+    "title": "Lava in Mars",
+    "desc": ""
+  },
+  {
+    "start": "05:15",
+    "stop": "06:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798607700000,
+    "stopTs": 1798610400000,
+    "title": "Maca & Roni",
+    "desc": "In this CGI 3D animated short film, Maca and Roni encounter unexpected adventures with a remarkable refrigerator, leading to fun, laughter and creative surprises."
+  },
+  {
+    "start": "05:30",
+    "stop": "06:30",
+    "channel": "CartoonNetworkHDPlus.in",
+    "channelId": "CartoonNetworkHDPlus.in",
+    "channelName": "CARTOON NETWORK HD+",
+    "startTs": 1798608600000,
+    "stopTs": 1798612200000,
+    "title": "Teen Titans Go",
+    "desc": "This series hilariously explores the everyday lives of teen superheroes, revealing the challenges and laughs that come when they hang up their capes and navigate life as ordinary kids."
+  },
+  {
+    "start": "05:45",
+    "stop": "06:10",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798609500000,
+    "stopTs": 1798611000000,
+    "title": "Larva",
+    "desc": "Two curious little worms explore the objects that they daily come across in their world which is located under the ground."
+  },
+  {
+    "start": "06:00",
+    "stop": "06:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798610400000,
+    "stopTs": 1798612200000,
+    "title": "Movie",
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "06:10",
+    "stop": "06:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798611000000,
+    "stopTs": 1798612200000,
+    "title": "Larva",
+    "desc": "Two curious little worms explore the objects that they daily come across in their world which is located under the ground."
+  },
+  {
+    "start": "06:30",
+    "stop": "07:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798612200000,
+    "stopTs": 1798614000000,
+    "title": "Movie",
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "06:50",
+    "stop": "07:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798613400000,
+    "stopTs": 1798614000000,
+    "title": "Larva",
+    "desc": "Two curious little worms explore the objects that they daily come across in their world which is located under the ground."
+  },
+  {
+    "start": "07:00",
+    "stop": "08:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798614000000,
+    "stopTs": 1798617600000,
+    "title": "Movie",
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:30",
+    "channel": "CartoonNetworkHDPlus.in",
+    "channelId": "CartoonNetworkHDPlus.in",
+    "channelName": "CARTOON NETWORK HD+",
+    "startTs": 1798615800000,
+    "stopTs": 1798619400000,
+    "title": "We Bare Bears",
+    "desc": "Grizz, Panda, and Ice Bear embark on a wild adventure from a train track mishap to chaos in San Francisco, ultimately escaping danger and finding community as heroes."
+  },
+  {
+    "start": "08:00",
+    "stop": "09:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798617600000,
+    "stopTs": 1798621200000,
+    "title": "Movie",
+    "desc": "The name of the movie is yet to be announced by the channel."
+  },
+  {
+    "start": "08:30",
+    "stop": "09:30",
+    "channel": "CartoonNetworkHDPlus.in",
+    "channelId": "CartoonNetworkHDPlus.in",
+    "channelName": "CARTOON NETWORK HD+",
+    "startTs": 1798619400000,
+    "stopTs": 1798623000000,
+    "title": "We Bare Bears",
+    "desc": "Grizz, Panda, and Ice Bear embark on a wild adventure from a train track mishap to chaos in San Francisco, ultimately escaping danger and finding community as heroes."
+  },
+  {
+    "start": "09:00",
+    "stop": "09:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798621200000,
+    "stopTs": 1798623000000,
+    "title": "Teen Titans Go",
+    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
+  },
+  {
+    "start": "09:30",
+    "stop": "10:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798623000000,
+    "stopTs": 1798624800000,
+    "title": "Teen Titans Go",
+    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
+  },
+  {
+    "start": "10:00",
+    "stop": "12:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798624800000,
+    "stopTs": 1798632000000,
+    "title": "Teen Titans Go",
+    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
+  },
+  {
+    "start": "10:30",
+    "stop": "11:30",
+    "channel": "CartoonNetworkHDPlus.in",
+    "channelId": "CartoonNetworkHDPlus.in",
+    "channelName": "CARTOON NETWORK HD+",
+    "startTs": 1798626600000,
+    "stopTs": 1798630200000,
+    "title": "Regular Show",
+    "desc": "A blue jay named Mordecai and a raccoon named Rigby work as groundskeepers at a local park and get into surreal misadventures."
+  },
+  {
+    "start": "11:00",
+    "stop": "12:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798628400000,
+    "stopTs": 1798632000000,
+    "title": "Teen Titans GO!",
+    "desc": "A group of quirky young heroes balance crime-fighting with everyday antics, facing silly challenges, unexpected adventures and humorous situations in their unconventional world."
+  },
+  {
+    "start": "11:30",
+    "stop": "12:30",
+    "channel": "CartoonNetworkHDPlus.in",
+    "channelId": "CartoonNetworkHDPlus.in",
+    "channelName": "CARTOON NETWORK HD+",
+    "startTs": 1798630200000,
+    "stopTs": 1798633800000,
+    "title": "Teen Titans Go",
+    "desc": "This series hilariously explores the everyday lives of teen superheroes, revealing the challenges and laughs that come when they hang up their capes and navigate life as ordinary kids."
+  },
+  {
+    "start": "12:00",
+    "stop": "12:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798632000000,
+    "stopTs": 1798633800000,
+    "title": "Teen Titans Go",
+    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
+  },
+  {
+    "start": "12:30",
+    "stop": "13:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798633800000,
+    "stopTs": 1798635600000,
+    "title": "Teen Titans Go",
+    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
+  },
+  {
+    "start": "13:00",
+    "stop": "14:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798635600000,
+    "stopTs": 1798639200000,
+    "title": "Teen Titans Go",
+    "desc": "When Robin&apos;s lifelong dream of having superpowers comes true, he&apos;s ecstatic! But soon he learns that every power has a price-one that could change everything he holds dear."
+  },
+  {
+    "start": "13:30",
+    "stop": "14:30",
+    "channel": "CartoonNetworkHDPlus.in",
+    "channelId": "CartoonNetworkHDPlus.in",
+    "channelName": "CARTOON NETWORK HD+",
+    "startTs": 1798637400000,
+    "stopTs": 1798641000000,
+    "title": "We Bare Bears",
+    "desc": "Grizz, Panda, and Ice Bear embark on a wild adventure from a train track mishap to chaos in San Francisco, ultimately escaping danger and finding community as heroes."
+  },
+  {
+    "start": "14:00",
+    "stop": "14:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798639200000,
+    "stopTs": 1798641000000,
+    "title": "Teen Titans",
+    "desc": "An animated superhero series follows a team of young heroes juggling thrilling missions with humor and friendship, battling villains while learning teamwork, loyalty, and self-belief."
+  },
+  {
+    "start": "14:30",
+    "stop": "15:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798641000000,
+    "stopTs": 1798642800000,
+    "title": "Teen Titans",
+    "desc": "An animated superhero series follows a team of young heroes juggling thrilling missions with humor and friendship, battling villains while learning teamwork, loyalty, and self-belief."
+  },
+  {
+    "start": "15:00",
+    "stop": "16:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798642800000,
+    "stopTs": 1798646400000,
+    "title": "Teen Titans",
+    "desc": "An animated superhero series follows a team of young heroes juggling thrilling missions with humor and friendship, battling villains while learning teamwork, loyalty, and self-belief."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798644600000,
+    "stopTs": 1798646400000,
+    "title": "Looney Tunes Cartoons",
+    "desc": "Bugs Bunny, Daffy Duck, Porky Pig, Sylvester, Tweety, Road Runner and many others go through a series of funny misadventures."
+  },
+  {
+    "start": "16:00",
+    "stop": "16:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798646400000,
+    "stopTs": 1798648200000,
+    "title": "Dragon Ball Super",
+    "desc": "Goku faces off against the God of Destruction, a powerful supernatural being, who is very eager to defeat him to fulfil a prophecy."
+  },
+  {
+    "start": "16:30",
+    "stop": "17:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798648200000,
+    "stopTs": 1798650000000,
+    "title": "Dragon Ball Super",
+    "desc": "Goku faces off against the God of Destruction, a powerful supernatural being, who is very eager to defeat him to fulfil a prophecy."
+  },
+  {
+    "start": "16:45",
+    "stop": "17:30",
+    "channel": "CartoonNetworkHDPlus.in",
+    "channelId": "CartoonNetworkHDPlus.in",
+    "channelName": "CARTOON NETWORK HD+",
+    "startTs": 1798649100000,
+    "stopTs": 1798651800000,
+    "title": "Dragon Ball Super",
+    "desc": "The Red Ribbon Army is back, and they&apos;re not alone! Goku faces off against two new androids, bringing old rivalries and epic battles back to life. Let the showdown begin!"
+  },
+  {
+    "start": "17:00",
+    "stop": "17:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798650000000,
+    "stopTs": 1798651800000,
+    "title": "Dragon Ball Super",
+    "desc": "Goku faces off against the God of Destruction, a powerful supernatural being, who is very eager to defeat him to fulfil a prophecy."
+  },
+  {
+    "start": "17:30",
+    "stop": "18:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798651800000,
+    "stopTs": 1798653600000,
+    "title": "Dragon Ball Super",
+    "desc": "Goku faces off against the God of Destruction, a powerful supernatural being, who is very eager to defeat him to fulfil a prophecy."
+  },
+  {
+    "start": "18:00",
+    "stop": "19:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798653600000,
+    "stopTs": 1798659000000,
+    "title": "Courage The Cowardly Dog",
+    "desc": "Join Courage, the cowardly dog, as he hilariously battles bizarre monsters to protect his clueless farmer owners. It&apos;s a wild ride filled with laughs, chills, and unexpected twists!"
+  },
+  {
+    "start": "18:30",
+    "stop": "19:30",
+    "channel": "CartoonNetworkHDPlus.in",
+    "channelId": "CartoonNetworkHDPlus.in",
+    "channelName": "CARTOON NETWORK HD+",
+    "startTs": 1798655400000,
+    "stopTs": 1798659000000,
+    "title": "Ben 10",
+    "desc": "Ten-year-old Ben discovers a device named the Omnitrix. The device allows him to transform into 10 different alien forms replete with superpowers."
+  },
+  {
+    "start": "19:30",
+    "stop": "20:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798659000000,
+    "stopTs": 1798662600000,
+    "title": "Hunter X Hunter",
+    "desc": "A boy embarks on a journey to become a Hunter, facing fierce trials, dangerous enemies, loyal friends, and the search for his father in a thrilling adventure world."
+  },
+  {
+    "start": "20:30",
+    "stop": "22:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798662600000,
+    "stopTs": 1798669800000,
+    "title": "One Piece",
+    "desc": "It is following the journey of Monkey D. Luffy and his pirate crew searching for the legendary treasure One Piece."
+  },
+  {
+    "start": "21:30",
+    "stop": "22:30",
+    "channel": "CartoonNetworkHDPlus.in",
+    "channelId": "CartoonNetworkHDPlus.in",
+    "channelName": "CARTOON NETWORK HD+",
+    "startTs": 1798666200000,
+    "stopTs": 1798669800000,
+    "title": "Ben 10",
+    "desc": "Ten-year-old Ben discovers a device named the Omnitrix. The device allows him to transform into 10 different alien forms replete with superpowers."
+  },
+  {
+    "start": "22:30",
+    "stop": "23:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798669800000,
+    "stopTs": 1798673400000,
+    "title": "Kiteretsu",
+    "desc": "Kiteretsu follows boy genius Eiichi Kite inventing gadgets with robot Korosuke, leading to hilarious mishaps and adventures with friends."
+  },
+  {
+    "start": "23:30",
+    "stop": "00:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798673400000,
+    "stopTs": 1798677000000,
+    "title": "We Bare Bears",
+    "desc": "Three bear brothers do whatever they can to be a part of human society by doing what everyone around them does."
+  },
+  {
+    "start": "00:30",
+    "stop": "01:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798677000000,
+    "stopTs": 1798680600000,
+    "title": "We Bare Bears",
+    "desc": "Three bear brothers do whatever they can to be a part of human society by doing what everyone around them does."
+  },
+  {
+    "start": "01:30",
+    "stop": "02:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798680600000,
+    "stopTs": 1798682400000,
+    "title": "Lamput",
+    "desc": "A clever orange nutcase, Lamput, escapes from a hidden laboratory, thus sending scientists Slim Doc and Fat Doc in a frenzy as they try hard to capture him. However, Lamput always manages to escape."
+  },
+  {
+    "start": "02:00",
+    "stop": "02:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798682400000,
+    "stopTs": 1798684200000,
+    "title": "Lamput",
+    "desc": "A clever orange nutcase, Lamput, escapes from a hidden laboratory, thus sending scientists Slim Doc and Fat Doc in a frenzy as they try hard to capture him. However, Lamput always manages to escape."
+  },
+  {
+    "start": "02:30",
+    "stop": "03:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798684200000,
+    "stopTs": 1798686000000,
+    "title": "Lamput",
+    "desc": "A clever orange nutcase, Lamput, escapes from a hidden laboratory, thus sending scientists Slim Doc and Fat Doc in a frenzy as they try hard to capture him. However, Lamput always manages to escape."
+  },
+  {
+    "start": "03:00",
+    "stop": "03:15",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798686000000,
+    "stopTs": 1798686900000,
+    "title": "Larva",
+    "desc": "Follow Yellow and Red, two best-friend larvae, as they embark on fun adventures together. Through playful mischief, silly squabbles and laughter, they turn everyday moments into exciting experiences."
+  },
+  {
+    "start": "03:15",
+    "stop": "03:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798686900000,
+    "stopTs": 1798687800000,
+    "title": "Larva",
+    "desc": "Follow Yellow and Red, two best-friend larvae, as they embark on fun adventures together. Through playful mischief, silly squabbles and laughter, they turn everyday moments into exciting experiences."
+  },
+  {
+    "start": "03:30",
+    "stop": "03:50",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798687800000,
+    "stopTs": 1798689000000,
+    "title": "Larva Island",
+    "desc": "Two mischievous larva living on a tropical island stumble into hilarious adventures, facing food battles, quirky friends and wild survival challenges at every turn."
+  },
+  {
+    "start": "03:50",
+    "stop": "04:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798689000000,
+    "stopTs": 1798689600000,
+    "title": "Larva",
+    "desc": "Follow Yellow and Red, two best-friend larvae, as they embark on fun adventures together. Through playful mischief, silly squabbles and laughter, they turn everyday moments into exciting experiences."
+  },
+  {
+    "start": "04:00",
+    "stop": "04:10",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798689600000,
+    "stopTs": 1798690200000,
+    "title": "Larva",
+    "desc": "Follow Yellow and Red, two best-friend larvae, as they embark on fun adventures together. Through playful mischief, silly squabbles and laughter, they turn everyday moments into exciting experiences."
+  },
+  {
+    "start": "04:10",
+    "stop": "04:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798690200000,
+    "stopTs": 1798691400000,
+    "title": "Om Nom Shorts",
+    "desc": "Om Nom, the candy-loving monster from Cut the Rope, mysteriously appears at a boy&apos;s doorstep, sparking the beginning of countless fun-filled adventures together."
+  },
+  {
+    "start": "04:30",
+    "stop": "04:50",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798691400000,
+    "stopTs": 1798692600000,
+    "title": "Om Nom Shorts",
+    "desc": "Om Nom, the candy-loving monster from Cut the Rope, mysteriously appears at a boy&apos;s doorstep, sparking the beginning of countless fun-filled adventures together."
+  },
+  {
+    "start": "04:50",
+    "stop": "05:15",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798692600000,
+    "stopTs": 1798694100000,
+    "title": "Om Nom Shorts",
+    "desc": "Om Nom, the candy-loving monster from Cut the Rope, mysteriously appears at a boy&apos;s doorstep, sparking the beginning of countless fun-filled adventures together."
+  },
+  {
+    "start": "05:15",
+    "stop": "06:00",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798694100000,
+    "stopTs": 1798696800000,
+    "title": "Maca & Roni",
+    "desc": "In this CGI 3D animated short film, Maca and Roni encounter unexpected adventures with a remarkable refrigerator, leading to fun, laughter and creative surprises."
+  },
+  {
+    "start": "05:30",
+    "stop": "06:30",
+    "channel": "CartoonNetworkHDPlus.in",
+    "channelId": "CartoonNetworkHDPlus.in",
+    "channelName": "CARTOON NETWORK HD+",
+    "startTs": 1798695000000,
+    "stopTs": 1798698600000,
+    "title": "Teen Titans Go",
+    "desc": "This series hilariously explores the everyday lives of teen superheroes, revealing the challenges and laughs that come when they hang up their capes and navigate life as ordinary kids."
+  },
+  {
+    "start": "06:00",
+    "stop": "06:30",
+    "channel": "CartoonNetwork.in",
+    "channelId": "CartoonNetwork.in",
+    "channelName": "Cartoon Network",
+    "startTs": 1798696800000,
+    "stopTs": 1798698600000,
+    "title": "Movie",
+    "desc": "The name of the movie is yet to be announced by the channel."
   }
 ]

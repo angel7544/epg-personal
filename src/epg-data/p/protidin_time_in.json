@@ -1,58 +1,25 @@
 [
   {
-    "start": "03:30",
-    "stop": "04:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798342200000,
-    "stopTs": 1798345800000,
-    "title": "Morning Prime",
-    "desc": "The host sheds light on various current socio-economic and political issues."
-  },
-  {
-    "start": "04:30",
-    "stop": "05:00",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798345800000,
-    "stopTs": 1798347600000,
-    "title": "Special Programe",
-    "desc": "Bringing the best in television."
-  },
-  {
     "start": "05:00",
     "stop": "05:30",
     "channel": "PratidinTime.in",
     "channelId": "PratidinTime.in",
     "channelName": "Protidin Time",
-    "startTs": 1798347600000,
-    "stopTs": 1798349400000,
+    "startTs": 1798520400000,
+    "stopTs": 1798522200000,
     "title": "Khobor Ek Nazar",
     "desc": "The host presents the latest updates on various pressing issues across the nation."
   },
   {
     "start": "05:30",
-    "stop": "06:00",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798349400000,
-    "stopTs": 1798351200000,
-    "title": "News",
-    "desc": "."
-  },
-  {
-    "start": "06:00",
     "stop": "06:30",
     "channel": "PratidinTime.in",
     "channelId": "PratidinTime.in",
     "channelName": "Protidin Time",
-    "startTs": 1798351200000,
-    "stopTs": 1798353000000,
-    "title": "Career Point",
-    "desc": "The host invites experts who provide career guidance and a roadmap to securing admission."
+    "startTs": 1798522200000,
+    "stopTs": 1798525800000,
+    "title": "Khabor Eakghonta",
+    "desc": "The host presents the latest news stories pertaining to the current affairs of the nation."
   },
   {
     "start": "06:30",
@@ -60,21 +27,43 @@
     "channel": "PratidinTime.in",
     "channelId": "PratidinTime.in",
     "channelName": "Protidin Time",
-    "startTs": 1798353000000,
-    "stopTs": 1798356600000,
+    "startTs": 1798525800000,
+    "stopTs": 1798529400000,
     "title": "Mid Day Prime",
     "desc": "A comprehensive news update from all over India and discussions on matters of concern."
   },
   {
     "start": "07:30",
+    "stop": "09:00",
+    "channel": "PratidinTime.in",
+    "channelId": "PratidinTime.in",
+    "channelName": "Protidin Time",
+    "startTs": 1798529400000,
+    "stopTs": 1798534800000,
+    "title": "Movie",
+    "desc": "Bringing the best in cinema."
+  },
+  {
+    "start": "09:00",
+    "stop": "09:30",
+    "channel": "PratidinTime.in",
+    "channelId": "PratidinTime.in",
+    "channelName": "Protidin Time",
+    "startTs": 1798534800000,
+    "stopTs": 1798536600000,
+    "title": "Jankar",
+    "desc": "The host presents information about the social, economic and political issues of the day."
+  },
+  {
+    "start": "09:30",
     "stop": "10:30",
     "channel": "PratidinTime.in",
     "channelId": "PratidinTime.in",
     "channelName": "Protidin Time",
-    "startTs": 1798356600000,
-    "stopTs": 1798367400000,
-    "title": "Movie",
-    "desc": "Bringing the best in cinema."
+    "startTs": 1798536600000,
+    "stopTs": 1798540200000,
+    "title": "3 PM News",
+    "desc": "The host presents information about the social, economic and political issues of the day."
   },
   {
     "start": "10:30",
@@ -82,8 +71,8 @@
     "channel": "PratidinTime.in",
     "channelId": "PratidinTime.in",
     "channelName": "Protidin Time",
-    "startTs": 1798367400000,
-    "stopTs": 1798369200000,
+    "startTs": 1798540200000,
+    "stopTs": 1798542000000,
     "title": "Hindi Prime Time",
     "desc": "The host provides an overview of current events and important news updates."
   },
@@ -93,8 +82,8 @@
     "channel": "PratidinTime.in",
     "channelId": "PratidinTime.in",
     "channelName": "Protidin Time",
-    "startTs": 1798369200000,
-    "stopTs": 1798371000000,
+    "startTs": 1798542000000,
+    "stopTs": 1798543800000,
     "title": "News",
     "desc": "."
   },
@@ -104,8 +93,8 @@
     "channel": "PratidinTime.in",
     "channelId": "PratidinTime.in",
     "channelName": "Protidin Time",
-    "startTs": 1798371000000,
-    "stopTs": 1798374600000,
+    "startTs": 1798543800000,
+    "stopTs": 1798547400000,
     "title": "News @ 5",
     "desc": "The host presents information about the social, economic and political issues of the day."
   },
@@ -115,8 +104,8 @@
     "channel": "PratidinTime.in",
     "channelId": "PratidinTime.in",
     "channelName": "Protidin Time",
-    "startTs": 1798374600000,
-    "stopTs": 1798380900000,
+    "startTs": 1798547400000,
+    "stopTs": 1798553700000,
     "title": "Prime Time",
     "desc": "The host presents latest updates on sports, politics and entertainment."
   },
@@ -126,316 +115,8 @@
     "channel": "PratidinTime.in",
     "channelId": "PratidinTime.in",
     "channelName": "Protidin Time",
-    "startTs": 1798380900000,
-    "stopTs": 1798385400000,
-    "title": "Trends Pratidin Talent Hunt",
-    "desc": "The emerging youth of Assam take centre stage to showcase their talents."
-  },
-  {
-    "start": "15:30",
-    "stop": "16:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798385400000,
-    "stopTs": 1798389000000,
-    "title": "News",
-    "desc": "."
-  },
-  {
-    "start": "16:30",
-    "stop": "17:00",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798389000000,
-    "stopTs": 1798390800000,
-    "title": "Special Programe",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "17:00",
-    "stop": "17:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798390800000,
-    "stopTs": 1798392600000,
-    "title": "News Bulletin",
-    "desc": "The host sheds light on the latest updates from across the nation and the world."
-  },
-  {
-    "start": "17:30",
-    "stop": "18:00",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798392600000,
-    "stopTs": 1798394400000,
-    "title": "Khobor Dinbhor",
-    "desc": "The host talks about the latest and most important news from the city."
-  },
-  {
-    "start": "18:00",
-    "stop": "18:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798394400000,
-    "stopTs": 1798396200000,
-    "title": "Late Night News",
-    "desc": "The host presents important issues and provides updates on current events."
-  },
-  {
-    "start": "18:30",
-    "stop": "19:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798396200000,
-    "stopTs": 1798399800000,
-    "title": "Xuriya Xomoi",
-    "desc": "The host presents a detailed report on the latest news and developments."
-  },
-  {
-    "start": "19:30",
-    "stop": "21:00",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798399800000,
-    "stopTs": 1798405200000,
-    "title": "Prime Time",
-    "desc": "The host presents latest updates on sports, politics and entertainment."
-  },
-  {
-    "start": "21:00",
-    "stop": "21:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798405200000,
-    "stopTs": 1798407000000,
-    "title": "Special Programe",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "21:30",
-    "stop": "22:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798407000000,
-    "stopTs": 1798410600000,
-    "title": "Special Bulletin",
-    "desc": "The host sheds light on the latest news stories impacting people around the world."
-  },
-  {
-    "start": "22:30",
-    "stop": "23:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798410600000,
-    "stopTs": 1798414200000,
-    "title": "Late Night News",
-    "desc": "The host presents important issues and provides updates on current events."
-  },
-  {
-    "start": "23:30",
-    "stop": "00:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798414200000,
-    "stopTs": 1798417800000,
-    "title": "Prime Time",
-    "desc": "The host presents latest updates on sports, politics and entertainment."
-  },
-  {
-    "start": "00:30",
-    "stop": "01:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798417800000,
-    "stopTs": 1798421400000,
-    "title": "Xuror Muchana",
-    "desc": "A compilation of the most popular songs produced by various famous artists."
-  },
-  {
-    "start": "01:30",
-    "stop": "02:00",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798421400000,
-    "stopTs": 1798423200000,
-    "title": "News",
-    "desc": "."
-  },
-  {
-    "start": "02:00",
-    "stop": "02:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798423200000,
-    "stopTs": 1798425000000,
-    "title": "Pronami",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "02:30",
-    "stop": "03:00",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798425000000,
-    "stopTs": 1798426800000,
-    "title": "Pratha Sangbad",
-    "desc": "The host presents the latest news stories from across the state."
-  },
-  {
-    "start": "03:00",
-    "stop": "03:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798426800000,
-    "stopTs": 1798428600000,
-    "title": "Pratha Sangbad",
-    "desc": "The host presents the latest news stories from across the state."
-  },
-  {
-    "start": "03:30",
-    "stop": "04:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798428600000,
-    "stopTs": 1798432200000,
-    "title": "Morning Prime",
-    "desc": "The host sheds light on various current socio-economic and political issues."
-  },
-  {
-    "start": "04:30",
-    "stop": "05:00",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798432200000,
-    "stopTs": 1798434000000,
-    "title": "Special Programe",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "05:00",
-    "stop": "05:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798434000000,
-    "stopTs": 1798435800000,
-    "title": "Khobor Ek Nazar",
-    "desc": "The host presents the latest updates on various pressing issues across the nation."
-  },
-  {
-    "start": "05:30",
-    "stop": "06:00",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798435800000,
-    "stopTs": 1798437600000,
-    "title": "News",
-    "desc": "."
-  },
-  {
-    "start": "06:00",
-    "stop": "06:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798437600000,
-    "stopTs": 1798439400000,
-    "title": "Career Point",
-    "desc": "The host invites experts who provide career guidance and a roadmap to securing admission."
-  },
-  {
-    "start": "06:30",
-    "stop": "07:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798439400000,
-    "stopTs": 1798443000000,
-    "title": "Mid Day Prime",
-    "desc": "A comprehensive news update from all over India and discussions on matters of concern."
-  },
-  {
-    "start": "07:30",
-    "stop": "10:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798443000000,
-    "stopTs": 1798453800000,
-    "title": "Movie",
-    "desc": "Bringing the best in cinema."
-  },
-  {
-    "start": "10:30",
-    "stop": "11:00",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798453800000,
-    "stopTs": 1798455600000,
-    "title": "Hindi Prime Time",
-    "desc": "The host provides an overview of current events and important news updates."
-  },
-  {
-    "start": "11:00",
-    "stop": "11:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798455600000,
-    "stopTs": 1798457400000,
-    "title": "News",
-    "desc": "."
-  },
-  {
-    "start": "11:30",
-    "stop": "12:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798457400000,
-    "stopTs": 1798461000000,
-    "title": "News @ 5",
-    "desc": "The host presents information about the social, economic and political issues of the day."
-  },
-  {
-    "start": "12:30",
-    "stop": "14:15",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798461000000,
-    "stopTs": 1798467300000,
-    "title": "Prime Time",
-    "desc": "The host presents latest updates on sports, politics and entertainment."
-  },
-  {
-    "start": "14:15",
-    "stop": "15:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Protidin Time",
-    "startTs": 1798467300000,
-    "stopTs": 1798471800000,
+    "startTs": 1798553700000,
+    "stopTs": 1798558200000,
     "title": "Abhimat",
     "desc": "The host speaks to celebrities and personalities from various fields about their careers."
   },
@@ -445,10 +126,10 @@
     "channel": "PratidinTime.in",
     "channelId": "PratidinTime.in",
     "channelName": "Protidin Time",
-    "startTs": 1798471800000,
-    "stopTs": 1798475400000,
-    "title": "News",
-    "desc": "."
+    "startTs": 1798558200000,
+    "stopTs": 1798561800000,
+    "title": "9 PM News",
+    "desc": "The host shares the latest news stories from around the country and the world."
   },
   {
     "start": "16:30",
@@ -456,10 +137,10 @@
     "channel": "PratidinTime.in",
     "channelId": "PratidinTime.in",
     "channelName": "Protidin Time",
-    "startTs": 1798475400000,
-    "stopTs": 1798477200000,
-    "title": "Special Programe",
-    "desc": "Bringing the best in television."
+    "startTs": 1798561800000,
+    "stopTs": 1798563600000,
+    "title": "Hello Dispur",
+    "desc": "The host interviews political figures on pressing issues of the state its governance."
   },
   {
     "start": "17:00",
@@ -467,10 +148,10 @@
     "channel": "PratidinTime.in",
     "channelId": "PratidinTime.in",
     "channelName": "Protidin Time",
-    "startTs": 1798477200000,
-    "stopTs": 1798479000000,
-    "title": "News Bulletin",
-    "desc": "The host sheds light on the latest updates from across the nation and the world."
+    "startTs": 1798563600000,
+    "stopTs": 1798565400000,
+    "title": "Khobor Dinbhor",
+    "desc": "The host talks about the latest and most important news from the city."
   },
   {
     "start": "17:30",
@@ -478,10 +159,10 @@
     "channel": "PratidinTime.in",
     "channelId": "PratidinTime.in",
     "channelName": "Protidin Time",
-    "startTs": 1798479000000,
-    "stopTs": 1798480800000,
-    "title": "Khobor Dinbhor",
-    "desc": "The host talks about the latest and most important news from the city."
+    "startTs": 1798565400000,
+    "stopTs": 1798567200000,
+    "title": "Late Night News",
+    "desc": "The host presents important issues and provides updates on current events."
   },
   {
     "start": "18:00",
@@ -489,8 +170,8 @@
     "channel": "PratidinTime.in",
     "channelId": "PratidinTime.in",
     "channelName": "Protidin Time",
-    "startTs": 1798480800000,
-    "stopTs": 1798482600000,
+    "startTs": 1798567200000,
+    "stopTs": 1798569000000,
     "title": "Late Night News",
     "desc": "The host presents important issues and provides updates on current events."
   }
