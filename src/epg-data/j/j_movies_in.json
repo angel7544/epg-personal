@@ -1,91 +1,14 @@
 [
   {
-    "start": "04:30",
-    "stop": "07:30",
-    "channel": "JMovie.in",
-    "channelId": "JMovie.in",
-    "channelName": "J Movies",
-    "startTs": 1798605000000,
-    "stopTs": 1798615800000,
-    "title": "Captain Magal",
-    "desc": "A married couple encounters strange incidents during their stay at a guest house."
-  },
-  {
-    "start": "07:30",
-    "stop": "10:30",
-    "channel": "JMovie.in",
-    "channelId": "JMovie.in",
-    "channelName": "J Movies",
-    "startTs": 1798615800000,
-    "stopTs": 1798626600000,
-    "title": "Chithiram Pesuthadi",
-    "desc": "Thiru, a gangster, falls in love with Charu, an NGO worker, and decides to marry her."
-  },
-  {
-    "start": "10:30",
-    "stop": "13:30",
-    "channel": "JMovie.in",
-    "channelId": "JMovie.in",
-    "channelName": "J Movies",
-    "startTs": 1798626600000,
-    "stopTs": 1798637400000,
-    "title": "Kaveri",
-    "desc": "Two men from rival villages fall in love with Kaveri, an orphan girl living in an ashram."
-  },
-  {
-    "start": "13:30",
-    "stop": "17:00",
-    "channel": "JMovie.in",
-    "channelId": "JMovie.in",
-    "channelName": "J Movies",
-    "startTs": 1798637400000,
-    "stopTs": 1798650000000,
-    "title": "Vithagan",
-    "desc": "Rowdhiran, a tough and honest cop, seeks revenge on a criminal gang."
-  },
-  {
-    "start": "17:00",
-    "stop": "20:00",
-    "channel": "JMovie.in",
-    "channelId": "JMovie.in",
-    "channelName": "J Movies",
-    "startTs": 1798650000000,
-    "stopTs": 1798660800000,
-    "title": "Captain Magal",
-    "desc": "A married couple encounters strange incidents during their stay at a guest house."
-  },
-  {
-    "start": "20:00",
-    "stop": "22:30",
-    "channel": "JMovie.in",
-    "channelId": "JMovie.in",
-    "channelName": "J Movies",
-    "startTs": 1798660800000,
-    "stopTs": 1798669800000,
-    "title": "Karmegam",
-    "desc": "A man is on a mission to free the villagers of his hometown from an abusive landlord."
-  },
-  {
-    "start": "22:30",
-    "stop": "01:30",
-    "channel": "JMovie.in",
-    "channelId": "JMovie.in",
-    "channelName": "J Movies",
-    "startTs": 1798669800000,
-    "stopTs": 1798680600000,
-    "title": "Kaveri",
-    "desc": "Two men from rival villages fall in love with Kaveri, an orphan girl living in an ashram."
-  },
-  {
     "start": "01:30",
     "stop": "04:30",
-    "channel": "JMovie.in",
-    "channelId": "JMovie.in",
+    "channel": "JMovies.in",
+    "channelId": "JMovies.in",
     "channelName": "J Movies",
     "startTs": 1798680600000,
     "stopTs": 1798691400000,
     "title": "Vithagan",
-    "desc": "Rowdhiran, a tough and honest cop, seeks revenge on a criminal gang."
+    "desc": "Rowdhiran, a tough and honest cop, seeks revenge on a criminal gang. However, when Badri, the mob boss, plots his downfall, Rowdhiran decides to go down swinging."
   },
   {
     "start": "04:30",
@@ -96,7 +19,7 @@
     "startTs": 1798691400000,
     "stopTs": 1798702200000,
     "title": "Sema Ragalai",
-    "desc": "Satya ends up kidnapping the wrong person and must now free himself from the mess."
+    "desc": "In order to go abroad in search of his dream job, Satya agrees to kidnap his friend&apos;s lover. He abducts the wrong woman and is now stuck with her."
   },
   {
     "start": "07:30",
@@ -107,7 +30,7 @@
     "startTs": 1798702200000,
     "stopTs": 1798713000000,
     "title": "Pandiyanin Rajiyathil",
-    "desc": "Bringing the best in cinema."
+    "desc": "A light-hearted comedy about a man whose everyday life takes an amusing turn as he faces unexpected situations, family relationships and humorous challenges."
   },
   {
     "start": "10:30",
@@ -117,8 +40,8 @@
     "channelName": "J Movies",
     "startTs": 1798713000000,
     "stopTs": 1798723800000,
-    "title": "Anandha Gummi",
-    "desc": "Jeeva is faced with trauma when his father marries his lover&apos;s mother."
+    "title": "Anandha Kummi",
+    "desc": "Jeeva, the son of a wealthy landlord, falls in love with Selvi, a widow&apos;s daughter. Their romance is thrown into turmoil when his father marries her mother, creating unexpected family ties."
   },
   {
     "start": "13:30",
@@ -128,8 +51,8 @@
     "channelName": "J Movies",
     "startTs": 1798723800000,
     "stopTs": 1798736400000,
-    "title": "Michael Madana Kama Rajan",
-    "desc": "A set of quadruplets are separated at birth and chaos ensues when they cross paths later."
+    "title": "Michel Madhana Kamarajan",
+    "desc": "Quadruplets separated at birth lead different lives: millionaire, fireman, wedding cook, and thug. A hired killer aims at the millionaire while identities shift dramatically."
   },
   {
     "start": "17:00",
@@ -140,7 +63,7 @@
     "startTs": 1798736400000,
     "stopTs": 1798747200000,
     "title": "Mettukudi",
-    "desc": "A man pretends to be the son of a long-lost royal family in order to steal a sword."
+    "desc": "Kumarasami is saved by Raja and he discovers that he is his son who had left him years back. Raja is forced to marry Indhu."
   },
   {
     "start": "20:00",
@@ -185,5 +108,93 @@
     "stopTs": 1798788600000,
     "title": "Maatran",
     "desc": "A pair of conjoined twins strive to save their father&apos;s flourishing business from a spy. However, just before the spy is killed, they make a shocking revelation that may affect their lives forever."
+  },
+  {
+    "start": "07:30",
+    "stop": "10:30",
+    "channel": "JMovie.in",
+    "channelId": "JMovie.in",
+    "channelName": "J Movies",
+    "startTs": 1798788600000,
+    "stopTs": 1798799400000,
+    "title": "Dharma Chakkaram",
+    "desc": "Chakkaravarthy loses a challenge with Arumugam, which leads to his girlfriend sacrificing her life. Years later, Chakkaravarthy meets another woman who shares her name with his former lover."
+  },
+  {
+    "start": "10:30",
+    "stop": "13:30",
+    "channel": "JMovie.in",
+    "channelId": "JMovie.in",
+    "channelName": "J Movies",
+    "startTs": 1798799400000,
+    "stopTs": 1798810200000,
+    "title": "Neethane En Ponvasantham",
+    "desc": "Childhood friends Varun and Nithya fall in love but separate due to different career choices. Years later, Varun meets her again and tries to rekindle their romance and win her back."
+  },
+  {
+    "start": "13:30",
+    "stop": "17:00",
+    "channel": "JMovie.in",
+    "channelId": "JMovie.in",
+    "channelName": "J Movies",
+    "startTs": 1798810200000,
+    "stopTs": 1798822800000,
+    "title": "Kadhalum Kadanthu Pogum",
+    "desc": "An ex-convict and an IT professional form an unlikely bond as neighbors, but are later separated by family pressures and their diverging lives."
+  },
+  {
+    "start": "17:00",
+    "stop": "20:00",
+    "channel": "JMovie.in",
+    "channelId": "JMovie.in",
+    "channelName": "J Movies",
+    "startTs": 1798822800000,
+    "stopTs": 1798833600000,
+    "title": "Maatran",
+    "desc": "A pair of conjoined twins strive to save their father&apos;s flourishing business from a spy. However, just before the spy is killed, they make a shocking revelation that may affect their lives forever."
+  },
+  {
+    "start": "20:00",
+    "stop": "22:30",
+    "channel": "JMovie.in",
+    "channelId": "JMovie.in",
+    "channelName": "J Movies",
+    "startTs": 1798833600000,
+    "stopTs": 1798842600000,
+    "title": "Pandiyanin Rajiyathil",
+    "desc": "A light-hearted comedy about a man whose everyday life takes an amusing turn as he faces unexpected situations, family relationships and humorous challenges."
+  },
+  {
+    "start": "22:30",
+    "stop": "01:30",
+    "channel": "JMovie.in",
+    "channelId": "JMovie.in",
+    "channelName": "J Movies",
+    "startTs": 1798842600000,
+    "stopTs": 1798853400000,
+    "title": "Neethane En Ponvasantham",
+    "desc": "Childhood friends Varun and Nithya fall in love but separate due to different career choices. Years later, Varun meets her again and tries to rekindle their romance and win her back."
+  },
+  {
+    "start": "01:30",
+    "stop": "04:30",
+    "channel": "JMovie.in",
+    "channelId": "JMovie.in",
+    "channelName": "J Movies",
+    "startTs": 1798853400000,
+    "stopTs": 1798864200000,
+    "title": "Kadhalum Kadanthu Pogum",
+    "desc": "An ex-convict and an IT professional form an unlikely bond as neighbors, but are later separated by family pressures and their diverging lives."
+  },
+  {
+    "start": "04:30",
+    "stop": "07:30",
+    "channel": "JMovie.in",
+    "channelId": "JMovie.in",
+    "channelName": "J Movies",
+    "startTs": 1798864200000,
+    "stopTs": 1798875000000,
+    "title": "Dum",
+    "desc": "Satya is beaten up by a group of college students. He is saved by Suchitra. Satya falls in love with her, which leads him to several problems."
   }
 ]
