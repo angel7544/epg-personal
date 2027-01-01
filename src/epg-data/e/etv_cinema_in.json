@@ -1,36 +1,47 @@
 [
   {
     "start": "04:30",
-    "stop": "07:10",
+    "stop": "07:05",
     "channel": "ETVCinema.in",
     "channelId": "ETVCinema.in",
-    "channelName": "ETV Cinema",
+    "channelName": "ETV Cinema HD",
     "startTs": 1798777800000,
-    "stopTs": 1798787400000,
+    "stopTs": 1798787100000,
     "title": "Chakradhari",
-    "desc": "Gora Kumbhar is so engrossed in his devotion that he ignores his family members."
+    "desc": "Gora Kumbhar gets so engrossed in his devotion to god that he ignores his family."
   },
   {
-    "start": "07:10",
+    "start": "07:05",
     "stop": "07:30",
     "channel": "ETVCinema.in",
     "channelId": "ETVCinema.in",
-    "channelName": "ETV Cinema",
-    "startTs": 1798787400000,
+    "channelName": "ETV Cinema HD",
+    "startTs": 1798787100000,
     "stopTs": 1798788600000,
-    "title": "Telugu Hits",
-    "desc": "Telugu Hits brings you a collection of timeless Telugu classics, featuring unforgettable music, drama, and performances that define the essence of Telugu cinema."
+    "title": "Film Based Program",
+    "desc": "Bringing the best in television."
   },
   {
     "start": "07:30",
-    "stop": "10:23",
+    "stop": "10:08",
     "channel": "ETVCinema.in",
     "channelId": "ETVCinema.in",
-    "channelName": "ETV Cinema",
+    "channelName": "ETV Cinema HD",
     "startTs": 1798788600000,
-    "stopTs": 1798798980000,
+    "stopTs": 1798798080000,
     "title": "Suswagatham",
-    "desc": "Ganesh is in love with his colleague since 4 years but she keeps rejecting him."
+    "desc": "Ganesh is in love with Sandhya, but his feelings lead him to lose more than he expected."
+  },
+  {
+    "start": "10:08",
+    "stop": "10:30",
+    "channel": "ETVCinema.in",
+    "channelId": "ETVCinema.in",
+    "channelName": "ETV Cinema HD",
+    "startTs": 1798798080000,
+    "stopTs": 1798799400000,
+    "title": "Telugu Hits",
+    "desc": "A compilation of Telugu songs is played back-to-back to enthrall the audience."
   },
   {
     "start": "10:23",
@@ -45,14 +56,25 @@
   },
   {
     "start": "10:30",
-    "stop": "13:20",
+    "stop": "13:11",
     "channel": "ETVCinema.in",
     "channelId": "ETVCinema.in",
-    "channelName": "ETV Cinema",
+    "channelName": "ETV Cinema HD",
     "startTs": 1798799400000,
-    "stopTs": 1798809600000,
-    "title": "Rakthasindooram",
-    "desc": "Convict Gandragoddali asks honest jailer Gopi to save a poor worker from a cruel moneylender. When Gopi accidentally kills the man, the clever prisoner uses it to escape his punishment."
+    "stopTs": 1798809060000,
+    "title": "Rakta Sindhuram",
+    "desc": "An ingenious criminal conspires with a police officer to escape capital punishment."
+  },
+  {
+    "start": "13:11",
+    "stop": "13:30",
+    "channel": "ETVCinema.in",
+    "channelId": "ETVCinema.in",
+    "channelName": "ETV Cinema HD",
+    "startTs": 1798809060000,
+    "stopTs": 1798810200000,
+    "title": "Telugu Hits",
+    "desc": "A compilation of Telugu songs is played back-to-back to enthrall the audience."
   },
   {
     "start": "13:20",
@@ -67,25 +89,36 @@
   },
   {
     "start": "13:30",
-    "stop": "16:40",
+    "stop": "16:15",
     "channel": "ETVCinema.in",
     "channelId": "ETVCinema.in",
-    "channelName": "ETV Cinema",
+    "channelName": "ETV Cinema HD",
     "startTs": 1798810200000,
-    "stopTs": 1798821600000,
+    "stopTs": 1798820100000,
     "title": "Baby",
-    "desc": "India&apos;s elite intelligence team, led by Officer Ajay, races to dismantle a deadly terrorist operation, protecting the nation from impending threat."
+    "desc": "The relationship between two childhood sweethearts is tested when they enter college."
+  },
+  {
+    "start": "16:15",
+    "stop": "16:30",
+    "channel": "ETVCinema.in",
+    "channelId": "ETVCinema.in",
+    "channelName": "ETV Cinema HD",
+    "startTs": 1798820100000,
+    "stopTs": 1798821000000,
+    "title": "Telugu Hits",
+    "desc": "A compilation of Telugu songs is played back-to-back to enthrall the audience."
   },
   {
     "start": "16:30",
     "stop": "19:30",
     "channel": "ETVCinema.in",
     "channelId": "ETVCinema.in",
-    "channelName": "ETV Cinema",
+    "channelName": "ETV Cinema HD",
     "startTs": 1798821000000,
     "stopTs": 1798831800000,
     "title": "Garam",
-    "desc": "Varala, a jobless young man, leaves his home to prove himself to his father. However, before achieving his goal, he falls in love with Sameera and tries to woo and save her from gangster Biju."
+    "desc": "Jobless Varala sets out to prove himself to his father but gets distracted by love."
   },
   {
     "start": "16:40",
@@ -273,5 +306,16 @@
     "stopTs": 1798961400000,
     "title": "Kutumba Gouravam",
     "desc": "The story revolves around his struggles to protect the bond he shares with his brothers."
+  },
+  {
+    "start": "07:30",
+    "stop": "10:30",
+    "channel": "ETVCinema.in",
+    "channelId": "ETVCinema.in",
+    "channelName": "ETV Cinema",
+    "startTs": 1798961400000,
+    "stopTs": 1798972200000,
+    "title": "Pellipeetalu",
+    "desc": "Gopi falls for Anjali, but her family&apos;s past threatens to hinder his love story."
   }
 ]

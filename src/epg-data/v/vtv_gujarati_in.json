@@ -1,49 +1,5 @@
 [
   {
-    "start": "04:30",
-    "stop": "05:00",
-    "channel": "VTVNews.in",
-    "channelId": "VTVNews.in",
-    "channelName": "VTV Gujarati",
-    "startTs": 1798777800000,
-    "stopTs": 1798779600000,
-    "title": "Breaking News",
-    "desc": "The host presents numerous top stories, latest happenings and significant updates from the national and international front."
-  },
-  {
-    "start": "05:00",
-    "stop": "05:30",
-    "channel": "VTVNews.in",
-    "channelId": "VTVNews.in",
-    "channelName": "VTV Gujarati",
-    "startTs": 1798779600000,
-    "stopTs": 1798781400000,
-    "title": "Samachar Time",
-    "desc": "The host sheds light on the latest socio-economic as well political news updates and developments from across the country."
-  },
-  {
-    "start": "05:30",
-    "stop": "06:00",
-    "channel": "VTVNews.in",
-    "channelId": "VTVNews.in",
-    "channelName": "VTV Gujarati",
-    "startTs": 1798781400000,
-    "stopTs": 1798783200000,
-    "title": "Samachar Time",
-    "desc": "The host sheds light on the latest socio-economic as well political news updates and developments from across the country."
-  },
-  {
-    "start": "06:00",
-    "stop": "06:30",
-    "channel": "VTVNews.in",
-    "channelId": "VTVNews.in",
-    "channelName": "VTV Gujarati",
-    "startTs": 1798783200000,
-    "stopTs": 1798785000000,
-    "title": "Vishesh",
-    "desc": "The host presents the latest news and developments from the world of sports, weather, international politics and economy."
-  },
-  {
     "start": "06:30",
     "stop": "07:00",
     "channel": "VTVNews.in",
@@ -51,8 +7,8 @@
     "channelName": "VTV Gujarati",
     "startTs": 1798785000000,
     "stopTs": 1798786800000,
-    "title": "News Live",
-    "desc": "The host presents news about current affairs to help viewers arm themselves with crucial knowledge and be aware of the dangers and calamities that plague the nation."
+    "title": "News",
+    "desc": "The host presents the latest news updates pertaining to the political, social, economic and sports fronts from around the nation and the world."
   },
   {
     "start": "07:00",
@@ -62,8 +18,8 @@
     "channelName": "VTV Gujarati",
     "startTs": 1798786800000,
     "stopTs": 1798788600000,
-    "title": "Viral News",
-    "desc": "The host sheds light on the latest news, recent updates and developments from the fields of sports, entertainment and politics."
+    "title": "Election Yatra",
+    "desc": "The narrator sheds light on how various parties plan their campaign and rallies to give the viewers a feel of the election by interacting with the voters."
   },
   {
     "start": "07:30",
@@ -1087,5 +1043,49 @@
     "stopTs": 1798956000000,
     "title": "News",
     "desc": "The news program shares updates on politics, society, economics, and sports. It covers important events happening across the country and around the world."
+  },
+  {
+    "start": "06:00",
+    "stop": "06:30",
+    "channel": "VTVNews.in",
+    "channelId": "VTVNews.in",
+    "channelName": "VTV Gujarati",
+    "startTs": 1798956000000,
+    "stopTs": 1798957800000,
+    "title": "News",
+    "desc": "The news program shares updates on politics, society, economics, and sports. It covers important events happening across the country and around the world."
+  },
+  {
+    "start": "06:30",
+    "stop": "07:00",
+    "channel": "VTVNews.in",
+    "channelId": "VTVNews.in",
+    "channelName": "VTV Gujarati",
+    "startTs": 1798957800000,
+    "stopTs": 1798959600000,
+    "title": "News Live",
+    "desc": "The host presents news about current affairs to help viewers arm themselves with crucial knowledge and be aware of the dangers and calamities that plague the nation."
+  },
+  {
+    "start": "07:00",
+    "stop": "07:30",
+    "channel": "VTVNews.in",
+    "channelId": "VTVNews.in",
+    "channelName": "VTV Gujarati",
+    "startTs": 1798959600000,
+    "stopTs": 1798961400000,
+    "title": "Viral Chhe",
+    "desc": "The news program shares updates on politics, society, economics, and sports. It covers important events happening across the country and around the world."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:00",
+    "channel": "VTVNews.in",
+    "channelId": "VTVNews.in",
+    "channelName": "VTV Gujarati",
+    "startTs": 1798961400000,
+    "stopTs": 1798963200000,
+    "title": "News Live",
+    "desc": "The host presents news about current affairs to help viewers arm themselves with crucial knowledge and be aware of the dangers and calamities that plague the nation."
   }
 ]

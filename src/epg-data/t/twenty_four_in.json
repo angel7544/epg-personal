@@ -1,27 +1,5 @@
 [
   {
-    "start": "01:30",
-    "stop": "05:00",
-    "channel": "TwentyFourNews.in",
-    "channelId": "TwentyFourNews.in",
-    "channelName": "Twenty Four",
-    "startTs": 1798767000000,
-    "stopTs": 1798779600000,
-    "title": "Good Morning",
-    "desc": "The host presents the latest news and developments from the political, social, economic and sports fronts from around the country and the world."
-  },
-  {
-    "start": "05:00",
-    "stop": "07:00",
-    "channel": "TwentyFourNews.in",
-    "channelId": "TwentyFourNews.in",
-    "channelName": "Twenty Four",
-    "startTs": 1798779600000,
-    "stopTs": 1798786800000,
-    "title": "Breaking News",
-    "desc": "The host highlights major national and international news, sharing top stories, current events, and important updates. Viewers get a concise briefing on what&apos;s happening around the world."
-  },
-  {
     "start": "06:00",
     "stop": "07:00",
     "channel": "TwentyFourNews.in",
@@ -41,7 +19,7 @@
     "startTs": 1798786800000,
     "stopTs": 1798788600000,
     "title": "100 News",
-    "desc": "The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports."
+    "desc": "The host presents the latest updates on politics, business, entertainment, science, sports and current events in quick succession."
   },
   {
     "start": "07:30",
@@ -768,5 +746,27 @@
     "stopTs": 1798959600000,
     "title": "Breaking News",
     "desc": "The host highlights major national and international news, sharing top stories, current events, and important updates. Viewers get a concise briefing on what&apos;s happening around the world."
+  },
+  {
+    "start": "07:00",
+    "stop": "07:30",
+    "channel": "TwentyFourNews.in",
+    "channelId": "TwentyFourNews.in",
+    "channelName": "Twenty Four",
+    "startTs": 1798959600000,
+    "stopTs": 1798961400000,
+    "title": "100 News",
+    "desc": "The host presents some of the latest news stories, current affairs and developments pertaining to economics, politics and sports."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:30",
+    "channel": "TwentyFourNews.in",
+    "channelId": "TwentyFourNews.in",
+    "channelName": "Twenty Four",
+    "startTs": 1798961400000,
+    "stopTs": 1798965000000,
+    "title": "1 Pm News",
+    "desc": "A host shares up-to-date insights, breakthroughs, and news on key issues affecting many people&apos;s lives, offering clarity on evolving events and their real-world impacts."
   }
 ]

@@ -1,49 +1,5 @@
 [
   {
-    "start": "04:30",
-    "stop": "05:00",
-    "channel": "TV9Marathi.in",
-    "channelId": "TV9Marathi.in",
-    "channelName": "TV9 Marathi",
-    "startTs": 1798777800000,
-    "stopTs": 1798779600000,
-    "title": "Mahafast 100",
-    "desc": "The host presents the latest updates and developments related to politics, business, entertainment, science, sports and current events in quick succession."
-  },
-  {
-    "start": "05:00",
-    "stop": "05:30",
-    "channel": "TV9Marathi.in",
-    "channelId": "TV9Marathi.in",
-    "channelName": "TV9 Marathi",
-    "startTs": 1798779600000,
-    "stopTs": 1798781400000,
-    "title": "Mahtvachya Batmya",
-    "desc": "The anchor sheds light on information regarding numerous updates on events that transpired during the entire day in a detailed manner."
-  },
-  {
-    "start": "05:30",
-    "stop": "06:00",
-    "channel": "TV9Marathi.in",
-    "channelId": "TV9Marathi.in",
-    "channelName": "TV9 Marathi",
-    "startTs": 1798781400000,
-    "stopTs": 1798783200000,
-    "title": "News Top 9",
-    "desc": "This is a news update. We will share the most recent news stories and important events that happened today. Stay informed with our quick and easy summary."
-  },
-  {
-    "start": "06:00",
-    "stop": "06:30",
-    "channel": "TV9Marathi.in",
-    "channelId": "TV9Marathi.in",
-    "channelName": "TV9 Marathi",
-    "startTs": 1798783200000,
-    "stopTs": 1798785000000,
-    "title": "Tv9 Bulletin",
-    "desc": "The host presents some of the latest news stories, current affairs and developments pertaining to economy, politics, sports and entertainment."
-  },
-  {
     "start": "06:30",
     "stop": "07:00",
     "channel": "TV9Marathi.in",
@@ -52,7 +8,7 @@
     "startTs": 1798785000000,
     "stopTs": 1798786800000,
     "title": "Mahafast 100",
-    "desc": "This is a news update. We will share the most recent news stories and important events that happened today. Stay informed with our quick and easy summary."
+    "desc": "The host presents the latest updates and developments related to politics, business, entertainment, science, sports and current events in quick succession."
   },
   {
     "start": "07:00",
@@ -62,8 +18,8 @@
     "channelName": "TV9 Marathi",
     "startTs": 1798786800000,
     "stopTs": 1798788600000,
-    "title": "Tv9 Bulletin",
-    "desc": "The host presents some of the latest news stories, current affairs and developments pertaining to economy, politics, sports and entertainment."
+    "title": "Mahtvachya Batmya",
+    "desc": "The anchor sheds light on information regarding numerous updates on events that transpired during the entire day in a detailed manner."
   },
   {
     "start": "07:30",
@@ -1065,5 +1021,49 @@
     "stopTs": 1798956000000,
     "title": "News Top 9",
     "desc": "This is a news update. We will share the most recent news stories and important events that happened today. Stay informed with our quick and easy summary."
+  },
+  {
+    "start": "06:00",
+    "stop": "06:30",
+    "channel": "TV9Marathi.in",
+    "channelId": "TV9Marathi.in",
+    "channelName": "TV9 Marathi",
+    "startTs": 1798956000000,
+    "stopTs": 1798957800000,
+    "title": "Tv9 Bulletin",
+    "desc": "The host presents some of the latest news stories, current affairs and developments pertaining to economy, politics, sports and entertainment."
+  },
+  {
+    "start": "06:30",
+    "stop": "07:00",
+    "channel": "TV9Marathi.in",
+    "channelId": "TV9Marathi.in",
+    "channelName": "TV9 Marathi",
+    "startTs": 1798957800000,
+    "stopTs": 1798959600000,
+    "title": "Mahafast 100",
+    "desc": "This is a news update. We will share the most recent news stories and important events that happened today. Stay informed with our quick and easy summary."
+  },
+  {
+    "start": "07:00",
+    "stop": "07:30",
+    "channel": "TV9Marathi.in",
+    "channelId": "TV9Marathi.in",
+    "channelName": "TV9 Marathi",
+    "startTs": 1798959600000,
+    "stopTs": 1798961400000,
+    "title": "Tv9 Bulletin",
+    "desc": "The host presents some of the latest news stories, current affairs and developments pertaining to economy, politics, sports and entertainment."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:00",
+    "channel": "TV9Marathi.in",
+    "channelId": "TV9Marathi.in",
+    "channelName": "TV9 Marathi",
+    "startTs": 1798961400000,
+    "stopTs": 1798963200000,
+    "title": "Tv9 Bulletin",
+    "desc": "The host presents some of the latest news stories, current affairs and developments pertaining to economy, politics, sports and entertainment."
   }
 ]

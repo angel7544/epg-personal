@@ -1,16 +1,5 @@
 [
   {
-    "start": "03:30",
-    "stop": "06:30",
-    "channel": "GeminiTV.in",
-    "channelId": "GeminiTV.in",
-    "channelName": "Gemini TV HD",
-    "startTs": 1798774200000,
-    "stopTs": 1798785000000,
-    "title": "Govindudu Andarivadele",
-    "desc": "Balaraju helps Chandrasekhar, one of his sons, become a doctor. When Chandrasekhar informs him about his plans to settle abroad, Balaraju gets upset."
-  },
-  {
     "start": "06:30",
     "stop": "07:00",
     "channel": "GeminiTV.in",
@@ -18,8 +7,8 @@
     "channelName": "Gemini TV HD",
     "startTs": 1798785000000,
     "stopTs": 1798786800000,
-    "title": "Bhamalu Satyabhamalu",
-    "desc": "A lively women&apos;s show with fun games, engaging activities, heartfelt chats, and inspiring stories-leaving the audience connected, entertained, and uplifted."
+    "title": "Bhamalu Satya Bhamalu",
+    "desc": "The host invites contestants to the stage to share their stories and compete in various entertaining games to win prizes."
   },
   {
     "start": "07:00",
@@ -30,7 +19,7 @@
     "startTs": 1798786800000,
     "stopTs": 1798788600000,
     "title": "Vantastic",
-    "desc": "Pavithra and Aadhi are best friends with a strong bond. When tough life events hit, their friendship is tested, and they must face challenges together."
+    "desc": "The chef shares various recipes from a wide range of cuisines and demonstrates the process of making the dishes step by step."
   },
   {
     "start": "07:30",
@@ -788,6 +777,17 @@
     "channelName": "Gemini TV HD",
     "startTs": 1798947000000,
     "stopTs": 1798957800000,
+    "title": "Movie",
+    "desc": "The movie name is yet to be announced by the channel."
+  },
+  {
+    "start": "06:30",
+    "stop": "10:00",
+    "channel": "GeminiTV.in",
+    "channelId": "GeminiTV.in",
+    "channelName": "Gemini TV HD",
+    "startTs": 1798957800000,
+    "stopTs": 1798970400000,
     "title": "Movie",
     "desc": "The movie name is yet to be announced by the channel."
   }

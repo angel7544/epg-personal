@@ -1,49 +1,5 @@
 [
   {
-    "start": "04:30",
-    "stop": "05:00",
-    "channel": "IBC24.in",
-    "channelId": "IBC24.in",
-    "channelName": "IBC24",
-    "startTs": 1798777800000,
-    "stopTs": 1798779600000,
-    "title": "Khabar 10 Baje",
-    "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
-  },
-  {
-    "start": "05:00",
-    "stop": "05:30",
-    "channel": "IBC24.in",
-    "channelId": "IBC24.in",
-    "channelName": "IBC24",
-    "startTs": 1798779600000,
-    "stopTs": 1798781400000,
-    "title": "Fast 50",
-    "desc": "The presenter offers insights into the top 50 of the latest social-cultural, political and economic issues transpiring across the globe."
-  },
-  {
-    "start": "05:30",
-    "stop": "06:00",
-    "channel": "IBC24.in",
-    "channelId": "IBC24.in",
-    "channelName": "IBC24",
-    "startTs": 1798781400000,
-    "stopTs": 1798783200000,
-    "title": "City 11",
-    "desc": "The host delivers the latest national news updates and developments pertaining to politics, economy and socio-cultural affairs."
-  },
-  {
-    "start": "06:00",
-    "stop": "06:30",
-    "channel": "IBC24.in",
-    "channelId": "IBC24.in",
-    "channelName": "IBC24",
-    "startTs": 1798783200000,
-    "stopTs": 1798785000000,
-    "title": "Fast 50",
-    "desc": "The host sheds light on the latest updates and developments from various spheres including business, politics and social issues."
-  },
-  {
     "start": "06:30",
     "stop": "07:00",
     "channel": "IBC24.in",
@@ -52,7 +8,7 @@
     "startTs": 1798785000000,
     "stopTs": 1798786800000,
     "title": "Afternoon Roundup",
-    "desc": "The host collates key mid-day news developments, regional updates, and national headlines to keep viewers thoroughly informed on pressing socioeconomic, cultural, and political happenings."
+    "desc": "The host presents updates, the latest information and development on social, political, cultural and economic issues of global significance."
   },
   {
     "start": "07:00",
@@ -63,7 +19,7 @@
     "startTs": 1798786800000,
     "stopTs": 1798788600000,
     "title": "Fast 50",
-    "desc": "The host sheds light on the latest updates and developments from various spheres including business, politics and social issues."
+    "desc": "The presenter offers insights into the top 50 of the latest social-cultural, political and economic issues transpiring across the globe."
   },
   {
     "start": "07:30",
@@ -1131,5 +1087,49 @@
     "stopTs": 1798956000000,
     "title": "City 11",
     "desc": "The host delivers the latest national news updates and developments pertaining to politics, economy and socio-cultural affairs."
+  },
+  {
+    "start": "06:00",
+    "stop": "06:30",
+    "channel": "IBC24.in",
+    "channelId": "IBC24.in",
+    "channelName": "IBC24",
+    "startTs": 1798956000000,
+    "stopTs": 1798957800000,
+    "title": "Fast 50",
+    "desc": "The host sheds light on the latest updates and developments from various spheres including business, politics and social issues."
+  },
+  {
+    "start": "06:30",
+    "stop": "07:00",
+    "channel": "IBC24.in",
+    "channelId": "IBC24.in",
+    "channelName": "IBC24",
+    "startTs": 1798957800000,
+    "stopTs": 1798959600000,
+    "title": "Afternoon Roundup",
+    "desc": "The host collates key mid-day news developments, regional updates, and national headlines to keep viewers thoroughly informed on pressing socioeconomic, cultural, and political happenings."
+  },
+  {
+    "start": "07:00",
+    "stop": "07:30",
+    "channel": "IBC24.in",
+    "channelId": "IBC24.in",
+    "channelName": "IBC24",
+    "startTs": 1798959600000,
+    "stopTs": 1798961400000,
+    "title": "Fast 50",
+    "desc": "The host sheds light on the latest updates and developments from various spheres including business, politics and social issues."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:00",
+    "channel": "IBC24.in",
+    "channelId": "IBC24.in",
+    "channelName": "IBC24",
+    "startTs": 1798961400000,
+    "stopTs": 1798963200000,
+    "title": "Khabar Dopahar",
+    "desc": "The presenter delivers a comprehensive midday bulletin featuring breaking news, political affairs, civic issues, and major ongoing stories from across Madhya Pradesh and Chhattisgarh state."
   }
 ]

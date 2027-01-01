@@ -1,38 +1,5 @@
 [
   {
-    "start": "03:30",
-    "stop": "06:30",
-    "channel": "IndiaToday.in",
-    "channelId": "IndiaToday.in",
-    "channelName": "INDIA TODAY",
-    "startTs": 1798774200000,
-    "stopTs": 1798785000000,
-    "title": "News",
-    "desc": "The host provides a detailed report on the latest news and developments."
-  },
-  {
-    "start": "05:30",
-    "stop": "06:00",
-    "channel": "IndiaToday.in",
-    "channelId": "IndiaToday.in",
-    "channelName": "India Today",
-    "startTs": 1798781400000,
-    "stopTs": 1798783200000,
-    "title": "News",
-    "desc": "Brings top news stories of the day across politics, business, and society, helping viewers stay informed with timely updates, expert views, and sharp reporting."
-  },
-  {
-    "start": "06:00",
-    "stop": "06:30",
-    "channel": "IndiaToday.in",
-    "channelId": "IndiaToday.in",
-    "channelName": "India Today",
-    "startTs": 1798783200000,
-    "stopTs": 1798785000000,
-    "title": "News",
-    "desc": "Brings top news stories of the day across politics, business, and society, helping viewers stay informed with timely updates, expert views, and sharp reporting."
-  },
-  {
     "start": "06:30",
     "stop": "09:30",
     "channel": "IndiaToday.in",
@@ -42,17 +9,6 @@
     "stopTs": 1798795800000,
     "title": "News",
     "desc": "The host provides a detailed report on the latest news and developments."
-  },
-  {
-    "start": "07:00",
-    "stop": "07:30",
-    "channel": "IndiaToday.in",
-    "channelId": "IndiaToday.in",
-    "channelName": "India Today",
-    "startTs": 1798786800000,
-    "stopTs": 1798788600000,
-    "title": "Lunch Break",
-    "desc": "Catch up on the latest top stories and breaking developments with comprehensive updates covering local, national, and international events that matter most today."
   },
   {
     "start": "07:30",
@@ -1074,6 +1030,50 @@
     "channelName": "India Today",
     "startTs": 1798954200000,
     "stopTs": 1798956000000,
+    "title": "News",
+    "desc": "Brings top news stories of the day across politics, business, and society, helping viewers stay informed with timely updates, expert views, and sharp reporting."
+  },
+  {
+    "start": "06:00",
+    "stop": "06:30",
+    "channel": "IndiaToday.in",
+    "channelId": "IndiaToday.in",
+    "channelName": "India Today",
+    "startTs": 1798956000000,
+    "stopTs": 1798957800000,
+    "title": "World Today",
+    "desc": "BBC News brings trusted coverage of business, sports, and global affairs, with reports, interviews, and analysis from correspondents stationed around the world."
+  },
+  {
+    "start": "06:30",
+    "stop": "07:00",
+    "channel": "IndiaToday.in",
+    "channelId": "IndiaToday.in",
+    "channelName": "India Today",
+    "startTs": 1798957800000,
+    "stopTs": 1798959600000,
+    "title": "News",
+    "desc": "Brings top news stories of the day across politics, business, and society, helping viewers stay informed with timely updates, expert views, and sharp reporting."
+  },
+  {
+    "start": "07:00",
+    "stop": "07:30",
+    "channel": "IndiaToday.in",
+    "channelId": "IndiaToday.in",
+    "channelName": "India Today",
+    "startTs": 1798959600000,
+    "stopTs": 1798961400000,
+    "title": "Celebrating Zakir Hussain",
+    "desc": "Celebrate the remarkable achievements and musical legacy of Zakir Hussain through a special program highlighting his contributions, performances, collaborations, and lasting cultural impact."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:00",
+    "channel": "IndiaToday.in",
+    "channelId": "IndiaToday.in",
+    "channelName": "India Today",
+    "startTs": 1798961400000,
+    "stopTs": 1798963200000,
     "title": "News",
     "desc": "Brings top news stories of the day across politics, business, and society, helping viewers stay informed with timely updates, expert views, and sharp reporting."
   }

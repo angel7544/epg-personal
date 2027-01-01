@@ -1,71 +1,5 @@
 [
   {
-    "start": "04:30",
-    "stop": "05:00",
-    "channel": "10TV.in",
-    "channelId": "10TV.in",
-    "channelName": "10TV",
-    "startTs": 1798777800000,
-    "stopTs": 1798779600000,
-    "title": "10 AM News",
-    "desc": "The host provides a detailed analysis on the latest developments and updates on key issues across various frameworks affecting the region."
-  },
-  {
-    "start": "05:00",
-    "stop": "05:27",
-    "channel": "10TV.in",
-    "channelId": "10TV.in",
-    "channelName": "10TV",
-    "startTs": 1798779600000,
-    "stopTs": 1798781220000,
-    "title": "Adrustam Live",
-    "desc": "An eminent astrologer provides insight and guidance regarding horoscopes and makes predictions for the various zodiac signs, live."
-  },
-  {
-    "start": "05:27",
-    "stop": "05:30",
-    "channel": "10TV.in",
-    "channelId": "10TV.in",
-    "channelName": "10TV",
-    "startTs": 1798781220000,
-    "stopTs": 1798781400000,
-    "title": "2 Minutes 12 Headlines",
-    "desc": "The host delivers twelve key headlines covering topics like governance, social issues, economics, sports, and politics, all within a concise two-minute segment."
-  },
-  {
-    "start": "05:30",
-    "stop": "06:00",
-    "channel": "10TV.in",
-    "channelId": "10TV.in",
-    "channelName": "10TV",
-    "startTs": 1798781400000,
-    "stopTs": 1798783200000,
-    "title": "11 AM News",
-    "desc": "The host presents the latest social, political and economic news updates and speaks about the recent developments from around the world."
-  },
-  {
-    "start": "06:00",
-    "stop": "06:27",
-    "channel": "10TV.in",
-    "channelId": "10TV.in",
-    "channelName": "10TV",
-    "startTs": 1798783200000,
-    "stopTs": 1798784820000,
-    "title": "Special / News",
-    "desc": "A special news segment spotlighting exclusive reports, investigative stories, and untold narratives."
-  },
-  {
-    "start": "06:27",
-    "stop": "06:30",
-    "channel": "10TV.in",
-    "channelId": "10TV.in",
-    "channelName": "10TV",
-    "startTs": 1798784820000,
-    "stopTs": 1798785000000,
-    "title": "2 Minutes 12 Headlines",
-    "desc": "The host collates and presents some of the most important news, updates and developments of the day in quick succession."
-  },
-  {
     "start": "06:30",
     "stop": "07:00",
     "channel": "10TV.in",
@@ -73,8 +7,8 @@
     "channelName": "10TV",
     "startTs": 1798785000000,
     "stopTs": 1798786800000,
-    "title": "12Pm News & World-20",
-    "desc": "Midday bulletin covering global headlines, breaking developments, and expert analysis from around the world-your window to international affairs."
+    "title": "12 PM News & World-20",
+    "desc": "The presenter shares the top 20 relevant updates in rapid succession on current affairs transpiring from across the world."
   },
   {
     "start": "07:00",
@@ -85,7 +19,7 @@
     "startTs": 1798786800000,
     "stopTs": 1798788420000,
     "title": "Gossips Garage",
-    "desc": "Celebrity scoops, viral trends, and entertainment buzz-your backstage pass to the world of glam and gossip."
+    "desc": "The host delivers an in-depth report on major political developments and the latest gossip surrounding politicians and their parties."
   },
   {
     "start": "07:27",
@@ -96,7 +30,7 @@
     "startTs": 1798788420000,
     "stopTs": 1798788600000,
     "title": "2 Minutes 12 Headlines",
-    "desc": "The host collates and presents some of the most important news, updates and developments of the day in quick succession."
+    "desc": "The host delivers twelve key headlines covering topics like governance, social issues, economics, sports, and politics, all within a concise two-minute segment."
   },
   {
     "start": "07:30",
@@ -1274,5 +1208,71 @@
     "stopTs": 1798956000000,
     "title": "11 AM News",
     "desc": "The host presents the latest social, political and economic news updates and speaks about the recent developments from around the world."
+  },
+  {
+    "start": "06:00",
+    "stop": "06:27",
+    "channel": "10TV.in",
+    "channelId": "10TV.in",
+    "channelName": "10TV",
+    "startTs": 1798956000000,
+    "stopTs": 1798957620000,
+    "title": "Special / News",
+    "desc": "A special news segment spotlighting exclusive reports, investigative stories, and untold narratives."
+  },
+  {
+    "start": "06:27",
+    "stop": "06:30",
+    "channel": "10TV.in",
+    "channelId": "10TV.in",
+    "channelName": "10TV",
+    "startTs": 1798957620000,
+    "stopTs": 1798957800000,
+    "title": "2 Minutes 12 Headlines",
+    "desc": "The host collates and presents some of the most important news, updates and developments of the day in quick succession."
+  },
+  {
+    "start": "06:30",
+    "stop": "07:00",
+    "channel": "10TV.in",
+    "channelId": "10TV.in",
+    "channelName": "10TV",
+    "startTs": 1798957800000,
+    "stopTs": 1798959600000,
+    "title": "12Pm News & World-20",
+    "desc": "Midday bulletin covering global headlines, breaking developments, and expert analysis from around the world-your window to international affairs."
+  },
+  {
+    "start": "07:00",
+    "stop": "07:27",
+    "channel": "10TV.in",
+    "channelId": "10TV.in",
+    "channelName": "10TV",
+    "startTs": 1798959600000,
+    "stopTs": 1798961220000,
+    "title": "Dream Home",
+    "desc": "The host sheds light on the latest updates on real estate and suggests useful tips about how to pick the best house on any budget."
+  },
+  {
+    "start": "07:27",
+    "stop": "07:30",
+    "channel": "10TV.in",
+    "channelId": "10TV.in",
+    "channelName": "10TV",
+    "startTs": 1798961220000,
+    "stopTs": 1798961400000,
+    "title": "2 Minutes 12 Headlines",
+    "desc": "The host collates and presents some of the most important news, updates and developments of the day in quick succession."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:30",
+    "channel": "10TV.in",
+    "channelId": "10TV.in",
+    "channelName": "10TV",
+    "startTs": 1798961400000,
+    "stopTs": 1798965000000,
+    "title": "Lunch Hour News",
+    "desc": "The host collates and presents the latest news updates and developments pertaining to society, business, economics, sports and culture."
   }
 ]

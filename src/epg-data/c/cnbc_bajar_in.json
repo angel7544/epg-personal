@@ -1,49 +1,5 @@
 [
   {
-    "start": "04:30",
-    "stop": "05:00",
-    "channel": "CNBCBajar.in",
-    "channelId": "CNBCBajar.in",
-    "channelName": "CNBC Bajar",
-    "startTs": 1798777800000,
-    "stopTs": 1798779600000,
-    "title": "Market Live",
-    "desc": "The host provides a detailed report on the latest updates and developments pertaining to the stock market, business and finance, live."
-  },
-  {
-    "start": "05:00",
-    "stop": "05:30",
-    "channel": "CNBCBajar.in",
-    "channelId": "CNBCBajar.in",
-    "channelName": "CNBC Bajar",
-    "startTs": 1798779600000,
-    "stopTs": 1798781400000,
-    "title": "Market Live",
-    "desc": "The host provides a detailed report on the latest updates and developments pertaining to the stock market, business and finance, live."
-  },
-  {
-    "start": "05:30",
-    "stop": "06:00",
-    "channel": "CNBCBajar.in",
-    "channelId": "CNBCBajar.in",
-    "channelName": "CNBC Bajar",
-    "startTs": 1798781400000,
-    "stopTs": 1798783200000,
-    "title": "Commodity Report",
-    "desc": "The host presents the latest news about commodity price changes and stock trends."
-  },
-  {
-    "start": "06:00",
-    "stop": "06:30",
-    "channel": "CNBCBajar.in",
-    "channelId": "CNBCBajar.in",
-    "channelName": "CNBC Bajar",
-    "startTs": 1798783200000,
-    "stopTs": 1798785000000,
-    "title": "Bajar Helpline",
-    "desc": "The hosts shed light on the latest stock market updates and team up with financial experts to guide prospective investors."
-  },
-  {
     "start": "06:30",
     "stop": "07:00",
     "channel": "CNBCBajar.in",
@@ -63,7 +19,7 @@
     "startTs": 1798786800000,
     "stopTs": 1798788600000,
     "title": "Aapni Company",
-    "desc": "The expert advisor helps understand a company&apos;s business and provides additional information about the financial performance of other companies."
+    "desc": "The host provides an insight into highly performing businesses by interviewing heads of various companies to talk about their firm&apos;s performance and results."
   },
   {
     "start": "07:30",
@@ -1087,5 +1043,49 @@
     "stopTs": 1798956000000,
     "title": "Stocks This Week",
     "desc": "Take a look at the fluctuations that have taken place in the stock market during the week."
+  },
+  {
+    "start": "06:00",
+    "stop": "06:30",
+    "channel": "CNBCBajar.in",
+    "channelId": "CNBCBajar.in",
+    "channelName": "CNBC Bajar",
+    "startTs": 1798956000000,
+    "stopTs": 1798957800000,
+    "title": "Commodity Report",
+    "desc": "The host presents the latest news about commodity price changes and stock trends."
+  },
+  {
+    "start": "06:30",
+    "stop": "07:00",
+    "channel": "CNBCBajar.in",
+    "channelId": "CNBCBajar.in",
+    "channelName": "CNBC Bajar",
+    "startTs": 1798957800000,
+    "stopTs": 1798959600000,
+    "title": "Market Trend",
+    "desc": "The host talks to financial experts about the current state of stock market and business opportunities that may interest prospective investors."
+  },
+  {
+    "start": "07:00",
+    "stop": "07:30",
+    "channel": "CNBCBajar.in",
+    "channelId": "CNBCBajar.in",
+    "channelName": "CNBC Bajar",
+    "startTs": 1798959600000,
+    "stopTs": 1798961400000,
+    "title": "Weekly Top Picks",
+    "desc": "Discover this week&apos;s top financial and market picks, handpicked for insightful investments and economic opportunities. Stay updated; watch now and learn more immediately today."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:00",
+    "channel": "CNBCBajar.in",
+    "channelId": "CNBCBajar.in",
+    "channelName": "CNBC Bajar",
+    "startTs": 1798961400000,
+    "stopTs": 1798963200000,
+    "title": "Market Masters Yogesh Bhatt",
+    "desc": "The host talks to important personalities in the world of business about market-related subject matters."
   }
 ]

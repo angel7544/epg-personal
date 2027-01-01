@@ -1,27 +1,5 @@
 [
   {
-    "start": "00:00",
-    "stop": "12:00",
-    "channel": "MegaTV.in",
-    "channelId": "MegaTV.in",
-    "channelName": "Mega TV",
-    "startTs": 1798761600000,
-    "stopTs": 1798804800000,
-    "title": "Shanmuga Kavasam",
-    "desc": "A comprehensive compilation of hymns dedicated to Lord Murugan played back to back."
-  },
-  {
-    "start": "04:00",
-    "stop": "06:30",
-    "channel": "MegaTV.in",
-    "channelId": "MegaTV.in",
-    "channelName": "Mega TV",
-    "startTs": 1798776000000,
-    "stopTs": 1798785000000,
-    "title": "Movie",
-    "desc": "The movie name is yet to be announced by the channel."
-  },
-  {
     "start": "06:30",
     "stop": "07:30",
     "channel": "MegaTV.in",
@@ -30,7 +8,7 @@
     "startTs": 1798785000000,
     "stopTs": 1798788600000,
     "title": "Pengal.com",
-    "desc": "All about accessories, jewelry, handicrafts and latest fashion trends - a show exclusively for women."
+    "desc": "The host provides the latest updates on accessories, jewellery, handicrafts, health, cookery and fashion trends for women of all ages."
   },
   {
     "start": "07:30",
@@ -77,17 +55,6 @@
     "desc": "Mayakkum Maalai narrates a romantic tale filled with emotional struggles, love, and drama."
   },
   {
-    "start": "12:00",
-    "stop": "13:30",
-    "channel": "MegaTV.in",
-    "channelId": "MegaTV.in",
-    "channelName": "Mega TV",
-    "startTs": 1798804800000,
-    "stopTs": 1798810200000,
-    "title": "Shanmuga Kavasam",
-    "desc": "A comprehensive compilation of hymns dedicated to Lord Murugan played back to back."
-  },
-  {
     "start": "12:30",
     "stop": "13:00",
     "channel": "MegaTV.in",
@@ -118,7 +85,7 @@
     "startTs": 1798810200000,
     "stopTs": 1798812000000,
     "title": "Kalaththai Vendra Kavignan",
-    "desc": "The host highlights the artistic work of a renowned Indian poet."
+    "desc": "The host talks about Kannadasan, a renowned Indian poet and sheds light on some of his notable works in the field of literature."
   },
   {
     "start": "14:00",
@@ -129,7 +96,7 @@
     "startTs": 1798812000000,
     "stopTs": 1798813800000,
     "title": "News",
-    "desc": "."
+    "desc": "Latest news and developments from across the world."
   },
   {
     "start": "14:30",
@@ -140,7 +107,7 @@
     "startTs": 1798813800000,
     "stopTs": 1798821000000,
     "title": "Pattimandram",
-    "desc": "Two groups of people engage in a debate about contemporary social issues."
+    "desc": "Tamil scholars participate in a debate judged by an experts&apos; panel and talk about various political and social issues affecting the nation."
   },
   {
     "start": "16:30",
@@ -151,7 +118,7 @@
     "startTs": 1798821000000,
     "stopTs": 1798824600000,
     "title": "Amuthaganam",
-    "desc": "A comprehensive compilation of evergreen Tamil songs is played back-to-back."
+    "desc": "An enchanting time with evergreen classical numbers."
   },
   {
     "start": "17:30",
@@ -162,7 +129,7 @@
     "startTs": 1798824600000,
     "stopTs": 1798833600000,
     "title": "Mayakkum Maalai",
-    "desc": "Several renowned singers deliver a captivating performance to enthral the audience."
+    "desc": "Mayakkum Maalai narrates a romantic tale filled with emotional struggles, love, and drama."
   },
   {
     "start": "20:00",
@@ -581,5 +548,16 @@
     "stopTs": 1798957800000,
     "title": "Movie",
     "desc": "The movie name is yet to be announced by the channel."
+  },
+  {
+    "start": "06:30",
+    "stop": "09:30",
+    "channel": "MegaTV.in",
+    "channelId": "MegaTV.in",
+    "channelName": "Mega TV",
+    "startTs": 1798957800000,
+    "stopTs": 1798968600000,
+    "title": "Sangeetham Santhosham",
+    "desc": "Music director Gangai Amaran hosts this programme where singers grouped into two teams sing songs of a genre from old movies and the latest ones."
   }
 ]

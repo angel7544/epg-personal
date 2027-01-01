@@ -1,82 +1,5 @@
 [
   {
-    "start": "04:35",
-    "stop": "05:00",
-    "channel": "SudarshanNews.in",
-    "channelId": "SudarshanNews.in",
-    "channelName": "Sudarshan News",
-    "startTs": 1798778100000,
-    "stopTs": 1798779600000,
-    "title": "News Bulletin",
-    "desc": "The host presents the latest news stories and developments pertaining to various political and socio-economic issues around the globe."
-  },
-  {
-    "start": "05:00",
-    "stop": "05:26",
-    "channel": "SudarshanNews.in",
-    "channelId": "SudarshanNews.in",
-    "channelName": "Sudarshan News",
-    "startTs": 1798779600000,
-    "stopTs": 1798781160000,
-    "title": "Promotional Content",
-    "desc": "Bringing the best in television."
-  },
-  {
-    "start": "05:26",
-    "stop": "05:34",
-    "channel": "SudarshanNews.in",
-    "channelId": "SudarshanNews.in",
-    "channelName": "Sudarshan News",
-    "startTs": 1798781160000,
-    "stopTs": 1798781640000,
-    "title": "5 Min 25 Khabar",
-    "desc": "The host presents a comprehensive and detailed coverage of the top twenty-five latest news and developments in five minutes."
-  },
-  {
-    "start": "05:34",
-    "stop": "05:53",
-    "channel": "SudarshanNews.in",
-    "channelId": "SudarshanNews.in",
-    "channelName": "Sudarshan News",
-    "startTs": 1798781640000,
-    "stopTs": 1798782780000,
-    "title": "Bulletin",
-    "desc": "Bulletin delivers concise updates on the latest news and important developments, covering key events and stories to keep viewers informed about current happenings across the country."
-  },
-  {
-    "start": "05:53",
-    "stop": "05:58",
-    "channel": "SudarshanNews.in",
-    "channelId": "SudarshanNews.in",
-    "channelName": "Sudarshan News",
-    "startTs": 1798782780000,
-    "stopTs": 1798783080000,
-    "title": "Flood News",
-    "desc": "The host shares the latest socio-political news from rural Maharashtra. Stay informed!"
-  },
-  {
-    "start": "05:58",
-    "stop": "06:27",
-    "channel": "SudarshanNews.in",
-    "channelId": "SudarshanNews.in",
-    "channelName": "Sudarshan News",
-    "startTs": 1798783080000,
-    "stopTs": 1798784820000,
-    "title": "Super Fast 100",
-    "desc": "The host shares the day&apos;s top 100 news stories at superfast speed, covering national politics, world headlines, business developments, crime updates, and sports highlights in a crisp roundup."
-  },
-  {
-    "start": "06:27",
-    "stop": "06:57",
-    "channel": "SudarshanNews.in",
-    "channelId": "SudarshanNews.in",
-    "channelName": "Sudarshan News",
-    "startTs": 1798784820000,
-    "stopTs": 1798786620000,
-    "title": "Reporter Live",
-    "desc": "Our reporters bring you the latest news and developments from around the country."
-  },
-  {
     "start": "06:57",
     "stop": "07:30",
     "channel": "SudarshanNews.in",
@@ -85,7 +8,7 @@
     "startTs": 1798786620000,
     "stopTs": 1798788600000,
     "title": "Khabar Dopahar",
-    "desc": "&apos;Khabar Dopahar&apos; delivers detailed news and info, hosted with a casual vibe."
+    "desc": "The host presents detailed information on the latest news stories, updates on current events and various other important matters."
   },
   {
     "start": "07:30",
@@ -1010,5 +933,60 @@
     "stopTs": 1798955580000,
     "title": "Bulletin",
     "desc": "Bulletin delivers concise updates on the latest news and important developments, covering key events and stories to keep viewers informed about current happenings across the country."
+  },
+  {
+    "start": "05:53",
+    "stop": "05:58",
+    "channel": "SudarshanNews.in",
+    "channelId": "SudarshanNews.in",
+    "channelName": "Sudarshan News",
+    "startTs": 1798955580000,
+    "stopTs": 1798955880000,
+    "title": "Flood News",
+    "desc": "The host shares the latest socio-political news from rural Maharashtra. Stay informed!"
+  },
+  {
+    "start": "05:58",
+    "stop": "06:27",
+    "channel": "SudarshanNews.in",
+    "channelId": "SudarshanNews.in",
+    "channelName": "Sudarshan News",
+    "startTs": 1798955880000,
+    "stopTs": 1798957620000,
+    "title": "India Book Of Records",
+    "desc": "A platform that documents significant events and fosters innovation and quality."
+  },
+  {
+    "start": "06:27",
+    "stop": "06:57",
+    "channel": "SudarshanNews.in",
+    "channelId": "SudarshanNews.in",
+    "channelName": "Sudarshan News",
+    "startTs": 1798957620000,
+    "stopTs": 1798959420000,
+    "title": "Reporter Live",
+    "desc": "Our reporters bring you the latest news and developments from around the country."
+  },
+  {
+    "start": "06:57",
+    "stop": "07:30",
+    "channel": "SudarshanNews.in",
+    "channelId": "SudarshanNews.in",
+    "channelName": "Sudarshan News",
+    "startTs": 1798959420000,
+    "stopTs": 1798961400000,
+    "title": "Khabar Dopahar",
+    "desc": "&apos;Khabar Dopahar&apos; delivers detailed news and info, hosted with a casual vibe."
+  },
+  {
+    "start": "07:30",
+    "stop": "07:58",
+    "channel": "SudarshanNews.in",
+    "channelId": "SudarshanNews.in",
+    "channelName": "Sudarshan News",
+    "startTs": 1798961400000,
+    "stopTs": 1798963080000,
+    "title": "Apna Uttrakhand",
+    "desc": "Catch Sudarshan News Live anytime for Uttarakhand stories on &apos;Apna Uttarakhand&apos;!"
   }
 ]

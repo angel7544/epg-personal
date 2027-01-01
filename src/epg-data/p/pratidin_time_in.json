@@ -1,38 +1,5 @@
 [
   {
-    "start": "04:30",
-    "stop": "05:00",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Pratidin Time",
-    "startTs": 1798777800000,
-    "stopTs": 1798779600000,
-    "title": "Jankar",
-    "desc": "The host presents information about the social, economic and political issues of the day and provides updates on current events."
-  },
-  {
-    "start": "05:00",
-    "stop": "05:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Pratidin Time",
-    "startTs": 1798779600000,
-    "stopTs": 1798781400000,
-    "title": "Khobor Ek Nazar",
-    "desc": "The host presents the latest updates and developments pertaining to various political and socio-economic issues across the nation."
-  },
-  {
-    "start": "05:30",
-    "stop": "06:30",
-    "channel": "PratidinTime.in",
-    "channelId": "PratidinTime.in",
-    "channelName": "Pratidin Time",
-    "startTs": 1798781400000,
-    "stopTs": 1798785000000,
-    "title": "Khabor Eakghonta",
-    "desc": "Hourly news bulletin offering concise updates on various topics and events in Assamese."
-  },
-  {
     "start": "06:30",
     "stop": "07:30",
     "channel": "PratidinTime.in",
@@ -41,7 +8,7 @@
     "startTs": 1798785000000,
     "stopTs": 1798788600000,
     "title": "Mid Day Prime",
-    "desc": "Your afternoon news bulletin to catch up on the main news stories of the day."
+    "desc": "The host presents comprehensive news updates from across India, along with discussions on governance, social, and political issues that shape the nation&apos;s current affairs."
   },
   {
     "start": "07:30",
@@ -669,5 +636,38 @@
     "stopTs": 1798956000000,
     "title": "News",
     "desc": "Regular updates on current events, delivering essential information to keep viewers informed throughout the day."
+  },
+  {
+    "start": "06:00",
+    "stop": "06:30",
+    "channel": "PratidinTime.in",
+    "channelId": "PratidinTime.in",
+    "channelName": "Pratidin Time",
+    "startTs": 1798956000000,
+    "stopTs": 1798957800000,
+    "title": "Carrier Point",
+    "desc": "Make smart career moves with expert advice, valuable insights, and practical guidance tailored for students and professionals navigating the path to success."
+  },
+  {
+    "start": "06:30",
+    "stop": "07:30",
+    "channel": "PratidinTime.in",
+    "channelId": "PratidinTime.in",
+    "channelName": "Pratidin Time",
+    "startTs": 1798957800000,
+    "stopTs": 1798961400000,
+    "title": "Mid Day Prime",
+    "desc": "Your afternoon news bulletin to catch up on the main news stories of the day."
+  },
+  {
+    "start": "07:30",
+    "stop": "10:30",
+    "channel": "PratidinTime.in",
+    "channelId": "PratidinTime.in",
+    "channelName": "Pratidin Time",
+    "startTs": 1798961400000,
+    "stopTs": 1798972200000,
+    "title": "Pt Cinema Hall",
+    "desc": "Viewers tune in for full-length films on television, settling in for drama, laughter, and story twists without leaving home."
   }
 ]

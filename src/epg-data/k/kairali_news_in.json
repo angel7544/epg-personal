@@ -1,16 +1,5 @@
 [
   {
-    "start": "04:30",
-    "stop": "06:30",
-    "channel": "KairaliNews.in",
-    "channelId": "KairaliNews.in",
-    "channelName": "Kairali News",
-    "startTs": 1798777800000,
-    "stopTs": 1798785000000,
-    "title": "News Time",
-    "desc": "Get the latest news, current affairs and major developments with detailed reports, live updates and analysis of events shaping the day."
-  },
-  {
     "start": "06:30",
     "stop": "07:00",
     "channel": "KairaliNews.in",
@@ -19,7 +8,7 @@
     "startTs": 1798785000000,
     "stopTs": 1798786800000,
     "title": "Mid Day News",
-    "desc": "Catch up on the day&apos;s top headlines with timely news coverage, live reports and updates on significant national and international events."
+    "desc": "The host delves into the latest socio-political and economic events around the globe and explains them in detail."
   },
   {
     "start": "07:00",
@@ -29,8 +18,8 @@
     "channelName": "Kairali News",
     "startTs": 1798786800000,
     "stopTs": 1798788600000,
-    "title": "Mid Day News",
-    "desc": "Catch up on the day&apos;s top headlines with timely news coverage, live reports and updates on significant national and international events."
+    "title": "Speed News",
+    "desc": "The host presents a quick update on the top stories of the day ranging from politics and business to sports and entertainment."
   },
   {
     "start": "07:30",
@@ -889,5 +878,38 @@
     "stopTs": 1798957800000,
     "title": "News Time",
     "desc": "Get the latest news, current affairs and major developments with detailed reports, live updates and analysis of events shaping the day."
+  },
+  {
+    "start": "06:30",
+    "stop": "07:00",
+    "channel": "KairaliNews.in",
+    "channelId": "KairaliNews.in",
+    "channelName": "Kairali News",
+    "startTs": 1798957800000,
+    "stopTs": 1798959600000,
+    "title": "Mid Day News",
+    "desc": "Catch up on the day&apos;s top headlines with timely news coverage, live reports and updates on significant national and international events."
+  },
+  {
+    "start": "07:00",
+    "stop": "07:30",
+    "channel": "KairaliNews.in",
+    "channelId": "KairaliNews.in",
+    "channelName": "Kairali News",
+    "startTs": 1798959600000,
+    "stopTs": 1798961400000,
+    "title": "Mid Day News",
+    "desc": "Catch up on the day&apos;s top headlines with timely news coverage, live reports and updates on significant national and international events."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:00",
+    "channel": "KairaliNews.in",
+    "channelId": "KairaliNews.in",
+    "channelName": "Kairali News",
+    "startTs": 1798961400000,
+    "stopTs": 1798963200000,
+    "title": "Noon Round Up",
+    "desc": "A concise summary of major stories and breaking developments, keeping viewers informed about current affairs, politics, business and more."
   }
 ]

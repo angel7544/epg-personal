@@ -1,49 +1,5 @@
 [
   {
-    "start": "04:30",
-    "stop": "05:00",
-    "channel": "BharatExpress.in",
-    "channelId": "BharatExpress.in",
-    "channelName": "Bharat Express",
-    "startTs": 1798777800000,
-    "stopTs": 1798779600000,
-    "title": "Bulletin",
-    "desc": "The host presents latest news highlights and updates from India and around the world in the political, economic and social sectors."
-  },
-  {
-    "start": "05:00",
-    "stop": "05:30",
-    "channel": "BharatExpress.in",
-    "channelId": "BharatExpress.in",
-    "channelName": "Bharat Express",
-    "startTs": 1798779600000,
-    "stopTs": 1798781400000,
-    "title": "Special Program / Express 25",
-    "desc": "The host presents the top 25 news updates concerning the political, social, economic and sports fronts from across the nation."
-  },
-  {
-    "start": "05:30",
-    "stop": "06:00",
-    "channel": "BharatExpress.in",
-    "channelId": "BharatExpress.in",
-    "channelName": "Bharat Express",
-    "startTs": 1798781400000,
-    "stopTs": 1798783200000,
-    "title": "Bharat Ki Awaaz",
-    "desc": "Ordinary citizens and experts voice their opinions on pressing national issues, government policies, and social challenges affecting everyday Indians."
-  },
-  {
-    "start": "06:00",
-    "stop": "06:30",
-    "channel": "BharatExpress.in",
-    "channelId": "BharatExpress.in",
-    "channelName": "Bharat Express",
-    "startTs": 1798783200000,
-    "stopTs": 1798785000000,
-    "title": "Express 100",
-    "desc": "The anchor provides the latest political, economic, social, and sports updates and stories from around the world."
-  },
-  {
     "start": "06:30",
     "stop": "07:00",
     "channel": "BharatExpress.in",
@@ -51,8 +7,8 @@
     "channelName": "Bharat Express",
     "startTs": 1798785000000,
     "stopTs": 1798786800000,
-    "title": "Bharat Ki Awaaz",
-    "desc": "Ordinary citizens and experts voice their opinions on pressing national issues, government policies, and social challenges affecting everyday Indians."
+    "title": "Bulletin",
+    "desc": "The host presents latest news highlights and updates from India and around the world in the political, economic and social sectors."
   },
   {
     "start": "07:00",
@@ -62,8 +18,8 @@
     "channelName": "Bharat Express",
     "startTs": 1798786800000,
     "stopTs": 1798788600000,
-    "title": "Vishva Vishesh",
-    "desc": "An in-depth look at global geopolitics, international conflicts, diplomatic shifts, and how world events impact India&apos;s strategic interests."
+    "title": "Special Program / Express 25",
+    "desc": "The host presents the top 25 news updates concerning the political, social, economic and sports fronts from across the nation."
   },
   {
     "start": "07:30",
@@ -1074,6 +1030,50 @@
     "channelName": "Bharat Express",
     "startTs": 1798954200000,
     "stopTs": 1798956000000,
+    "title": "Bharat Ki Awaaz",
+    "desc": "Ordinary citizens and experts voice their opinions on pressing national issues, government policies, and social challenges affecting everyday Indians."
+  },
+  {
+    "start": "06:00",
+    "stop": "06:30",
+    "channel": "BharatExpress.in",
+    "channelId": "BharatExpress.in",
+    "channelName": "Bharat Express",
+    "startTs": 1798956000000,
+    "stopTs": 1798957800000,
+    "title": "Express 100",
+    "desc": "The anchor provides the latest political, economic, social, and sports updates and stories from around the world."
+  },
+  {
+    "start": "06:30",
+    "stop": "07:00",
+    "channel": "BharatExpress.in",
+    "channelId": "BharatExpress.in",
+    "channelName": "Bharat Express",
+    "startTs": 1798957800000,
+    "stopTs": 1798959600000,
+    "title": "Bharat Ki Awaaz",
+    "desc": "Ordinary citizens and experts voice their opinions on pressing national issues, government policies, and social challenges affecting everyday Indians."
+  },
+  {
+    "start": "07:00",
+    "stop": "07:30",
+    "channel": "BharatExpress.in",
+    "channelId": "BharatExpress.in",
+    "channelName": "Bharat Express",
+    "startTs": 1798959600000,
+    "stopTs": 1798961400000,
+    "title": "Tisari Aankh",
+    "desc": "Investigative journalism goes beyond the surface to expose hidden scams, administrative lapses, and untold stories affecting public welfare."
+  },
+  {
+    "start": "07:30",
+    "stop": "08:00",
+    "channel": "BharatExpress.in",
+    "channelId": "BharatExpress.in",
+    "channelName": "Bharat Express",
+    "startTs": 1798961400000,
+    "stopTs": 1798963200000,
     "title": "Bharat Ki Awaaz",
     "desc": "Ordinary citizens and experts voice their opinions on pressing national issues, government policies, and social challenges affecting everyday Indians."
   }
