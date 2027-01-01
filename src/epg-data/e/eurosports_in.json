@@ -1,45 +1,23 @@
 [
   {
-    "start": "02:30",
-    "stop": "04:30",
+    "start": "04:45",
+    "stop": "08:15",
     "channel": "EUROSPORTSHD.in",
     "channelId": "EUROSPORTSHD.in",
     "channelName": "EUROSPORTS HD",
-    "startTs": 1798684200000,
-    "stopTs": 1798691400000,
-    "title": "AEW Dynamite",
-    "desc": "Professional wrestlers compete against each other in the AEW Dynamite event in order to emerge victorious and win the title."
+    "startTs": 1798778700000,
+    "stopTs": 1798791300000,
+    "title": "Live - Big Bash League Cricket",
+    "desc": "Professional cricket teams compete against each other in the Big Bash League in order to bag the coveted title and emerge victorious."
   },
   {
-    "start": "04:30",
-    "stop": "06:30",
-    "channel": "EUROSPORTSHD.in",
-    "channelId": "EUROSPORTSHD.in",
-    "channelName": "EUROSPORTS HD",
-    "startTs": 1798691400000,
-    "stopTs": 1798698600000,
-    "title": "Men&apos;s FIH Pro League",
-    "desc": "Professional teams compete against each other in the Men&apos;s FIH Pro League to emerge victorious and win the prestigious title."
-  },
-  {
-    "start": "06:30",
-    "stop": "08:00",
-    "channel": "EUROSPORTSHD.in",
-    "channelId": "EUROSPORTSHD.in",
-    "channelName": "EUROSPORTS HD",
-    "startTs": 1798698600000,
-    "stopTs": 1798704000000,
-    "title": "MMA",
-    "desc": "Professional mixed martial arts fighters from across the globe battle against each other in an attempt to win the coveted title."
-  },
-  {
-    "start": "08:00",
+    "start": "08:15",
     "stop": "12:00",
     "channel": "EUROSPORTSHD.in",
     "channelId": "EUROSPORTSHD.in",
     "channelName": "EUROSPORTS HD",
-    "startTs": 1798704000000,
-    "stopTs": 1798718400000,
+    "startTs": 1798791300000,
+    "stopTs": 1798804800000,
     "title": "Live - Big Bash League Cricket",
     "desc": "Professional cricket teams compete against each other in the Big Bash League in order to bag the coveted title and emerge victorious."
   },
@@ -49,21 +27,32 @@
     "channel": "EUROSPORTSHD.in",
     "channelId": "EUROSPORTSHD.in",
     "channelName": "EUROSPORTS HD",
-    "startTs": 1798718400000,
-    "stopTs": 1798720200000,
-    "title": "All In Texas Death Match; AEW PPV 2025",
-    "desc": "Bring the best in television."
+    "startTs": 1798804800000,
+    "stopTs": 1798806600000,
+    "title": "Dusty Rhodes; WWE&apos;s Greatest Moments",
+    "desc": "Showcasing iconic events that have shaped WWE history and thrilled fans for decades, from legendary heroes to shocking betrayals and epic battles."
   },
   {
     "start": "12:30",
+    "stop": "13:30",
+    "channel": "EUROSPORTSHD.in",
+    "channelId": "EUROSPORTSHD.in",
+    "channelName": "EUROSPORTS HD",
+    "startTs": 1798806600000,
+    "stopTs": 1798810200000,
+    "title": "Sienna; IMPACT in 60",
+    "desc": "The filmmaker highlights some of the most memorable matches, wrestlers, championships, factions and more from the 18-year history of Impact Wrestling."
+  },
+  {
+    "start": "13:30",
     "stop": "14:30",
     "channel": "EUROSPORTSHD.in",
     "channelId": "EUROSPORTSHD.in",
     "channelName": "EUROSPORTS HD",
-    "startTs": 1798720200000,
-    "stopTs": 1798727400000,
-    "title": "AEW Collision",
-    "desc": "Popular pro-wrestlers from the AEW Roster compete against each other in fights every Saturday to win the championship title."
+    "startTs": 1798810200000,
+    "stopTs": 1798813800000,
+    "title": "TNA Wrestling: Pehalwani Patakha",
+    "desc": "Highlights from the IMPACT wrestling series of TNA Wrestling, where professional wrestlers compete against each other for victory, in Hindi."
   },
   {
     "start": "14:30",
@@ -71,8 +60,8 @@
     "channel": "EUROSPORTSHD.in",
     "channelId": "EUROSPORTSHD.in",
     "channelName": "EUROSPORTS HD",
-    "startTs": 1798727400000,
-    "stopTs": 1798734600000,
+    "startTs": 1798813800000,
+    "stopTs": 1798821000000,
     "title": "Dutch Football League",
     "desc": "Professional football teams compete against each other in order to emerge victorious in the Eredivisie, a premier football tournament in the Netherlands."
   },
@@ -82,9 +71,75 @@
     "channel": "EUROSPORTSHD.in",
     "channelId": "EUROSPORTSHD.in",
     "channelName": "EUROSPORTS HD",
-    "startTs": 1798734600000,
-    "stopTs": 1798741800000,
+    "startTs": 1798821000000,
+    "stopTs": 1798828200000,
+    "title": "AEW Dynamite",
+    "desc": "Professional wrestlers compete against each other in the AEW Dynamite event in order to emerge victorious and win the title."
+  },
+  {
+    "start": "18:30",
+    "stop": "20:45",
+    "channel": "EUROSPORTSHD.in",
+    "channelId": "EUROSPORTSHD.in",
+    "channelName": "EUROSPORTS HD",
+    "startTs": 1798828200000,
+    "stopTs": 1798836300000,
+    "title": "Dutch Football League",
+    "desc": "Professional football teams compete against each other in order to emerge victorious in the Eredivisie, a premier football tournament in the Netherlands."
+  },
+  {
+    "start": "20:45",
+    "stop": "22:45",
+    "channel": "EUROSPORTSHD.in",
+    "channelId": "EUROSPORTSHD.in",
+    "channelName": "EUROSPORTS HD",
+    "startTs": 1798836300000,
+    "stopTs": 1798843500000,
+    "title": "AEW Dynamite",
+    "desc": "Professional wrestlers compete against each other in the AEW Dynamite event in order to emerge victorious and win the title."
+  },
+  {
+    "start": "22:45",
+    "stop": "23:30",
+    "channel": "EUROSPORTSHD.in",
+    "channelId": "EUROSPORTSHD.in",
+    "channelName": "EUROSPORTS HD",
+    "startTs": 1798843500000,
+    "stopTs": 1798846200000,
+    "title": "Ishant Sharma; Playing With Purpose",
+    "desc": ""
+  },
+  {
+    "start": "23:30",
+    "stop": "02:30",
+    "channel": "EUROSPORTSHD.in",
+    "channelId": "EUROSPORTSHD.in",
+    "channelName": "EUROSPORTS HD",
+    "startTs": 1798846200000,
+    "stopTs": 1798857000000,
+    "title": "Big Cricket League",
+    "desc": ""
+  },
+  {
+    "start": "02:30",
+    "stop": "04:30",
+    "channel": "EUROSPORTSHD.in",
+    "channelId": "EUROSPORTSHD.in",
+    "channelName": "EUROSPORTS HD",
+    "startTs": 1798857000000,
+    "stopTs": 1798864200000,
     "title": "TNA iMPACT!",
     "desc": "Professional wrestlers compete against some of the renowned names in one of the most recognised wrestling competitions in order to win."
+  },
+  {
+    "start": "04:30",
+    "stop": "05:00",
+    "channel": "EUROSPORTSHD.in",
+    "channelId": "EUROSPORTSHD.in",
+    "channelName": "EUROSPORTS HD",
+    "startTs": 1798864200000,
+    "stopTs": 1798866000000,
+    "title": "Entrances of the &apos;90s; WWE&apos;s Greatest Moments",
+    "desc": "Showcasing iconic events that have shaped WWE history and thrilled fans for decades, from legendary heroes to shocking betrayals and epic battles."
   }
 ]

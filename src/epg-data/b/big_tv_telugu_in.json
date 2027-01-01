@@ -1,36 +1,36 @@
 [
   {
-    "start": "05:24",
+    "start": "04:30",
+    "stop": "05:00",
+    "channel": "BIGTV.in",
+    "channelId": "BIGTV.in",
+    "channelName": "BIG TV Telugu",
+    "startTs": 1798777800000,
+    "stopTs": 1798779600000,
+    "title": "Big News @ 10 Am",
+    "desc": "The host presents the top news headlines and developments in the country."
+  },
+  {
+    "start": "05:00",
     "stop": "05:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798521840000,
-    "stopTs": 1798522200000,
-    "title": "News Express",
-    "desc": "The hosts present the latest news updates and major stories from around the world."
+    "startTs": 1798779600000,
+    "stopTs": 1798781400000,
+    "title": "Nene MLA",
+    "desc": "The host interacts with the candidates contesting for the post of MLA."
   },
   {
     "start": "05:30",
-    "stop": "06:00",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798522200000,
-    "stopTs": 1798524000000,
-    "title": "Morning Breaking",
-    "desc": "The host shares important political and socio-economic updates from across the world."
-  },
-  {
-    "start": "06:00",
     "stop": "06:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798524000000,
-    "stopTs": 1798525800000,
-    "title": "Morning Breaking",
-    "desc": "The host shares important political and socio-economic updates from across the world."
+    "startTs": 1798781400000,
+    "stopTs": 1798785000000,
+    "title": "Big News @ 11 Am",
+    "desc": "The host presents news about political, social, economic and other national events."
   },
   {
     "start": "06:30",
@@ -38,32 +38,21 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798525800000,
-    "stopTs": 1798527600000,
-    "title": "Morning Breaking",
-    "desc": "The host shares important political and socio-economic updates from across the world."
+    "startTs": 1798785000000,
+    "stopTs": 1798786800000,
+    "title": "Big News @ 12 Pm",
+    "desc": "The host presents the latest news updates from around the state and the nation."
   },
   {
     "start": "07:00",
-    "stop": "07:24",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798527600000,
-    "stopTs": 1798529040000,
-    "title": "Morning Breaking",
-    "desc": "The host shares important political and socio-economic updates from across the world."
-  },
-  {
-    "start": "07:24",
     "stop": "07:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798529040000,
-    "stopTs": 1798529400000,
-    "title": "News Express",
-    "desc": "The hosts present the latest news updates and major stories from around the world."
+    "startTs": 1798786800000,
+    "stopTs": 1798788600000,
+    "title": "Big TV News / Chota News",
+    "desc": "The host provides insights into the latest news; the host presents the major headlines."
   },
   {
     "start": "07:30",
@@ -71,10 +60,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798529400000,
-    "stopTs": 1798531200000,
-    "title": "The Hot Hour",
-    "desc": "."
+    "startTs": 1798788600000,
+    "stopTs": 1798790400000,
+    "title": "Big News @ 1 Pm",
+    "desc": "The host presents the top news stories surrounding various issues in the country."
   },
   {
     "start": "08:00",
@@ -82,109 +71,54 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798531200000,
-    "stopTs": 1798533000000,
-    "title": "The Hot Hour",
-    "desc": "."
+    "startTs": 1798790400000,
+    "stopTs": 1798792200000,
+    "title": "Nene MLA",
+    "desc": "The host interacts with the candidates contesting for the post of MLA."
   },
   {
     "start": "08:30",
-    "stop": "09:00",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798533000000,
-    "stopTs": 1798534800000,
-    "title": "Afternoon Breaking",
-    "desc": "AFTERNOON BREAKING."
-  },
-  {
-    "start": "09:00",
-    "stop": "09:24",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798534800000,
-    "stopTs": 1798536240000,
-    "title": "Afternoon Breaking",
-    "desc": "AFTERNOON BREAKING."
-  },
-  {
-    "start": "09:24",
     "stop": "09:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798536240000,
-    "stopTs": 1798536600000,
-    "title": "News Express",
-    "desc": "The hosts present the latest news updates and major stories from around the world."
+    "startTs": 1798792200000,
+    "stopTs": 1798795800000,
+    "title": "Big News @ 2 Pm",
+    "desc": "The host presents the latest news updates from around the state and the nation."
   },
   {
     "start": "09:30",
-    "stop": "10:00",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798536600000,
-    "stopTs": 1798538400000,
-    "title": "Afternoon Breaking",
-    "desc": "AFTERNOON BREAKING."
-  },
-  {
-    "start": "10:00",
     "stop": "10:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798538400000,
-    "stopTs": 1798540200000,
-    "title": "50 Reporters",
-    "desc": "."
+    "startTs": 1798795800000,
+    "stopTs": 1798799400000,
+    "title": "Big News @ 3 Pm",
+    "desc": "The host provides the latest updates and stories from around the country."
   },
   {
     "start": "10:30",
-    "stop": "11:24",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798540200000,
-    "stopTs": 1798543440000,
-    "title": "Evening Show",
-    "desc": "."
-  },
-  {
-    "start": "11:24",
     "stop": "11:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798543440000,
-    "stopTs": 1798543800000,
-    "title": "News Express",
-    "desc": "The hosts present the latest news updates and major stories from around the world."
+    "startTs": 1798799400000,
+    "stopTs": 1798803000000,
+    "title": "Big News @ 4 Pm",
+    "desc": "The host presents the top news headlines surrounding various issues in the country."
   },
   {
     "start": "11:30",
-    "stop": "12:00",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798543800000,
-    "stopTs": 1798545600000,
-    "title": "Evening Show",
-    "desc": "."
-  },
-  {
-    "start": "12:00",
     "stop": "12:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798545600000,
-    "stopTs": 1798547400000,
-    "title": "Akasa Ramanna",
-    "desc": "The host presents an in-depth analysis of some of the most important political updates."
+    "startTs": 1798803000000,
+    "stopTs": 1798806600000,
+    "title": "Big News @ 5 Pm",
+    "desc": "The host presents the latest news and developments from around the country."
   },
   {
     "start": "12:30",
@@ -192,10 +126,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798547400000,
-    "stopTs": 1798549200000,
-    "title": "Pranteeyam",
-    "desc": "."
+    "startTs": 1798806600000,
+    "stopTs": 1798808400000,
+    "title": "Big News @ 6 Pm",
+    "desc": "The host provides the latest updates and stories from around the country."
   },
   {
     "start": "13:00",
@@ -203,10 +137,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798549200000,
-    "stopTs": 1798551000000,
-    "title": "Big Dialogue",
-    "desc": "BIG DIALOGUE."
+    "startTs": 1798808400000,
+    "stopTs": 1798810200000,
+    "title": "Nene MLA",
+    "desc": "The host interacts with the candidates contesting for the post of MLA."
   },
   {
     "start": "13:30",
@@ -214,10 +148,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798551000000,
-    "stopTs": 1798552800000,
-    "title": "DNA",
-    "desc": "."
+    "startTs": 1798810200000,
+    "stopTs": 1798812000000,
+    "title": "Big News @ 7 Pm",
+    "desc": "The host presents the latest updates from around the state and the nation."
   },
   {
     "start": "14:00",
@@ -225,32 +159,21 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798552800000,
-    "stopTs": 1798554600000,
-    "title": "DNA",
-    "desc": "."
+    "startTs": 1798812000000,
+    "stopTs": 1798813800000,
+    "title": "Telangana Yudham",
+    "desc": "The host sheds light on various socio-political issues concerning the state of Telangana."
   },
   {
     "start": "14:30",
-    "stop": "15:00",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798554600000,
-    "stopTs": 1798556400000,
-    "title": "Meet The Editors",
-    "desc": "The hosts engage editors in debates, analysing key political developments."
-  },
-  {
-    "start": "15:00",
     "stop": "15:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798556400000,
-    "stopTs": 1798558200000,
-    "title": "Bindas News",
-    "desc": "."
+    "startTs": 1798813800000,
+    "stopTs": 1798817400000,
+    "title": "Prime Time With PV",
+    "desc": "Host PV Srinivas invites guests to debate on matters of local and national significance."
   },
   {
     "start": "15:30",
@@ -258,10 +181,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798558200000,
-    "stopTs": 1798560000000,
-    "title": "Round Up News",
-    "desc": "The host presents information about the social, economic and political issues of the day."
+    "startTs": 1798817400000,
+    "stopTs": 1798819200000,
+    "title": "Big News @ 9 Pm",
+    "desc": "The host presents the latest news updates from around the state and the nation."
   },
   {
     "start": "16:00",
@@ -269,10 +192,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798560000000,
-    "stopTs": 1798561800000,
-    "title": "The View",
-    "desc": "The host interviews prominent personalities about their lives and works."
+    "startTs": 1798819200000,
+    "stopTs": 1798821000000,
+    "title": "Khatarnak Vartalu",
+    "desc": "The host visits various places and seeks public opinion on the problems faced by them."
   },
   {
     "start": "16:30",
@@ -280,10 +203,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798561800000,
-    "stopTs": 1798563600000,
-    "title": "Night Breaking",
-    "desc": "NIGHT BREAKING."
+    "startTs": 1798821000000,
+    "stopTs": 1798822800000,
+    "title": "Big News @ 10 Pm",
+    "desc": "The host presents the latest news updates from around the state and the nation."
   },
   {
     "start": "17:00",
@@ -291,10 +214,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798563600000,
-    "stopTs": 1798565400000,
-    "title": "Cinema / Crime",
-    "desc": "."
+    "startTs": 1798822800000,
+    "stopTs": 1798824600000,
+    "title": "Telangana Yudham",
+    "desc": "The host sheds light on various socio-political issues concerning the state of Telangana."
   },
   {
     "start": "17:30",
@@ -302,10 +225,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798565400000,
-    "stopTs": 1798567200000,
-    "title": "Night Breaking",
-    "desc": "NIGHT BREAKING."
+    "startTs": 1798824600000,
+    "stopTs": 1798826400000,
+    "title": "Big Night",
+    "desc": "The host shares the latest news from the country&apos;s political and socio-economic landscape."
   },
   {
     "start": "18:00",
@@ -313,43 +236,43 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798567200000,
-    "stopTs": 1798569000000,
-    "title": "Night Breaking",
-    "desc": "NIGHT BREAKING."
+    "startTs": 1798826400000,
+    "stopTs": 1798828200000,
+    "title": "Nene MLA",
+    "desc": "The host interacts with the candidates contesting for the post of MLA."
   },
   {
     "start": "18:30",
-    "stop": "19:00",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798569000000,
-    "stopTs": 1798570800000,
-    "title": "Meet The Editors",
-    "desc": "The hosts engage editors in debates, analysing key political developments."
-  },
-  {
-    "start": "19:00",
     "stop": "19:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798570800000,
-    "stopTs": 1798572600000,
-    "title": "Akasa Ramanna",
-    "desc": "The host presents an in-depth analysis of some of the most important political updates."
+    "startTs": 1798828200000,
+    "stopTs": 1798831800000,
+    "title": "Prime Time",
+    "desc": "The host presents latest updates on sports, politics and entertainment."
   },
   {
     "start": "19:30",
+    "stop": "20:00",
+    "channel": "BIGTV.in",
+    "channelId": "BIGTV.in",
+    "channelName": "BIG TV Telugu",
+    "startTs": 1798831800000,
+    "stopTs": 1798833600000,
+    "title": "Big Night",
+    "desc": "The host shares the latest news from the country&apos;s political and socio-economic landscape."
+  },
+  {
+    "start": "20:00",
     "stop": "20:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798572600000,
-    "stopTs": 1798576200000,
-    "title": "DNA",
-    "desc": "."
+    "startTs": 1798833600000,
+    "stopTs": 1798835400000,
+    "title": "Khatarnak Vartalu",
+    "desc": "The host visits various places and seeks public opinion on the problems faced by them."
   },
   {
     "start": "20:30",
@@ -357,10 +280,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798576200000,
-    "stopTs": 1798578000000,
-    "title": "Night Breaking",
-    "desc": "NIGHT BREAKING."
+    "startTs": 1798835400000,
+    "stopTs": 1798837200000,
+    "title": "Big Night",
+    "desc": "The host shares the latest news from the country&apos;s political and socio-economic landscape."
   },
   {
     "start": "21:00",
@@ -368,10 +291,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798578000000,
-    "stopTs": 1798579800000,
-    "title": "Night Breaking",
-    "desc": "NIGHT BREAKING."
+    "startTs": 1798837200000,
+    "stopTs": 1798839000000,
+    "title": "Andhra Yudham",
+    "desc": "The host presents updates pertaining to the election fervour in Andhra Pradesh."
   },
   {
     "start": "21:30",
@@ -379,10 +302,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798579800000,
-    "stopTs": 1798581600000,
-    "title": "The View",
-    "desc": "The host interviews prominent personalities about their lives and works."
+    "startTs": 1798839000000,
+    "stopTs": 1798840800000,
+    "title": "Big Night",
+    "desc": "The host shares the latest news from the country&apos;s political and socio-economic landscape."
   },
   {
     "start": "22:00",
@@ -390,10 +313,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798581600000,
-    "stopTs": 1798583400000,
-    "title": "Meet The Editors",
-    "desc": "The hosts engage editors in debates, analysing key political developments."
+    "startTs": 1798840800000,
+    "stopTs": 1798842600000,
+    "title": "Veekshanam",
+    "desc": "The host sheds light on the infotainment news stories from around the country."
   },
   {
     "start": "22:30",
@@ -401,10 +324,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798583400000,
-    "stopTs": 1798585200000,
-    "title": "Night Breaking",
-    "desc": "NIGHT BREAKING."
+    "startTs": 1798842600000,
+    "stopTs": 1798844400000,
+    "title": "Big Night",
+    "desc": "The host shares the latest news from the country&apos;s political and socio-economic landscape."
   },
   {
     "start": "23:00",
@@ -412,32 +335,21 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798585200000,
-    "stopTs": 1798587000000,
-    "title": "Night Breaking",
-    "desc": "NIGHT BREAKING."
+    "startTs": 1798844400000,
+    "stopTs": 1798846200000,
+    "title": "Khatarnak Vartalu",
+    "desc": "The host visits various places and seeks public opinion on the problems faced by them."
   },
   {
     "start": "23:30",
-    "stop": "00:00",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798587000000,
-    "stopTs": 1798588800000,
-    "title": "DNA",
-    "desc": "."
-  },
-  {
-    "start": "00:00",
     "stop": "00:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798588800000,
-    "stopTs": 1798590600000,
-    "title": "DNA",
-    "desc": "."
+    "startTs": 1798846200000,
+    "stopTs": 1798849800000,
+    "title": "Prime Time",
+    "desc": "The host presents latest updates on sports, politics and entertainment."
   },
   {
     "start": "00:30",
@@ -445,32 +357,21 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798590600000,
-    "stopTs": 1798592400000,
-    "title": "Morning Show",
-    "desc": "."
+    "startTs": 1798849800000,
+    "stopTs": 1798851600000,
+    "title": "Big News @ 6 Am",
+    "desc": "The host presents the latest news on various topics of local and national interest."
   },
   {
     "start": "01:00",
-    "stop": "01:24",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798592400000,
-    "stopTs": 1798593840000,
-    "title": "Yoga",
-    "desc": "A yoga expert shares wellness tips to improve strength and achieve mental clarity."
-  },
-  {
-    "start": "01:24",
     "stop": "01:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798593840000,
-    "stopTs": 1798594200000,
-    "title": "News Express",
-    "desc": "The hosts present the latest news updates and major stories from around the world."
+    "startTs": 1798851600000,
+    "stopTs": 1798853400000,
+    "title": "Devotional Village",
+    "desc": "A spiritual leader shares words of wisdom and discusses ways to live a righteous life."
   },
   {
     "start": "01:30",
@@ -478,10 +379,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798594200000,
-    "stopTs": 1798596000000,
-    "title": "Suprabhatham",
-    "desc": "Religious leaders recite morning prayers and sing devotional songs in praise of God."
+    "startTs": 1798853400000,
+    "stopTs": 1798855200000,
+    "title": "Big News @ 7 Am",
+    "desc": "The host presents the latest news and developments from around the country."
   },
   {
     "start": "02:00",
@@ -489,10 +390,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798596000000,
-    "stopTs": 1798597800000,
-    "title": "Suprabhatham",
-    "desc": "Religious leaders recite morning prayers and sing devotional songs in praise of God."
+    "startTs": 1798855200000,
+    "stopTs": 1798857000000,
+    "title": "Outlook",
+    "desc": "The host provides comprehensive insights into the latest news stories impacting people."
   },
   {
     "start": "02:30",
@@ -500,10 +401,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798597800000,
-    "stopTs": 1798599600000,
-    "title": "Suprabhatham",
-    "desc": "Religious leaders recite morning prayers and sing devotional songs in praise of God."
+    "startTs": 1798857000000,
+    "stopTs": 1798858800000,
+    "title": "Big News @ 8 Am",
+    "desc": "The host presents the latest news updates from around the state and the nation."
   },
   {
     "start": "03:00",
@@ -511,10 +412,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798599600000,
-    "stopTs": 1798601400000,
-    "title": "Suprabhatham",
-    "desc": "Religious leaders recite morning prayers and sing devotional songs in praise of God."
+    "startTs": 1798858800000,
+    "stopTs": 1798860600000,
+    "title": "Andhra Yudham",
+    "desc": "The host presents updates pertaining to the election fervour in Andhra Pradesh."
   },
   {
     "start": "03:30",
@@ -522,10 +423,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798601400000,
-    "stopTs": 1798603200000,
-    "title": "Suprabhatham",
-    "desc": "Religious leaders recite morning prayers and sing devotional songs in praise of God."
+    "startTs": 1798860600000,
+    "stopTs": 1798862400000,
+    "title": "Big News @ 9 Am",
+    "desc": "The host presents the latest news on a range of issues of local and national interest."
   },
   {
     "start": "04:00",
@@ -533,208 +434,109 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798603200000,
-    "stopTs": 1798605000000,
-    "title": "100 News",
-    "desc": "The host presents the top news stories pertaining to various issues."
+    "startTs": 1798862400000,
+    "stopTs": 1798864200000,
+    "title": "Khatarnak Vartalu",
+    "desc": "The host visits various places and seeks public opinion on the problems faced by them."
   },
   {
     "start": "04:30",
-    "stop": "05:24",
+    "stop": "05:00",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798605000000,
-    "stopTs": 1798608240000,
-    "title": "Morning Breaking",
-    "desc": "The host shares important political and socio-economic updates from across the world."
+    "startTs": 1798864200000,
+    "stopTs": 1798866000000,
+    "title": "Big News @ 10 Am",
+    "desc": "The host presents the top news headlines and developments in the country."
   },
   {
-    "start": "05:24",
+    "start": "05:00",
     "stop": "05:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798608240000,
-    "stopTs": 1798608600000,
-    "title": "News Express",
-    "desc": "The hosts present the latest news updates and major stories from around the world."
+    "startTs": 1798866000000,
+    "stopTs": 1798867800000,
+    "title": "Veekshanam",
+    "desc": "The host sheds light on the infotainment news stories from around the country."
   },
   {
     "start": "05:30",
-    "stop": "06:00",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798608600000,
-    "stopTs": 1798610400000,
-    "title": "Morning Breaking",
-    "desc": "The host shares important political and socio-economic updates from across the world."
-  },
-  {
-    "start": "06:00",
     "stop": "06:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798610400000,
-    "stopTs": 1798612200000,
-    "title": "Morning Breaking",
-    "desc": "The host shares important political and socio-economic updates from across the world."
+    "startTs": 1798867800000,
+    "stopTs": 1798871400000,
+    "title": "Big News @ 11 Am",
+    "desc": "The host presents news about political, social, economic and other national events."
   },
   {
     "start": "06:30",
-    "stop": "07:00",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798612200000,
-    "stopTs": 1798614000000,
-    "title": "Morning Breaking",
-    "desc": "The host shares important political and socio-economic updates from across the world."
-  },
-  {
-    "start": "07:00",
-    "stop": "07:24",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798614000000,
-    "stopTs": 1798615440000,
-    "title": "Morning Breaking",
-    "desc": "The host shares important political and socio-economic updates from across the world."
-  },
-  {
-    "start": "07:24",
     "stop": "07:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798615440000,
-    "stopTs": 1798615800000,
-    "title": "News Express",
-    "desc": "The hosts present the latest news updates and major stories from around the world."
+    "startTs": 1798871400000,
+    "stopTs": 1798875000000,
+    "title": "Big News @ 12 Pm",
+    "desc": "The host presents the latest news updates from around the state and the nation."
   },
   {
     "start": "07:30",
-    "stop": "08:00",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798615800000,
-    "stopTs": 1798617600000,
-    "title": "The Hot Hour",
-    "desc": "."
-  },
-  {
-    "start": "08:00",
     "stop": "08:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798617600000,
-    "stopTs": 1798619400000,
-    "title": "The Hot Hour",
-    "desc": "."
+    "startTs": 1798875000000,
+    "stopTs": 1798878600000,
+    "title": "Big News @ 1 Pm",
+    "desc": "The host presents the top news stories surrounding various issues in the country."
   },
   {
     "start": "08:30",
-    "stop": "09:00",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798619400000,
-    "stopTs": 1798621200000,
-    "title": "Afternoon Breaking",
-    "desc": "AFTERNOON BREAKING."
-  },
-  {
-    "start": "09:00",
-    "stop": "09:24",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798621200000,
-    "stopTs": 1798622640000,
-    "title": "Afternoon Breaking",
-    "desc": "AFTERNOON BREAKING."
-  },
-  {
-    "start": "09:24",
     "stop": "09:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798622640000,
-    "stopTs": 1798623000000,
-    "title": "News Express",
-    "desc": "The hosts present the latest news updates and major stories from around the world."
+    "startTs": 1798878600000,
+    "stopTs": 1798882200000,
+    "title": "Big News @ 2 Pm",
+    "desc": "The host presents the latest news updates from around the state and the nation."
   },
   {
     "start": "09:30",
-    "stop": "10:00",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798623000000,
-    "stopTs": 1798624800000,
-    "title": "Afternoon Breaking",
-    "desc": "AFTERNOON BREAKING."
-  },
-  {
-    "start": "10:00",
     "stop": "10:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798624800000,
-    "stopTs": 1798626600000,
-    "title": "50 Reporters",
-    "desc": "."
+    "startTs": 1798882200000,
+    "stopTs": 1798885800000,
+    "title": "Big News @ 3 Pm",
+    "desc": "The host provides the latest updates and stories from around the country."
   },
   {
     "start": "10:30",
-    "stop": "11:24",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798626600000,
-    "stopTs": 1798629840000,
-    "title": "Evening Show",
-    "desc": "."
-  },
-  {
-    "start": "11:24",
     "stop": "11:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798629840000,
-    "stopTs": 1798630200000,
-    "title": "News Express",
-    "desc": "The hosts present the latest news updates and major stories from around the world."
+    "startTs": 1798885800000,
+    "stopTs": 1798889400000,
+    "title": "Big News @ 4 Pm",
+    "desc": "The host presents the top news headlines surrounding various issues in the country."
   },
   {
     "start": "11:30",
-    "stop": "12:00",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798630200000,
-    "stopTs": 1798632000000,
-    "title": "Evening Show",
-    "desc": "."
-  },
-  {
-    "start": "12:00",
     "stop": "12:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798632000000,
-    "stopTs": 1798633800000,
-    "title": "Akasa Ramanna",
-    "desc": "The host presents an in-depth analysis of some of the most important political updates."
+    "startTs": 1798889400000,
+    "stopTs": 1798893000000,
+    "title": "Big News @ 5 Pm",
+    "desc": "The host presents the latest news and developments from around the country."
   },
   {
     "start": "12:30",
@@ -742,10 +544,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798633800000,
-    "stopTs": 1798635600000,
-    "title": "Pranteeyam",
-    "desc": "."
+    "startTs": 1798893000000,
+    "stopTs": 1798894800000,
+    "title": "Big News @ 6 Pm",
+    "desc": "The host provides the latest updates and stories from around the country."
   },
   {
     "start": "13:00",
@@ -753,10 +555,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798635600000,
-    "stopTs": 1798637400000,
-    "title": "Big Dialogue",
-    "desc": "BIG DIALOGUE."
+    "startTs": 1798894800000,
+    "stopTs": 1798896600000,
+    "title": "Andhra Yudham",
+    "desc": "The host presents updates pertaining to the election fervour in Andhra Pradesh."
   },
   {
     "start": "13:30",
@@ -764,10 +566,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798637400000,
-    "stopTs": 1798639200000,
-    "title": "DNA",
-    "desc": "."
+    "startTs": 1798896600000,
+    "stopTs": 1798898400000,
+    "title": "Big News @ 7 Pm",
+    "desc": "The host presents the latest updates from around the state and the nation."
   },
   {
     "start": "14:00",
@@ -775,32 +577,21 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798639200000,
-    "stopTs": 1798641000000,
-    "title": "DNA",
-    "desc": "."
+    "startTs": 1798898400000,
+    "stopTs": 1798900200000,
+    "title": "Veekshanam",
+    "desc": "The host sheds light on the infotainment news stories from around the country."
   },
   {
     "start": "14:30",
-    "stop": "15:00",
-    "channel": "BIGTV.in",
-    "channelId": "BIGTV.in",
-    "channelName": "BIG TV Telugu",
-    "startTs": 1798641000000,
-    "stopTs": 1798642800000,
-    "title": "Meet The Editors",
-    "desc": "The hosts engage editors in debates, analysing key political developments."
-  },
-  {
-    "start": "15:00",
     "stop": "15:30",
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798642800000,
-    "stopTs": 1798644600000,
-    "title": "Bindas News",
-    "desc": "."
+    "startTs": 1798900200000,
+    "stopTs": 1798903800000,
+    "title": "Prime Time",
+    "desc": "The host presents latest updates on sports, politics and entertainment."
   },
   {
     "start": "15:30",
@@ -808,10 +599,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798644600000,
-    "stopTs": 1798646400000,
-    "title": "Round Up News",
-    "desc": "The host presents information about the social, economic and political issues of the day."
+    "startTs": 1798903800000,
+    "stopTs": 1798905600000,
+    "title": "Outlook",
+    "desc": "The host provides comprehensive insights into the latest news stories impacting people."
   },
   {
     "start": "16:00",
@@ -819,10 +610,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798646400000,
-    "stopTs": 1798648200000,
-    "title": "The View",
-    "desc": "The host interviews prominent personalities about their lives and works."
+    "startTs": 1798905600000,
+    "stopTs": 1798907400000,
+    "title": "Khatarnak Vartalu",
+    "desc": "The host visits various places and seeks public opinion on the problems faced by them."
   },
   {
     "start": "16:30",
@@ -830,10 +621,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798648200000,
-    "stopTs": 1798650000000,
-    "title": "Night Breaking",
-    "desc": "NIGHT BREAKING."
+    "startTs": 1798907400000,
+    "stopTs": 1798909200000,
+    "title": "Big News @ 10 Pm",
+    "desc": "The host presents the latest news updates from around the state and the nation."
   },
   {
     "start": "17:00",
@@ -841,10 +632,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798650000000,
-    "stopTs": 1798651800000,
-    "title": "Cinema / Crime",
-    "desc": "."
+    "startTs": 1798909200000,
+    "stopTs": 1798911000000,
+    "title": "Andhra Yudham",
+    "desc": "The host presents updates pertaining to the election fervour in Andhra Pradesh."
   },
   {
     "start": "17:30",
@@ -852,10 +643,10 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798651800000,
-    "stopTs": 1798653600000,
-    "title": "Night Breaking",
-    "desc": "NIGHT BREAKING."
+    "startTs": 1798911000000,
+    "stopTs": 1798912800000,
+    "title": "Big Night",
+    "desc": "The host shares the latest news from the country&apos;s political and socio-economic landscape."
   },
   {
     "start": "18:00",
@@ -863,9 +654,9 @@
     "channel": "BIGTV.in",
     "channelId": "BIGTV.in",
     "channelName": "BIG TV Telugu",
-    "startTs": 1798653600000,
-    "stopTs": 1798655400000,
-    "title": "Night Breaking",
-    "desc": "NIGHT BREAKING."
+    "startTs": 1798912800000,
+    "stopTs": 1798914600000,
+    "title": "Veekshanam",
+    "desc": "The host sheds light on the infotainment news stories from around the country."
   }
 ]
