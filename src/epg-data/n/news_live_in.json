@@ -1,300 +1,36 @@
 [
   {
-    "start": "06:30",
-    "stop": "07:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798785000000,
-    "stopTs": 1798788600000,
-    "title": "Mid Day Live",
-    "desc": "The host presents the latest news updates and developments pertaining to social, political and economic issues around the nation, live."
-  },
-  {
-    "start": "07:30",
-    "stop": "10:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798788600000,
-    "stopTs": 1798799400000,
-    "title": "Assamese Telefilm",
-    "desc": "Screening of a popular Assamese telefilm, showcasing regional talent."
-  },
-  {
-    "start": "09:00",
-    "stop": "10:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798794000000,
-    "stopTs": 1798799400000,
-    "title": "Afternoon Prime",
-    "desc": "The host presents latest updates, top stories and other developments pertaining to the social, political and economic issues of the day."
-  },
-  {
-    "start": "10:30",
-    "stop": "11:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798799400000,
-    "stopTs": 1798803000000,
-    "title": "8Pm Show",
-    "desc": "Prime-time show bringing major news updates and key discussions of the day."
-  },
-  {
-    "start": "11:30",
-    "stop": "13:00",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798803000000,
-    "stopTs": 1798808400000,
-    "title": "Guwahati Live",
-    "desc": "Live coverage of Guwahati news, including politics, elections, and weather updates."
-  },
-  {
-    "start": "12:30",
-    "stop": "14:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798806600000,
-    "stopTs": 1798813800000,
-    "title": "Prime Time News",
-    "desc": "The host sheds light on the biggest developments that have taken place internationally and locally and also features interviews of experts and famous personalities."
-  },
-  {
-    "start": "13:00",
-    "stop": "14:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798808400000,
-    "stopTs": 1798813800000,
-    "title": "Assamese Prime Time",
-    "desc": "Comprehensive evening news covering top stories from Assam and beyond."
-  },
-  {
-    "start": "14:30",
-    "stop": "15:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798813800000,
-    "stopTs": 1798817400000,
-    "title": "8Pm Show",
-    "desc": "Prime-time show bringing major news updates and key discussions of the day."
-  },
-  {
-    "start": "15:30",
-    "stop": "16:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798817400000,
-    "stopTs": 1798821000000,
-    "title": "Super Prime Time",
-    "desc": "The host covers the latest news on social issues, politics, sports, and finance."
-  },
-  {
-    "start": "16:30",
-    "stop": "17:00",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798821000000,
-    "stopTs": 1798822800000,
-    "title": "Live At 10",
-    "desc": "The host interviews prominent celebrities live about their personal and professional lives."
-  },
-  {
-    "start": "17:00",
-    "stop": "17:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798822800000,
-    "stopTs": 1798824600000,
-    "title": "Noixo Guwahati",
-    "desc": "Round-up of the day&apos;s main stories."
-  },
-  {
-    "start": "17:30",
-    "stop": "18:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798824600000,
-    "stopTs": 1798828200000,
-    "title": "Noixho Batori",
-    "desc": "A detailed news bulletin highlighting key developments across Assam."
-  },
-  {
-    "start": "18:30",
-    "stop": "19:00",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798828200000,
-    "stopTs": 1798830000000,
-    "title": "Teleshopping",
-    "desc": "Learn about a wide selection of products and take advantage of a convenient method of shopping from home."
-  },
-  {
-    "start": "19:00",
-    "stop": "19:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798830000000,
-    "stopTs": 1798831800000,
-    "title": "Teleshopping",
-    "desc": "Learn about a wide selection of products and take advantage of a convenient method of shopping from home."
-  },
-  {
-    "start": "19:30",
-    "stop": "20:00",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798831800000,
-    "stopTs": 1798833600000,
-    "title": "Repeat Show",
-    "desc": "Rebroadcast of previously aired shows and episodes for viewers who missed them"
-  },
-  {
-    "start": "20:00",
-    "stop": "20:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798833600000,
-    "stopTs": 1798835400000,
-    "title": "Repeat Show",
-    "desc": "Rebroadcast of previously aired shows and episodes for viewers who missed them"
-  },
-  {
-    "start": "20:30",
-    "stop": "21:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798835400000,
-    "stopTs": 1798839000000,
-    "title": "Repeat Show",
-    "desc": "Rebroadcast of previously aired shows and episodes for viewers who missed them"
-  },
-  {
-    "start": "21:30",
-    "stop": "22:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798839000000,
-    "stopTs": 1798842600000,
-    "title": "Repeat Show",
-    "desc": "Rebroadcast of previously aired shows and episodes for viewers who missed them"
-  },
-  {
-    "start": "22:30",
-    "stop": "23:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798842600000,
-    "stopTs": 1798846200000,
-    "title": "Repeat Show",
-    "desc": "Rebroadcast of previously aired shows and episodes for viewers who missed them"
-  },
-  {
-    "start": "23:30",
-    "stop": "00:00",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798846200000,
-    "stopTs": 1798848000000,
-    "title": "Repeat Show",
-    "desc": "Rebroadcast of previously aired shows and episodes for viewers who missed them"
-  },
-  {
-    "start": "00:00",
-    "stop": "00:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798848000000,
-    "stopTs": 1798849800000,
-    "title": "Teleshopping",
-    "desc": "Learn about a wide selection of products and take advantage of a convenient method of shopping from home."
-  },
-  {
-    "start": "00:30",
-    "stop": "04:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798849800000,
-    "stopTs": 1798864200000,
-    "title": "Live Coverage of Independence Day Celebration",
-    "desc": "Join the nation live for grand Independence Day celebrations, featuring the iconic flag hoisting, inspiring national address, vibrant cultural parades, and proud tributes to our heroes."
-  },
-  {
-    "start": "01:30",
-    "stop": "02:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798853400000,
-    "stopTs": 1798857000000,
-    "title": "Breakfast Live",
-    "desc": "The host interviews prominent celebrities from various fields to shed light on their personal lives, profession and future projects, live."
-  },
-  {
-    "start": "02:30",
-    "stop": "03:30",
-    "channel": "NewsLive.in",
-    "channelId": "NewsLive.in",
-    "channelName": "News Live",
-    "startTs": 1798857000000,
-    "stopTs": 1798860600000,
-    "title": "Live At 8",
-    "desc": "The host provides the latest information, advancements and developments on various political, economic and social issues, live."
-  },
-  {
     "start": "03:30",
     "stop": "04:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798860600000,
     "stopTs": 1798864200000,
     "title": "Good Morning Assam",
-    "desc": "The host presents the latest social, economic and political news from Assam and provides information on relevant current events."
+    "desc": "The host presents the latest social, economic and political news from Assam."
   },
   {
     "start": "04:30",
     "stop": "05:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798864200000,
     "stopTs": 1798867800000,
-    "title": "Repeat Show",
-    "desc": "Rebroadcast of previously aired shows and episodes for viewers who missed them"
+    "title": "Musical Show",
+    "desc": "Renowned musical artists perform various famous and popular songs to enthrall the audience."
   },
   {
     "start": "05:30",
-    "stop": "06:00",
+    "stop": "06:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798867800000,
-    "stopTs": 1798869600000,
-    "title": "Assamese News",
-    "desc": "The host delivers regional, national, and international news with current updates."
+    "stopTs": 1798871400000,
+    "title": "Morning Prime Time",
+    "desc": "The host presents the latest social, economic and political news updates and developments."
   },
   {
     "start": "06:00",
@@ -312,22 +48,22 @@
     "stop": "07:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798871400000,
     "stopTs": 1798875000000,
     "title": "Mid Day Live",
-    "desc": "The host summarises the latest news updates and developments from around the world, live."
+    "desc": "The host presents the latest news updates on political and socio-economic issues, live."
   },
   {
     "start": "07:30",
-    "stop": "10:30",
+    "stop": "11:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798875000000,
-    "stopTs": 1798885800000,
-    "title": "Assamese Telefilm",
-    "desc": "Screening of a popular Assamese telefilm, showcasing regional talent."
+    "stopTs": 1798889400000,
+    "title": "Assamese Feature Film",
+    "desc": "A curated collection of the latest Assamese feature films is played back-to-back."
   },
   {
     "start": "10:30",
@@ -342,25 +78,25 @@
   },
   {
     "start": "11:30",
-    "stop": "13:00",
+    "stop": "12:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798889400000,
-    "stopTs": 1798894800000,
+    "stopTs": 1798893000000,
     "title": "Guwahati Live",
-    "desc": "Live coverage of Guwahati news, including politics, elections, and weather updates."
+    "desc": "The host presents the latest news and facets of the developing city of Guwahati, live."
   },
   {
     "start": "12:30",
     "stop": "14:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798893000000,
     "stopTs": 1798900200000,
     "title": "Prime Time News",
-    "desc": "The host sheds light on the biggest developments that have taken place internationally and locally and also features interviews of experts and famous personalities."
+    "desc": "The host sheds light on in-depth news coverage locally and internationally."
   },
   {
     "start": "13:00",
@@ -378,33 +114,33 @@
     "stop": "15:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798900200000,
     "stopTs": 1798903800000,
-    "title": "8Pm Show",
-    "desc": "Prime-time show bringing major news updates and key discussions of the day."
+    "title": "Musical Show",
+    "desc": "Renowned musical artists perform various famous and popular songs to enthrall the audience."
   },
   {
     "start": "15:30",
     "stop": "16:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798903800000,
     "stopTs": 1798907400000,
-    "title": "Discussion Show",
-    "desc": "Engage with current topics on the Discussion Show. Don&apos;t miss it!"
+    "title": "Super Prime time",
+    "desc": "The host presents a detailed report on the latest news and developments."
   },
   {
     "start": "16:30",
-    "stop": "17:00",
+    "stop": "17:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798907400000,
-    "stopTs": 1798909200000,
-    "title": "Live At 10",
-    "desc": "The host interviews prominent celebrities live about their personal and professional lives."
+    "stopTs": 1798911000000,
+    "title": "Prime @ 10",
+    "desc": "The host provides the latest news on various matters in the nation and around the world."
   },
   {
     "start": "17:00",
@@ -422,22 +158,22 @@
     "stop": "18:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798911000000,
     "stopTs": 1798914600000,
-    "title": "Noixho Batori",
-    "desc": "A detailed news bulletin highlighting key developments across Assam."
+    "title": "Musical Show",
+    "desc": "Renowned musical artists perform various famous and popular songs to enthrall the audience."
   },
   {
     "start": "18:30",
-    "stop": "19:00",
+    "stop": "19:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798914600000,
-    "stopTs": 1798916400000,
-    "title": "Teleshopping",
-    "desc": "Learn about a wide selection of products and take advantage of a convenient method of shopping from home."
+    "stopTs": 1798918200000,
+    "title": "Musical Show",
+    "desc": "Renowned musical artists perform various famous and popular songs to enthrall the audience."
   },
   {
     "start": "19:00",
@@ -452,14 +188,14 @@
   },
   {
     "start": "19:30",
-    "stop": "20:00",
+    "stop": "21:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798918200000,
-    "stopTs": 1798920000000,
-    "title": "Repeat Show",
-    "desc": "Rebroadcast of previously aired shows and episodes for viewers who missed them"
+    "stopTs": 1798925400000,
+    "title": "Prime Time News",
+    "desc": "The host sheds light on in-depth news coverage locally and internationally."
   },
   {
     "start": "20:00",
@@ -485,14 +221,14 @@
   },
   {
     "start": "21:30",
-    "stop": "22:30",
+    "stop": "00:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798925400000,
-    "stopTs": 1798929000000,
-    "title": "Repeat Show",
-    "desc": "Rebroadcast of previously aired shows and episodes for viewers who missed them"
+    "stopTs": 1798936200000,
+    "title": "Talk Show",
+    "desc": "Bringing the best in television."
   },
   {
     "start": "22:30",
@@ -529,14 +265,14 @@
   },
   {
     "start": "00:30",
-    "stop": "01:00",
+    "stop": "01:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798936200000,
-    "stopTs": 1798938000000,
-    "title": "Teleshopping",
-    "desc": "Learn about a wide selection of products and take advantage of a convenient method of shopping from home."
+    "stopTs": 1798939800000,
+    "title": "Talk Show",
+    "desc": "Bringing the best in television."
   },
   {
     "start": "01:00",
@@ -554,55 +290,55 @@
     "stop": "02:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798939800000,
     "stopTs": 1798943400000,
     "title": "Breakfast Live",
-    "desc": "The host interviews prominent celebrities live about their personal and professional lives."
+    "desc": "The host interviews prominent celebrities on their personal and professional lives, live."
   },
   {
     "start": "02:30",
     "stop": "03:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798943400000,
     "stopTs": 1798947000000,
     "title": "Live At 8",
-    "desc": "Be sure to tune in as E! recaps fashion do&apos;s and don&apos;ts at this year&apos;s ceremony."
+    "desc": "The host provides the latest information and updates on various issues, live."
   },
   {
     "start": "03:30",
     "stop": "04:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798947000000,
     "stopTs": 1798950600000,
     "title": "Good Morning Assam",
-    "desc": "Morning news and updates with a focus on Assam&apos;s latest events and stories."
+    "desc": "The host presents the latest social, economic and political news from Assam."
   },
   {
     "start": "04:30",
     "stop": "05:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798950600000,
     "stopTs": 1798954200000,
-    "title": "Teleshopping",
-    "desc": "Learn about a wide selection of products and take advantage of a convenient method of shopping from home."
+    "title": "Musical Show",
+    "desc": "Renowned musical artists perform various famous and popular songs to enthrall the audience."
   },
   {
     "start": "05:30",
-    "stop": "06:00",
+    "stop": "06:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798954200000,
-    "stopTs": 1798956000000,
-    "title": "Assamese News",
-    "desc": "The host delivers regional, national, and international news with current updates."
+    "stopTs": 1798957800000,
+    "title": "Morning Prime Time",
+    "desc": "The host presents the latest social, economic and political news updates and developments."
   },
   {
     "start": "06:00",
@@ -620,21 +356,296 @@
     "stop": "07:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
-    "channelName": "News Live",
+    "channelName": "NEWS LIVE",
     "startTs": 1798957800000,
     "stopTs": 1798961400000,
     "title": "Mid Day Live",
-    "desc": "The host summarises the latest news updates and developments from around the world, live."
+    "desc": "The host presents the latest news updates on political and socio-economic issues, live."
   },
   {
     "start": "07:30",
-    "stop": "11:00",
+    "stop": "11:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "NEWS LIVE",
+    "startTs": 1798961400000,
+    "stopTs": 1798975800000,
+    "title": "Assamese Feature Film",
+    "desc": "A curated collection of the latest Assamese feature films is played back-to-back."
+  },
+  {
+    "start": "11:00",
+    "stop": "11:30",
     "channel": "NewsLive.in",
     "channelId": "NewsLive.in",
     "channelName": "News Live",
-    "startTs": 1798961400000,
-    "stopTs": 1798974000000,
-    "title": "Assamese Telefilm",
-    "desc": "Screening of a popular Assamese telefilm, showcasing regional talent."
+    "startTs": 1798974000000,
+    "stopTs": 1798975800000,
+    "title": "8Pm Show",
+    "desc": "Prime-time show bringing major news updates and key discussions of the day."
+  },
+  {
+    "start": "11:30",
+    "stop": "12:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "NEWS LIVE",
+    "startTs": 1798975800000,
+    "stopTs": 1798979400000,
+    "title": "Guwahati Live",
+    "desc": "The host presents the latest news and facets of the developing city of Guwahati, live."
+  },
+  {
+    "start": "12:30",
+    "stop": "14:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "NEWS LIVE",
+    "startTs": 1798979400000,
+    "stopTs": 1798986600000,
+    "title": "Prime Time News",
+    "desc": "The host sheds light on in-depth news coverage locally and internationally."
+  },
+  {
+    "start": "13:00",
+    "stop": "14:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1798981200000,
+    "stopTs": 1798986600000,
+    "title": "Assamese Prime Time",
+    "desc": "Comprehensive evening news covering top stories from Assam and beyond."
+  },
+  {
+    "start": "14:30",
+    "stop": "15:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "NEWS LIVE",
+    "startTs": 1798986600000,
+    "stopTs": 1798990200000,
+    "title": "Musical Show",
+    "desc": "Renowned musical artists perform various famous and popular songs to enthrall the audience."
+  },
+  {
+    "start": "15:30",
+    "stop": "16:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "NEWS LIVE",
+    "startTs": 1798990200000,
+    "stopTs": 1798993800000,
+    "title": "Super Prime time",
+    "desc": "The host presents a detailed report on the latest news and developments."
+  },
+  {
+    "start": "16:00",
+    "stop": "16:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1798992000000,
+    "stopTs": 1798993800000,
+    "title": "Kotha Barta",
+    "desc": "The host interviews prominent figures about society, lifestyle, politics, and philosophy."
+  },
+  {
+    "start": "16:30",
+    "stop": "17:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "NEWS LIVE",
+    "startTs": 1798993800000,
+    "stopTs": 1798997400000,
+    "title": "Prime @ 10",
+    "desc": "The host provides the latest news on various matters in the nation and around the world."
+  },
+  {
+    "start": "17:00",
+    "stop": "17:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1798995600000,
+    "stopTs": 1798997400000,
+    "title": "Noixo Guwahati",
+    "desc": "Round-up of the day&apos;s main stories."
+  },
+  {
+    "start": "17:30",
+    "stop": "18:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "NEWS LIVE",
+    "startTs": 1798997400000,
+    "stopTs": 1799001000000,
+    "title": "Musical Show",
+    "desc": "Renowned musical artists perform various famous and popular songs to enthrall the audience."
+  },
+  {
+    "start": "18:30",
+    "stop": "19:00",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1799001000000,
+    "stopTs": 1799002800000,
+    "title": "Teleshopping",
+    "desc": "Learn about a wide selection of products and take advantage of a convenient method of shopping from home."
+  },
+  {
+    "start": "19:00",
+    "stop": "19:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1799002800000,
+    "stopTs": 1799004600000,
+    "title": "Teleshopping",
+    "desc": "Learn about a wide selection of products and take advantage of a convenient method of shopping from home."
+  },
+  {
+    "start": "19:30",
+    "stop": "20:00",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1799004600000,
+    "stopTs": 1799006400000,
+    "title": "Repeat Show",
+    "desc": "Rebroadcast of previously aired shows and episodes for viewers who missed them"
+  },
+  {
+    "start": "20:00",
+    "stop": "20:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1799006400000,
+    "stopTs": 1799008200000,
+    "title": "Repeat Show",
+    "desc": "Rebroadcast of previously aired shows and episodes for viewers who missed them"
+  },
+  {
+    "start": "20:30",
+    "stop": "21:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1799008200000,
+    "stopTs": 1799011800000,
+    "title": "Repeat Show",
+    "desc": "Rebroadcast of previously aired shows and episodes for viewers who missed them"
+  },
+  {
+    "start": "21:30",
+    "stop": "22:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1799011800000,
+    "stopTs": 1799015400000,
+    "title": "Repeat Show",
+    "desc": "Rebroadcast of previously aired shows and episodes for viewers who missed them"
+  },
+  {
+    "start": "22:30",
+    "stop": "23:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1799015400000,
+    "stopTs": 1799019000000,
+    "title": "Repeat Show",
+    "desc": "Rebroadcast of previously aired shows and episodes for viewers who missed them"
+  },
+  {
+    "start": "23:30",
+    "stop": "00:00",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1799019000000,
+    "stopTs": 1799020800000,
+    "title": "Repeat Show",
+    "desc": "Rebroadcast of previously aired shows and episodes for viewers who missed them"
+  },
+  {
+    "start": "00:00",
+    "stop": "00:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1799020800000,
+    "stopTs": 1799022600000,
+    "title": "Teleshopping",
+    "desc": "Learn about a wide selection of products and take advantage of a convenient method of shopping from home."
+  },
+  {
+    "start": "00:30",
+    "stop": "01:00",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1799022600000,
+    "stopTs": 1799024400000,
+    "title": "Teleshopping",
+    "desc": "Learn about a wide selection of products and take advantage of a convenient method of shopping from home."
+  },
+  {
+    "start": "01:00",
+    "stop": "01:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1799024400000,
+    "stopTs": 1799026200000,
+    "title": "Teleshop",
+    "desc": "A show for those who love to shop from the comfort of their homes."
+  },
+  {
+    "start": "01:30",
+    "stop": "02:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1799026200000,
+    "stopTs": 1799029800000,
+    "title": "Breakfast Live",
+    "desc": "The host interviews prominent celebrities live about their personal and professional lives."
+  },
+  {
+    "start": "02:30",
+    "stop": "03:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1799029800000,
+    "stopTs": 1799033400000,
+    "title": "Live At 8",
+    "desc": "Be sure to tune in as E! recaps fashion do&apos;s and don&apos;ts at this year&apos;s ceremony."
+  },
+  {
+    "start": "03:30",
+    "stop": "04:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1799033400000,
+    "stopTs": 1799037000000,
+    "title": "Good Morning Assam",
+    "desc": "Morning news and updates with a focus on Assam&apos;s latest events and stories."
+  },
+  {
+    "start": "04:30",
+    "stop": "05:30",
+    "channel": "NewsLive.in",
+    "channelId": "NewsLive.in",
+    "channelName": "News Live",
+    "startTs": 1799037000000,
+    "stopTs": 1799040600000,
+    "title": "Repeat Show",
+    "desc": "Rebroadcast of previously aired shows and episodes for viewers who missed them"
   }
 ]
